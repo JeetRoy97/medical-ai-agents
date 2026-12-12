@@ -6,9 +6,23 @@ A patient arrives at a hospital's General Medicine OPD. If they have visited bef
 
 We will build that workflow in small, editable steps. The model provides extraction and language capabilities; tools perform exact lookups and checks; LangGraph connects the components and controls which step runs next.
 
-## Start here before the session
+## Choose your notebook
 
-[![Open setup notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/00_check_your_setup.ipynb)
+Always open the latest version from this page; saved notebook copies do not update automatically.
+
+### 00 — Starter: Check Your Setup
+
+**Before the workshop.** Check your GPU, Hugging Face credentials, model access, patient-data loading, and a text/image call. Save your readiness report.
+
+[![Open Starter Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/00_check_your_setup.ipynb)
+
+### 01 — Main: Build a Healthcare Agent System
+
+**During the workshop.** Follow the hospital story, build the agents, edit prompts and tools, inspect results, and add your own extension.
+
+**Coming soon.** The Main Notebook's Open in Colab link will appear here when it is ready.
+
+## Before the workshop: run the Starter Notebook
 
 1. Create a [Hugging Face account](https://huggingface.co/join) and verify your email.
 2. Open [MedGemma 2 E4B](https://huggingface.co/google/medgemma-2-E4B-it), sign in, and complete its access terms. Use this same account for your token.
@@ -27,10 +41,10 @@ We will build that workflow in small, editable steps. The model provides extract
 
 | Item | Status |
 |---|---|
-| Setup/readiness notebook | Included; offline structure, data and helper checks validated |
+| 00 — Starter: Check Your Setup | Included; offline structure, data and helper checks validated |
 | Ten-patient dataset and reference answers | Included, with source attribution and checksums |
 | 4-bit MedGemma/Qwen text and image checks | Implemented; an actual Colab T4 end-to-end run remains to be completed |
-| Complete agent teaching notebook and UI | In preparation; will be added before the session |
+| 01 — Main: Build a Healthcare Agent System | Coming soon; launch link will be added above |
 | Kaggle execution | Portable paths and Secrets support included; end-to-end validation pending |
 
 A successful download of `config.json` verifies model access, **not** successful inference. A completed image call verifies the input/output path, **not** a correct extracted patient ID. The report records these separately. It reports MedGemma readiness only after MedGemma itself has completed the required calls.
@@ -65,7 +79,7 @@ The current shared cohort comes from **ten openly licensed PubMed Central case r
 | `data/evaluation/` | Reference answers, for scoring after generation |
 | `data_archive/` | Compressed complete patient dataset; automatically unpacked by setup |
 | `data_checksums.json` | Release file sizes and SHA-256 checksums |
-| `notebooks/00_check_your_setup.ipynb` | Preparation notebook |
+| `notebooks/00_check_your_setup.ipynb` | 00 — Starter: Check Your Setup |
 | `workshop/readiness.py` | Setup checks and interchangeable model wrapper |
 
 Download all files using [the repository ZIP](https://github.com/JeetRoy97/medical-ai-agents/archive/refs/heads/main.zip), or clone:
@@ -82,7 +96,7 @@ Download the `.ipynb` and import it into a [Kaggle notebook](https://www.kaggle.
 
 ## On the workshop day
 
-Open a **fresh copy of the current notebook from this README**, then run its repository setup cell to get matching helpers and data. An old Drive copy does not automatically receive updated notebook cells. Save your prompt changes and download your report before ending the runtime. Meeting time and support details will be shared by the organizer.
+Open a **fresh copy of 01 — Main: Build a Healthcare Agent System from this README once it is available**, then run its repository setup cell to get matching helpers and data. An old Drive copy does not automatically receive updated notebook cells. Save your prompt changes and download your report before ending the runtime. Meeting time and support details will be shared by the organizer.
 
 ## Troubleshooting
 
