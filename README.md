@@ -1,0 +1,101 @@
+# Medical AI Agents Workshop
+
+**15 December 2026 · Python notebooks · Google Colab · MedGemma and Qwen**
+
+A patient arrives at a hospital's General Medicine OPD. If they have visited before, an intake assistant reads the patient ID from an old prescription, retrieves the matching records, answers a structured intake questionnaire from the available evidence, and asks the patient for missing information and today's symptoms. A quality check reviews the evidence before a brief handover is prepared for a doctor.
+
+We will build that workflow in small, editable steps. The model provides extraction and language capabilities; tools perform exact lookups and checks; LangGraph connects the components and controls which step runs next.
+
+## Start here before the session
+
+[![Open setup notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/00_check_your_setup.ipynb)
+
+1. Create a [Hugging Face account](https://huggingface.co/join) and verify your email.
+2. Open [MedGemma 1.5 4B](https://huggingface.co/google/medgemma-1.5-4b-it), sign in, and complete its access terms. Use this same account for your token.
+3. Create a private **Read** token in [HF token settings](https://huggingface.co/settings/tokens). Never put the token in notebook code, GitHub or a chat message.
+4. Open the setup notebook above. Choose **File → Save a copy in Drive**.
+5. Select **Runtime → Change runtime type → T4 GPU → Save → Connect**. The GPU-check cell must show an actual GPU; free allocation is not guaranteed.
+6. Open **Secrets** in Colab's left sidebar (key icon), add `HF_TOKEN`, and enable **Notebook access**.
+7. Run the cells from top to bottom. The notebook clones this repository, installs dependencies, verifies the ten-patient data, checks HF downloads and LangGraph, and runs short text and image calls with one 4-bit model.
+8. Download the generated readiness JSON report. If a step fails, send the organizer the failed step and error, with credentials removed. The last report cell can save partial results.
+
+**Complete this by 14 December.** Keep your laptop/charger, signed-in accounts, saved notebook link, dataset access and readiness report ready for the session. Allow time to download weights again if your runtime resets. No OpenAI key, paid model API, local GPU or GitHub account is needed to use the public Colab notebook.
+
+[Detailed participant guide with screenshots](https://docs.google.com/document/d/1UjeNdDwSPIpTf0i7qdkD2Q2_7x1NPqzbOoKsLmuPOKU)
+
+## What is available now?
+
+| Item | Status |
+|---|---|
+| Setup/readiness notebook | Included; offline structure, data and helper checks validated |
+| Ten-patient dataset and reference answers | Included, with source attribution and checksums |
+| 4-bit MedGemma/Qwen text and image checks | Implemented; an actual Colab T4 end-to-end run remains to be completed |
+| Complete agent teaching notebook and UI | In preparation; will be added before the session |
+| Kaggle execution | Portable paths and Secrets support included; end-to-end validation pending |
+
+A successful download of `config.json` verifies model access, **not** successful inference. A completed image call verifies the input/output path, **not** a correct extracted patient ID. The report records these separately. It reports MedGemma readiness only after MedGemma itself has completed the required calls.
+
+## Models
+
+| Notebook choice | Hugging Face model | Access |
+|---|---|---|
+| MedGemma 1.5 4B | `google/medgemma-1.5-4b-it` | Accept HAI-DEF access terms on HF first |
+| Qwen3-VL 4B | `Qwen/Qwen3-VL-4B-Instruct` | Public model; optional comparison |
+
+Change `MODEL_CHOICE` in the notebook to switch. Both use the same small helper interface and NF4 4-bit loading. Load **one model at a time** on a T4; different agents later reuse the loaded model. Weights come from Hugging Face and are not bundled here. A full download can be several GB even when runtime weights are quantized. Resolved model revisions and installed package versions are recorded in each readiness report. Package versions are in `requirements-colab.txt`; keep the runtime's existing CUDA-enabled PyTorch.
+
+## The ten-patient dataset
+
+The current shared cohort comes from **ten openly licensed PubMed Central case reports**, not MIMIC-IV. It covers respiratory, cardiac, renal, neurological, pancreatic, hepatic, infectious and hematological problems, including mixed cases.
+
+- Fictional hospital patient IDs: **90000001–90000010**.
+- Fictional names, hospital identity and OPD dates support the teaching story. Prescription fixtures are authored teaching documents, not original prescriptions.
+- Clinical narratives, tables, figures and supplementary material are linked to their original published cases. A figure and its caption do not constitute an independent hospital radiology report.
+- Patient-specific histories, tables, separate image files, prescription fixtures and combined PDFs are available. The loader verifies source document hashes and requires explicit identity confirmation.
+- Some article text describes later investigations, treatment or outcomes. It should not automatically be treated as information available at a patient's first visit. The teaching notebook must select the relevant time scope.
+- Question inputs and scoring references live separately. Never add `data/evaluation/` answers to an agent's context. These references are teaching evaluation material, not a validated clinical benchmark.
+
+| Folder or file | Purpose |
+|---|---|
+| `data/patients/<patient_id>/` | Patient-specific documents, images, PDFs and prescription fixtures |
+| `data/manifest.json` | Patient-to-source and asset mapping |
+| `data/ATTRIBUTION.txt` | Original authors, source links, CC BY licenses and changes |
+| `data/cohort.py` | Retrieval and review helpers |
+| `data/questions/clinical_record_understanding_v1/agent_questions.json` | Case-specific Yes/No, MCQ and short-answer prompts |
+| `data/evaluation/` | Reference answers, for scoring after generation |
+| `data_checksums.json` | Release file sizes and SHA-256 checksums |
+| `notebooks/00_check_your_setup.ipynb` | Preparation notebook |
+| `workshop/readiness.py` | Setup checks and interchangeable model wrapper |
+
+Download all files using [the repository ZIP](https://github.com/JeetRoy97/medical-ai-agents/archive/refs/heads/main.zip), or clone:
+
+```bash
+git clone https://github.com/JeetRoy97/medical-ai-agents.git
+```
+
+Keep the folder structure intact. The notebook fetches the data automatically, so a separate Drive mount is not required.
+
+## Kaggle backup
+
+Download the `.ipynb` and import it into a [Kaggle notebook](https://www.kaggle.com/code). Enable Internet and a GPU; complete any verification Kaggle requests. Add `HF_TOKEN` in the notebook's Secrets and authorize its use. Run the same cells. Cloud paths and the Secrets reader adapt to Kaggle, but an organizer-tested Kaggle run is still pending. No Kaggle API token is needed for this browser-based workflow.
+
+## On the workshop day
+
+Open a **fresh copy of the current notebook from this README**, then run its repository setup cell to get matching helpers and data. An old Drive copy does not automatically receive updated notebook cells. Save your prompt changes and download your report before ending the runtime. Meeting time and support details will be shared by the organizer.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `GPU available: False` | Select a GPU runtime, connect and rerun the GPU check. |
+| Missing `HF_TOKEN` | Check exact spelling and Notebook access in Secrets. |
+| Invalid token / 401 | Use a valid Read token from the correct account. |
+| MedGemma access denied / 403 | Check accepted terms, token permissions and Internet access. |
+| Import failure after install | Restart the session and rerun from the top. |
+| Out of GPU memory | Release the previous model or restart; use one model and one image. |
+| Wrong extracted ID | Inspect the image and model output; execution can work while extraction is wrong. |
+| No free GPU available | Ask the organizer about the demonstration backup. |
+
+## Reuse and attribution
+
+Workshop-authored setup code is MIT licensed (see `LICENSE`). Included clinical source material retains the original article licenses, including CC BY 3.0 or 4.0 as listed in `data/ATTRIBUTION.txt` and the manifest. Preserve those credits when sharing. Model licenses are separate and apply when downloading or using their weights. This is a teaching application; its outputs are not intended to direct patient care.
