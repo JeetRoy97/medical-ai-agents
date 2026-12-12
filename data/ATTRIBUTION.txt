@@ -1,0 +1,44 @@
+Source: NIH NLM NCBI PubMed Central (PMC), accessed 2026-12-10.
+This is a dated source snapshot, not a claim of the latest clinical information.
+
+90000001 | Tao Wang, Yijun Hou, Ruilan Wang. A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review. https://doi.org/10.1186/s12879-019-3765-1
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000002 | Sung 
+Eun Lee, Seung-Hyun Yoon, Hyo Jung Kang, Jung 
+Hwan Ahn. Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report. https://doi.org/10.1186/s12872-021-02239-4
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000003 | Umar Rashid, Erin M Marra, Vu H Tran. Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity. https://doi.org/10.7759/cureus.19635
+License: https://creativecommons.org/licenses/by/3.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000004 | Hongju Kim, Jung-Hee Lee. Emergency transcatheter aortic valve replacement for a patient with decompensated severe aortic stenosis accompanied by cardiorenal syndrome: a case report. https://doi.org/10.1186/s12872-018-0791-7
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000005 | Lucas Jiaxue Wang, Roberto Collazo-Maldonado. Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies. https://doi.org/10.7759/cureus.18614
+License: https://creativecommons.org/licenses/by/3.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000006 | Jakob Schäfer, Peter Brøgger Christensen, Kimmo Jensen. AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report. https://doi.org/10.1186/s12883-023-03129-2
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000007 | Takuto Yoshida, Hideki Kawamura, Kazuhiro Mino, Yuji Konishi, Tomoya Saito, Yuichi Shimizu, Akinobu Taketomi. Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report. https://doi.org/10.1186/s40792-022-01404-x
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000008 | Yuanhao Song, Xingping Shen. Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review. https://doi.org/10.1186/s12894-020-0575-0
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000009 | Daisuke Nango, Hiroki Nakashima, Yukifumi Hirose, Masaaki Shiina, Hirotoshi Echizen. Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature. https://doi.org/10.1186/s40780-018-0111-5
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.
+
+90000010 | Jennifer Vanoli, Andrea Carrer, Roberto Martorana, Guido Grassi, Michele Bombelli. Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report. https://doi.org/10.1186/s13256-018-1815-8
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.

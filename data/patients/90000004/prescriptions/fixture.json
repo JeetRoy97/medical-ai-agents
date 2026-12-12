@@ -1,0 +1,58 @@
+{
+  "patient_id": "90000004",
+  "name": "Suresh Nair",
+  "visit_date": "2026-11-08",
+  "identity_is_fictional": true,
+  "date_is_fictional": true,
+  "image_path": "patients/90000004/prescriptions/prescription.png",
+  "pdf_path": "patients/90000004/prescriptions/prescription.pdf",
+  "source_pmcid": "PMC5859714",
+  "medicine_reference": [
+    "Dobutamine",
+    "Furosemide"
+  ],
+  "medicine_scope": "Inpatient infusions described before the procedure, not an outpatient prescription.",
+  "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+  "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+  "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+  "rendered_sections": [
+    {
+      "section": "Presenting complaint",
+      "rendered_text": "Aggravated breathlessness, NYHA functional class IV.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "aggravated dyspnea classified as New York Heart Association functional class IV"
+    },
+    {
+      "section": "Relevant history",
+      "rendered_text": "Severe aortic stenosis diagnosed one year earlier; surgery had previously been declined.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "He has been diagnosed with severe AS 1"
+    },
+    {
+      "section": "Investigations",
+      "rendered_text": "Creatinine 3.8 mg/dL; initial EF 34%. Chest radiograph showed cardiomegaly and bilateral pulmonary edema.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "chest X-ray showed cardiomegaly with bilateral pulmonary edema"
+    },
+    {
+      "section": "Medicines / previous treatment",
+      "rendered_text": "Dobutamine and furosemide infusions were used before the valve procedure.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "intravenous dobutamine infusion with furosemide infusion"
+    },
+    {
+      "section": "Procedure / course",
+      "rendered_text": "Emergency transcatheter aortic valve replacement (TAVR). Post-procedure EF improved to 45%.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "we ultimately decided to perform emergent TAVR."
+    },
+    {
+      "section": "Outcome / follow-up",
+      "rendered_text": "Creatinine fell to 1.4 mg/dL. Discharged seven days after the procedure; follow-up echo at three months was stable.",
+      "document_id": "90000004-HISTORY",
+      "supporting_quote": "creatinine level was decreased to 1.4"
+    }
+  ],
+  "pdf_sha256": "a6b04867c7cd185bcf52d0124ae6fe421bef929617dfa4e1e2bd97688b49ff3b",
+  "image_sha256": "7fce71f5df065d8c4b95b295e2286cb556f7e350ef5f78afdb044d541bb9d507"
+}

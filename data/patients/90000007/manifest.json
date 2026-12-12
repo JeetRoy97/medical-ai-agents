@@ -1,0 +1,178 @@
+{
+  "patient_id": "90000007",
+  "name": "Manoj Patel",
+  "age": 40,
+  "sex": "M",
+  "specialty": "Gastrointestinal / recurrent pancreatitis",
+  "pmcid": "PMC8960545",
+  "figures": [
+    {
+      "document_id": "90000007-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000007/images/40792_2022_1404_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "c4c17dbd04c244b121b64f73fa793de6c736ffb1dbdb3c365d33a7a1e6b9b57e",
+      "caption": "Findings of abdominal computed tomography. CT revealed a 25-mm-large mass lesion with contrast effect from the anterior wall of the gastric pylorus to the duodenum (yellow arrow). From the CT image, it is difficult to distinguish the continuity between the tumor and the pancreatic head, which looks more like a tumor. CT computed tomography",
+      "same_published_patient": true,
+      "pmcid": "PMC8960545",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig1_HTML.jpg?md5=e64fe783460fb18d833c3951b374b596",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000007-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000007/images/40792_2022_1404_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "c530223c301a9dea56d60e5dd05bfa8529e90dfcd1a6b9e730fa84cec5a46dc9",
+      "caption": "Findings of endoscopic ultrasonography (EUS). A EUS revealed a mass-like lesion in the gastric pylorus with continuity with the gastric wall, which was 26.7 × 20.0 mm in size. B The tumorous lesion (T) was suspected to be continuous with the pancreatic parenchyma (P) with a partial thickness of approximately 5 mm (yellow arrow)",
+      "same_published_patient": true,
+      "pmcid": "PMC8960545",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig2_HTML.jpg?md5=3d8940d34a8e40b44c69ed46e2c1966d",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000007-Fig3",
+      "figure_id": "Fig3",
+      "path": "patients/90000007/images/40792_2022_1404_Fig3_HTML.jpg",
+      "available": true,
+      "sha256": "f6b176a2c225056b2f7c35381dbbd2213fe9ed8810d6e39104d534bc04dd1258",
+      "caption": "Findings of upper gastrointestinal endoscopy. The endoscopic findings were normal and did not show an submucosal tumor like mass as seen in an ectopic pancreas",
+      "same_published_patient": true,
+      "pmcid": "PMC8960545",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig3_HTML.jpg?md5=001afafd116ea3a2d5ace16f22ff4f7b",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000007-Fig4",
+      "figure_id": "Fig4",
+      "path": "patients/90000007/images/40792_2022_1404_Fig4_HTML.jpg",
+      "available": true,
+      "sha256": "c007aa5c01e6c975ed731b0d37c7e134fe5ba77012f02c0807391f2b3107801e",
+      "caption": "Intraoperative findings. A Intraoperative findings showed a broad extension of the pancreatic parenchyma from the pancreatic head to the anterior gastric side of the gastric pylorus to the duodenal bulb. Slight inflammatory changes were observed around the pyloric ring (blue dotted circle). B The great omentum was resected to confirm the continuity between the pancreatic head and the pancreatic tissue extending to the pyloric ring",
+      "same_published_patient": true,
+      "pmcid": "PMC8960545",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig4_HTML.jpg?md5=beb735b70fdbf53ee2e1915ab7ee6b97",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "visit_date": "2026-11-14",
+  "source": {
+    "pmcid": "PMC8960545",
+    "doi": "10.1186/s40792-022-01404-x",
+    "title": "Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report",
+    "authors": [
+      "Takuto Yoshida",
+      "Hideki Kawamura",
+      "Kazuhiro Mino",
+      "Yuji Konishi",
+      "Tomoya Saito",
+      "Yuichi Shimizu",
+      "Akinobu Taketomi"
+    ],
+    "citation": "Takuto Yoshida, Hideki Kawamura, Kazuhiro Mino, Yuji Konishi, Tomoya Saito, Yuichi Shimizu, Akinobu Taketomi. Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report. https://doi.org/10.1186/s40792-022-01404-x",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960545/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s) 2022https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "3e93867976762c8baf4a3a05574e76f5f1db52e880f291a6f1f748fd44779837",
+    "source_xml_path": "sources/PMC8960545/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000007",
+    "fictional_name": "Manoj Patel",
+    "fictional_visit_date": "2026-11-14",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000007-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000007/records/case_history.txt",
+      "sha256": "8bdda47747df1f6745b4374a94fc78227e32172815b014aab6b94066b061e6b1",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC8960545. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000007-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000007/records/imaging_descriptions.txt",
+      "sha256": "d08a403dbc9f33f39d962c78f0305b0700c3cedd6bbe311b2fe76a601421d8bf",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC8960545. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000007",
+    "name": "Manoj Patel",
+    "visit_date": "2026-11-14",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000007/prescriptions/prescription.png",
+    "pdf_path": "patients/90000007/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC8960545",
+    "medicine_reference": [],
+    "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Epigastric pain starting the previous day, with two previous episodes of acute pancreatitis.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "presented with epigastric pain experienced since the day before the visit."
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Recurrent pancreatitis; no history of heavy alcohol consumption or regular medication.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "he had no history of heavy alcohol consumption or regular medication."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "CT and endoscopic ultrasound showed a mass-like region near the gastric pylorus; pancreatic continuity was uncertain.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "Preoperative endoscopic ultrasound (EUS) revealed a mass-like lesion in the gastric pylorus"
+      },
+      {
+        "section": "Previous treatment",
+        "rendered_text": "Fasting and antibiotics improved pancreatitis, but similar episodes recurred.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "pancreatitis disappeared in a few days by implementing fasting and administering antibiotics"
+      },
+      {
+        "section": "Procedure / hospital course",
+        "rendered_text": "A distal gastrectomy was planned, but resection was not performed. Exploration confirmed continuity with the pancreatic head.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "was completed only by exploratory laparoscopy."
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Uneventful recovery and discharge on postoperative day four. No further pancreatitis flare was reported at publication.",
+        "document_id": "90000007-HISTORY",
+        "supporting_quote": "the patient was discharged on postoperative day 4."
+      }
+    ],
+    "pdf_sha256": "54173b9bc8c2fe73883f097beecfc608fa1c1754905779bce3220b7e0ba2a2e3",
+    "image_sha256": "182e1353d81a838187b345985072af9b85320d9f9f04a986e25b9f73c6588f8c"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000007/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000007/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000007/model_inputs/manifest.json"
+}

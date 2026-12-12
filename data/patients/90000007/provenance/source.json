@@ -1,0 +1,28 @@
+{
+  "pmcid": "PMC8960545",
+  "doi": "10.1186/s40792-022-01404-x",
+  "title": "Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report",
+  "authors": [
+    "Takuto Yoshida",
+    "Hideki Kawamura",
+    "Kazuhiro Mino",
+    "Yuji Konishi",
+    "Tomoya Saito",
+    "Yuichi Shimizu",
+    "Akinobu Taketomi"
+  ],
+  "citation": "Takuto Yoshida, Hideki Kawamura, Kazuhiro Mino, Yuji Konishi, Tomoya Saito, Yuichi Shimizu, Akinobu Taketomi. Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report. https://doi.org/10.1186/s40792-022-01404-x",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960545/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s) 2022https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "3e93867976762c8baf4a3a05574e76f5f1db52e880f291a6f1f748fd44779837",
+  "source_xml_path": "sources/PMC8960545/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000007",
+  "fictional_name": "Manoj Patel",
+  "fictional_visit_date": "2026-11-14",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

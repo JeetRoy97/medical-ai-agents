@@ -1,0 +1,10 @@
+# Keep Colab's preinstalled CUDA-enabled torch. Do not install a CPU torch wheel.
+transformers==4.57.6
+accelerate==1.12.0
+bitsandbytes==0.49.0
+huggingface-hub>=0.34,<1
+langgraph>=1.0,<2
+Pillow>=10,<13
+PyMuPDF>=1.24,<2
+ipywidgets>=8,<9
+sentencepiece>=0.2,<0.3

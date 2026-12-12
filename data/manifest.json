@@ -1,0 +1,1791 @@
+{
+  "version": "learner-demo-patient-data-v1",
+  "cases": [
+    {
+      "patient_id": "90000001",
+      "name": "Arun Mehta",
+      "age": 25,
+      "sex": "M",
+      "specialty": "Respiratory / infection",
+      "pmcid": "PMC6368713",
+      "figures": [
+        {
+          "document_id": "90000001-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000001/images/12879_2019_3765_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "afaf0a9e15cfbcf4608071cdfe6f0ac9e8a6054e8bdcb3fb8970ff79f0b5d937",
+          "caption": "Chest CT on ICU admission (a, b: multiple nodular and patchy shadows in the right superior and inferior lobes); Repeat CT on Day 5 (c: scattered patches of low densities in the left hemisphere, d: multiple large consolidation areas, worse compared with previous imaging; suspicious multiple nodular shadows within the consolidation of right inferior lobe; mild pleural effusion in right lung)",
+          "same_published_patient": true,
+          "pmcid": "PMC6368713",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6368713.1/12879_2019_3765_Fig1_HTML.jpg?md5=c18d4a3ea536f9ff56adc1d962d00f7f",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000001-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000001/images/12879_2019_3765_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "85eb77a5a9f62d0abcd8ca2746ec1ac76a9d1db210f31c589e2485a5921b3972",
+          "caption": "Microscopic exam of biopsy (a, × 400): hemorrhagic necrosis mixed with inflammatory exudates; chest CT before discharge (b):structural lung damage with remaining cavities",
+          "same_published_patient": true,
+          "pmcid": "PMC6368713",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6368713.1/12879_2019_3765_Fig2_HTML.jpg?md5=89873dd5ac70f4db411f203088bb9edb",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Ciprofloxacin",
+        "Ceftazidime"
+      ],
+      "medicine_scope": "Later inpatient antibiotic regimen in the published case; not a new prescription.",
+      "visit_date": "2026-11-02",
+      "source": {
+        "pmcid": "PMC6368713",
+        "doi": "10.1186/s12879-019-3765-1",
+        "title": "A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review",
+        "authors": [
+          "Tao Wang",
+          "Yijun Hou",
+          "Ruilan Wang"
+        ],
+        "citation": "Tao Wang, Yijun Hou, Ruilan Wang. A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review. https://doi.org/10.1186/s12879-019-3765-1",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368713/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s). 2019https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "0437155d2dc01481c259c0b4476bca3a684a774bfc3c16283aa0deb8eaf52e5c",
+        "source_xml_path": "sources/PMC6368713/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000001",
+        "fictional_name": "Arun Mehta",
+        "fictional_visit_date": "2026-11-02",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000001-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000001/records/case_history.txt",
+          "sha256": "a16ecd4e95bd2e6fca75280e61064043435271c9495b60b84a09db6238500ad2",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC6368713. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000001-Tab1",
+          "kind": "published_test_table",
+          "path": "patients/90000001/records/Tab1.txt",
+          "sha256": "fd7c5cb85a9a98063d709b0d826ed0daa531b7e85a7304f8d513621511063f29",
+          "source_date": null,
+          "provenance": "Original published case table from PMC6368713. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000001/records/Tab1.html"
+        },
+        {
+          "document_id": "90000001-Tab2",
+          "kind": "published_test_table",
+          "path": "patients/90000001/records/Tab2.txt",
+          "sha256": "f5ce48098574108b31690223a3d4c2f72847aa0c48abdd5805f63ccfc4e8d1ef",
+          "source_date": null,
+          "provenance": "Original published case table from PMC6368713. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000001/records/Tab2.html"
+        },
+        {
+          "document_id": "90000001-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000001/records/imaging_descriptions.txt",
+          "sha256": "4986a63230af06a541feafbc5630ff7a5b9e88d7010fd941f9c5d88a1a5cc55d",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC6368713. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000001",
+        "name": "Arun Mehta",
+        "visit_date": "2026-11-02",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000001/prescriptions/prescription.png",
+        "pdf_path": "patients/90000001/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC6368713",
+        "medicine_reference": [
+          "Ciprofloxacin",
+          "Ceftazidime"
+        ],
+        "medicine_scope": "Later inpatient antibiotic regimen in the published case; not a new prescription.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Chest tightness and shortness of breath for two days; worsening dyspnea over six hours.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "2-day history of chest tightness and shortness of breath"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Previously healthy. No tobacco or alcohol use reported.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "Patient was previously healthy without history of contagious disease or sick contacts, and reported no tobacco or alcohol use."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "CT: right-sided pulmonary opacities. BAL culture grew P. aeruginosa.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "the result of BAL fluid culture indicated growth of P. aeruginosa"
+          },
+          {
+            "section": "Medicines in the previous record",
+            "rendered_text": "Later inpatient antibiotic regimen: ciprofloxacin plus ceftazidime.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "We changed the antibiotic regimen to ciprofloxacin plus ceftazidime."
+          },
+          {
+            "section": "Previous treatment / course",
+            "rendered_text": "Intubation, tracheotomy and temporary CRRT were described. Ventilator support ended on day 10.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "Patient was weaned off ventilator on Day 10"
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Significant symptomatic improvement and discharge after about one month of treatment and rehabilitation.",
+            "document_id": "90000001-HISTORY",
+            "supporting_quote": "After treatment and rehabilitation for a month, patient had significant symptomatic improvement and was discharged from hospital."
+          }
+        ],
+        "pdf_sha256": "8ae1c010d44b2d9ca9ecf22b633ff4ec72150edf1f693c8b462d9e750db95cf5",
+        "image_sha256": "4a85309b5029fd261d3f3f795813468e3c6ffde7e95fa5a3daf67f6739f45b47"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [
+        "Tab1",
+        "Tab2"
+      ],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000001/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000001/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000001/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000002",
+      "name": "Asha Rao",
+      "age": 23,
+      "sex": "F",
+      "specialty": "Cardiac",
+      "pmcid": "PMC8434702",
+      "figures": [
+        {
+          "document_id": "90000002-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000002/images/12872_2021_2239_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "2d52351412ab39f8fca5ddfd4e56f64a61b133a50ecca48b40ada20c1b50335f",
+          "caption": "Electrocardiogram and chest radiography at admission in emergency department. a Electrocardiogram, showing regular sinus rhythm without any specific findings. b Chest radiography, showing no unusual findings",
+          "same_published_patient": true,
+          "pmcid": "PMC8434702",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig1_HTML.jpg?md5=d35e91eefaa5460c023e652be3b7c70f",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000002-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000002/images/12872_2021_2239_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "43d73c30b0f4a65e1b353a8d457a00ed704b1dcbeb02f8d056442532b48a6c33",
+          "caption": "Initial transthoracic echocardiogram of end-diastolic and end-systolic phase. Mid-ventricular and apical akinesia with basal hyperkinesia are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)",
+          "same_published_patient": true,
+          "pmcid": "PMC8434702",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig2_HTML.jpg?md5=409a0f17e865a0381b08ffb45aa88628",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000002-Fig3",
+          "figure_id": "Fig3",
+          "path": "patients/90000002/images/12872_2021_2239_Fig3_HTML.jpg",
+          "available": true,
+          "sha256": "d239526d6b4386e745c9f6e8b77ce4d6fa4046712e82b3063500432c6e58a795",
+          "caption": "Time course of creatine kinase (a), creatine kinase myocardial band (b) and high-sensitive troponin I levels (c). Panels in this figure were made by matplotlib version 3.3.4 [14]. CK = creatine kinase, CK-MB = creatine kinase myocardial band",
+          "same_published_patient": true,
+          "pmcid": "PMC8434702",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig3_HTML.jpg?md5=e077450795a22175a81b67ec8515fa51",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000002-Fig4",
+          "figure_id": "Fig4",
+          "path": "patients/90000002/images/12872_2021_2239_Fig4_HTML.jpg",
+          "available": true,
+          "sha256": "9d83143a12b7001b6d54388a758c40c5ee008d63d6ff65fb5fb8290303708a99",
+          "caption": "Follow up transthoracic echocardiogram at 5 days later of end-diastolic and end-systolic phase. Full recovery with normalized ejection fraction and no regional wall motion abnormality are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)",
+          "same_published_patient": true,
+          "pmcid": "PMC8434702",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig4_HTML.jpg?md5=513fbd8e9e81a6145c634eec7aa601eb",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [],
+      "medicine_scope": "No named medication regimen in the extracted case section; prescription fields left blank.",
+      "visit_date": "2026-11-04",
+      "source": {
+        "pmcid": "PMC8434702",
+        "doi": "10.1186/s12872-021-02239-4",
+        "title": "Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report",
+        "authors": [
+          "Sung \nEun Lee",
+          "Seung-Hyun Yoon",
+          "Hyo Jung Kang",
+          "Jung \nHwan Ahn"
+        ],
+        "citation": "Sung \nEun Lee, Seung-Hyun Yoon, Hyo Jung Kang, Jung \nHwan Ahn. Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report. https://doi.org/10.1186/s12872-021-02239-4",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8434702/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s) 2021https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "7b6201f18e21174bb7069e8053e6cca972449390ae974ebd9259356bb241b101",
+        "source_xml_path": "sources/PMC8434702/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000002",
+        "fictional_name": "Asha Rao",
+        "fictional_visit_date": "2026-11-04",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000002-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000002/records/case_history.txt",
+          "sha256": "d200e29ade589d767a79904685b0a445044027084f2b12aece3c680f0c5def88",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC8434702. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000002-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000002/records/imaging_descriptions.txt",
+          "sha256": "1f4d81f8cd86ee09f05381e95be189656bcec52c5e27fd335a839f6963b5516f",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC8434702. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000002",
+        "name": "Asha Rao",
+        "visit_date": "2026-11-04",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000002/prescriptions/prescription.png",
+        "pdf_path": "patients/90000002/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC8434702",
+        "medicine_reference": [],
+        "medicine_scope": "No named medication regimen in the extracted case section; prescription fields left blank.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "A 30-minute episode of breathlessness after nasal-fracture surgery; symptoms had improved on arrival.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "This symptom lasted 30"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "No underlying chronic disease. No smoking or alcohol use reported.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "with no underlying chronic disease"
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "ECG and chest radiograph showed no unusual pathology. Initial echocardiographic EF was 25%.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "showed an ejection fraction (EF) of 25%"
+          },
+          {
+            "section": "Previous treatment / course",
+            "rendered_text": "Observation in intensive care after a presentation consistent with Takotsubo syndrome.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "She was admitted to the intensive care unit."
+          },
+          {
+            "section": "Follow-up investigation",
+            "rendered_text": "Repeat echocardiography on day five showed EF 60% and no regional wall-motion abnormality.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "a normalized EF of 60% and no RWMA"
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Discharged on the sixth day with no other complications.",
+            "document_id": "90000002-HISTORY",
+            "supporting_quote": "The patient was discharged on the sixth day with no other complications."
+          }
+        ],
+        "pdf_sha256": "1e0add76bf77c341593b1e3a7b1c881e851aa93cba4d7992d38e3bf24c4cb0f9",
+        "image_sha256": "5f207b5c9b557ff2b8dea84f47b47f1dc00875bf6cd1d969c09cfd600856470d"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [
+        {
+          "id": "MOESM1",
+          "path": "patients/90000002/supplemental/12872_2021_2239_MOESM1_ESM.mp4",
+          "caption": "Additional file 1. Initial echocardiography exam: parasternal long axis view showing mid-ventricular and apical akinesia with basal hyperkinesia.",
+          "available": true,
+          "sha256": "dfafbbb905dbfb4ad7aaca5f8693af9bde03bf125dcb3cb5d27232d8ca40a845",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM1_ESM.mp4?md5=ab92ed6aaa092e933381467c356eaef2",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "MOESM2",
+          "path": "patients/90000002/supplemental/12872_2021_2239_MOESM2_ESM.mp4",
+          "caption": "Additional file 2. Initial echocardiography exam: apical four chamber view showing mid-ventricular and apical akinesia with basal hyperkinesia.",
+          "available": true,
+          "sha256": "632d2275d4d1c98bc2abcfcf4de0fb88e76b0f98847236e52e602f79e97f88f4",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM2_ESM.mp4?md5=230d929891705ba03d8380c18301d808",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "MOESM3",
+          "path": "patients/90000002/supplemental/12872_2021_2239_MOESM3_ESM.mp4",
+          "caption": "Additional file 3. Follow up echocardiography exam: parasternal long axis view showing full recovery with no regional wall motion abnormality.",
+          "available": true,
+          "sha256": "c352fa1e06bf946120a5373e51352a9c532ecd2f7fa46e83137c99064b3a7eba",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM3_ESM.mp4?md5=cc5133005b8ff032709fe3bd2c4fd36d",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "id": "MOESM4",
+          "path": "patients/90000002/supplemental/12872_2021_2239_MOESM4_ESM.mp4",
+          "caption": "Additional file 4. Follow up echocardiography exam: apical four chamber view showing full recovery with no regional wall motion abnormality.",
+          "available": true,
+          "sha256": "2038d3541f56fea4454a5abc7ad167ff3ed4eb10884b5974614d1c35e383d614",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM4_ESM.mp4?md5=411c55d40462b873d84132f030a09c8b",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "review_bundle_pdf": "patients/90000002/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000002/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000002/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000003",
+      "name": "Vikram Shah",
+      "age": 55,
+      "sex": "M",
+      "specialty": "Renal / metabolic",
+      "pmcid": "PMC8675570",
+      "figures": [
+        {
+          "document_id": "90000003-FIG1",
+          "figure_id": "FIG1",
+          "path": "patients/90000003/images/cureus-0013-00000019635-i01.jpg",
+          "available": true,
+          "sha256": "0508d3f0ec2d4c27c3aa2c94285728bd9fe0312ae0f96f65f2ec245b51be6829",
+          "caption": "Coronal view: Left obstructing ureteropelvic junction calculi and bilateral hydronephrosis",
+          "same_published_patient": true,
+          "pmcid": "PMC8675570",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i01.jpg?md5=289a035de8458a37bd1cadf34dd63eba",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000003-FIG2",
+          "figure_id": "FIG2",
+          "path": "patients/90000003/images/cureus-0013-00000019635-i02.jpg",
+          "available": true,
+          "sha256": "02c2ebf0c26db525acbdf3247049003f7d32343e1830e5ea16c286b97190995d",
+          "caption": "Transverse view: Left ureteropelvic junction calculi",
+          "same_published_patient": true,
+          "pmcid": "PMC8675570",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i02.jpg?md5=e6f4e56371080b1c854a9ef634c47c6c",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000003-FIG3",
+          "figure_id": "FIG3",
+          "path": "patients/90000003/images/cureus-0013-00000019635-i03.jpg",
+          "available": true,
+          "sha256": "6fe732408d415b3f939ba5b13986d79fddfdd9eee1081da21eb2ffc8c0247948",
+          "caption": "Transverse view: Right ureterovesical junction stone",
+          "same_published_patient": true,
+          "pmcid": "PMC8675570",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i03.jpg?md5=a236bf194fe265907c222a696f54ca8f",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Metformin",
+        "Amlodipine",
+        "Losartan",
+        "Atenolol"
+      ],
+      "medicine_scope": "Home medicines reported at the historical presentation, not discharge or current medicines. Metformin toxicity was suspected in this case; this fixture is not an instruction to take it.",
+      "visit_date": "2026-11-06",
+      "source": {
+        "pmcid": "PMC8675570",
+        "doi": "10.7759/cureus.19635",
+        "title": "Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity",
+        "authors": [
+          "Umar Rashid",
+          "Erin M Marra",
+          "Vu H Tran"
+        ],
+        "citation": "Umar Rashid, Erin M Marra, Vu H Tran. Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity. https://doi.org/10.7759/cureus.19635",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675570/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "license_statement": "Copyright © 2021, Rashid et al.2021Rashid et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "b1182bbe8663855635eff0973cf23d1addb484c58272495870c64cd3f07d26ca",
+        "source_xml_path": "sources/PMC8675570/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000003",
+        "fictional_name": "Vikram Shah",
+        "fictional_visit_date": "2026-11-06",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+      },
+      "documents": [
+        {
+          "document_id": "90000003-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000003/records/case_history.txt",
+          "sha256": "78468d8d41211b41e341eac5e9e53eca1093645a4e5d0c49bb609937cb9f515f",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC8675570. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000003-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000003/records/imaging_descriptions.txt",
+          "sha256": "f26d271395be40cfe0596106ed8ef9d33b630d4cd0c4c298a3a286507632bfe2",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC8675570. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000003",
+        "name": "Vikram Shah",
+        "visit_date": "2026-11-06",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000003/prescriptions/prescription.png",
+        "pdf_path": "patients/90000003/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC8675570",
+        "medicine_reference": [
+          "Metformin",
+          "Amlodipine",
+          "Losartan",
+          "Atenolol"
+        ],
+        "medicine_scope": "Home medicines reported at the historical presentation, not discharge or current medicines. Metformin toxicity was suspected in this case; this fixture is not an instruction to take it.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Sudden breathlessness with three days of lumbar back pain and two episodes of vomiting.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "three days of non-radiating lumbar back pain and two episodes of non-bloody emesis"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Hypertension and type 2 diabetes mellitus.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "His medical history included hypertension and type 2 diabetes mellitus."
+          },
+          {
+            "section": "Medicines reported before admission",
+            "rendered_text": "Metformin, amlodipine, losartan and atenolol. This is the recorded pre-admission list.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "Creatinine 14.7 mg/dL and potassium 6.1 mmol/L. CT identified bilateral obstructing stones with hydronephrosis.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "creatinine 14.7 mg/dL"
+          },
+          {
+            "section": "Previous treatment / course",
+            "rendered_text": "Bilateral nephrostomy and dialysis/CRRT; bilateral ureteral stents were placed on day six.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "Urology performed a cystoscopy with bilateral ureteral stent placement and removal of bilateral percutaneous nephrostomy tubes."
+          },
+          {
+            "section": "Outcome / follow-up",
+            "rendered_text": "Discharged home on day eight. Urology follow-up was planned in 1-2 weeks.",
+            "document_id": "90000003-HISTORY",
+            "supporting_quote": "he was discharged home with urology follow-up in 1-2 weeks."
+          }
+        ],
+        "pdf_sha256": "acff59402374fa242023a883c9ff849dcc4275ecc919b697a8ec16637c7f7c1e",
+        "image_sha256": "ab26c81b32259f700c62bfd5f94fae5efecf16feb1b5df38f626120bc0803daf"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000003/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000003/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000003/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000004",
+      "name": "Suresh Nair",
+      "age": 82,
+      "sex": "M",
+      "specialty": "Mixed cardiac / renal",
+      "pmcid": "PMC5859714",
+      "figures": [
+        {
+          "document_id": "90000004-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000004/images/12872_2018_791_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "d2cf2c4e3264592ce4c31dbc755c1f4e4a189776e4895d42ba0a7fe8645fe93a",
+          "caption": "Preoperative findings. a Chest X-ray. b Electrocardiography",
+          "same_published_patient": true,
+          "pmcid": "PMC5859714",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig1_HTML.jpg?md5=560c8668da0f625cb4850b4aadb47524",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000004-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000004/images/12872_2018_791_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "880429a99ce7621888df6a0cb7a5a3a821de64b1ab4061624bf0bbb8db286b9c",
+          "caption": "Two-dimensional echocardiography findings. a Before the TAVR procedure, echocardiography showed degenerative change in the aortic valve with severe calcification and left ventricular hypertrophy. b The aortic valve area was 0.69 cm2 based on 2D planimetry. c The mean systolic pressure gradient was 16.3 mmHg and aortic valve area was 0.86 cm2 based on the continuity eq. RA: right atrium; LV: left ventricle; LA: left atrium",
+          "same_published_patient": true,
+          "pmcid": "PMC5859714",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig2_HTML.jpg?md5=811d3dc77e34da221e7e3121039c2855",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000004-Fig3",
+          "figure_id": "Fig3",
+          "path": "patients/90000004/images/12872_2018_791_Fig3_HTML.jpg",
+          "available": true,
+          "sha256": "b656abbf6386587159b6dfb962caac49967b51c043603dab55bc8ef91d767927",
+          "caption": "Three-dimensional transesophageal echocardiography findings. Annulus diameter was 23.5 mm",
+          "same_published_patient": true,
+          "pmcid": "PMC5859714",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig3_HTML.jpg?md5=234487dc42fdc6a066f2847ee0a4514f",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000004-Fig4",
+          "figure_id": "Fig4",
+          "path": "patients/90000004/images/12872_2018_791_Fig4_HTML.jpg",
+          "available": true,
+          "sha256": "6fd5d8b19ac733c07efd691f33be130550003ddb9335216cd192093d72e6f46e",
+          "caption": "Immediate post-procedural findings. a The aortogram revealed mild paravalvular aortic regurgitation (arrow). b Transesophageal echocardiography showed mild paravalvular aortic regurgitation (arrow)",
+          "same_published_patient": true,
+          "pmcid": "PMC5859714",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig4_HTML.jpg?md5=90cede5efce7c382408d054ae9e78ec4",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Dobutamine",
+        "Furosemide"
+      ],
+      "medicine_scope": "Inpatient infusions described before the procedure, not an outpatient prescription.",
+      "visit_date": "2026-11-08",
+      "source": {
+        "pmcid": "PMC5859714",
+        "doi": "10.1186/s12872-018-0791-7",
+        "title": "Emergency transcatheter aortic valve replacement for a patient with decompensated severe aortic stenosis accompanied by cardiorenal syndrome: a case report",
+        "authors": [
+          "Hongju Kim",
+          "Jung-Hee Lee"
+        ],
+        "citation": "Hongju Kim, Jung-Hee Lee. Emergency transcatheter aortic valve replacement for a patient with decompensated severe aortic stenosis accompanied by cardiorenal syndrome: a case report. https://doi.org/10.1186/s12872-018-0791-7",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5859714/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s). 2018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "60475473e2852687ad6a437947339ea700338587b50cc5fe726dfef65f6c70ea",
+        "source_xml_path": "sources/PMC5859714/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000004",
+        "fictional_name": "Suresh Nair",
+        "fictional_visit_date": "2026-11-08",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000004-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000004/records/case_history.txt",
+          "sha256": "a7034a9b7ce112f38ca7fac9c9078648f18c222e1127a6a8c6f425c10ac161b0",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC5859714. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000004-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000004/records/imaging_descriptions.txt",
+          "sha256": "2efb47dddc9bc118669187f60b32535dc30aeaab317ea5048c4841951ad9a4f9",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC5859714. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000004",
+        "name": "Suresh Nair",
+        "visit_date": "2026-11-08",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000004/prescriptions/prescription.png",
+        "pdf_path": "patients/90000004/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC5859714",
+        "medicine_reference": [
+          "Dobutamine",
+          "Furosemide"
+        ],
+        "medicine_scope": "Inpatient infusions described before the procedure, not an outpatient prescription.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Aggravated breathlessness, NYHA functional class IV.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "aggravated dyspnea classified as New York Heart Association functional class IV"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Severe aortic stenosis diagnosed one year earlier; surgery had previously been declined.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "He has been diagnosed with severe AS 1"
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "Creatinine 3.8 mg/dL; initial EF 34%. Chest radiograph showed cardiomegaly and bilateral pulmonary edema.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "chest X-ray showed cardiomegaly with bilateral pulmonary edema"
+          },
+          {
+            "section": "Medicines / previous treatment",
+            "rendered_text": "Dobutamine and furosemide infusions were used before the valve procedure.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "intravenous dobutamine infusion with furosemide infusion"
+          },
+          {
+            "section": "Procedure / course",
+            "rendered_text": "Emergency transcatheter aortic valve replacement (TAVR). Post-procedure EF improved to 45%.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "we ultimately decided to perform emergent TAVR."
+          },
+          {
+            "section": "Outcome / follow-up",
+            "rendered_text": "Creatinine fell to 1.4 mg/dL. Discharged seven days after the procedure; follow-up echo at three months was stable.",
+            "document_id": "90000004-HISTORY",
+            "supporting_quote": "creatinine level was decreased to 1.4"
+          }
+        ],
+        "pdf_sha256": "a6b04867c7cd185bcf52d0124ae6fe421bef929617dfa4e1e2bd97688b49ff3b",
+        "image_sha256": "7fce71f5df065d8c4b95b295e2286cb556f7e350ef5f78afdb044d541bb9d507"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000004/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000004/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000004/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000005",
+      "name": "Meera Iyer",
+      "age": 66,
+      "sex": "F",
+      "specialty": "Mixed respiratory / renal",
+      "pmcid": "PMC8572681",
+      "figures": [
+        {
+          "document_id": "90000005-FIG1",
+          "figure_id": "FIG1",
+          "path": "patients/90000005/images/cureus-0013-00000018614-i01.jpg",
+          "available": true,
+          "sha256": "3590e0b8b8e847c7a220414f4984e469dfe86cafd8c127f0ebba147ab9824142",
+          "caption": "Computed tomography scan of the chest showed diffuse airspace opacities within the lungs bilaterally",
+          "same_published_patient": true,
+          "pmcid": "PMC8572681",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8572681.1/cureus-0013-00000018614-i01.jpg?md5=2a0960621ba799133b4739732ede58c7",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000005-FIG2",
+          "figure_id": "FIG2",
+          "path": "patients/90000005/images/cureus-0013-00000018614-i02.jpg",
+          "available": true,
+          "sha256": "e4ddb31f0aa6f3ceb31b1b0caa607dfd6c34ea05589d4fb2068445039d33fbb3",
+          "caption": "Kidney biopsy showed glomerular scarring (H&E staining)",
+          "same_published_patient": true,
+          "pmcid": "PMC8572681",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8572681.1/cureus-0013-00000018614-i02.jpg?md5=e20239b9a29fc63ccc9138b2b2c854c2",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Amlodipine"
+      ],
+      "medicine_scope": "Historical hypertension medicine reported by the source, not a new prescription.",
+      "visit_date": "2026-11-10",
+      "source": {
+        "pmcid": "PMC8572681",
+        "doi": "10.7759/cureus.18614",
+        "title": "Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies",
+        "authors": [
+          "Lucas Jiaxue Wang",
+          "Roberto Collazo-Maldonado"
+        ],
+        "citation": "Lucas Jiaxue Wang, Roberto Collazo-Maldonado. Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies. https://doi.org/10.7759/cureus.18614",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8572681/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "license_statement": "Copyright © 2021, Wang et al.2021Wang et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "18d8345fb9fe4ef499708d07b62ec063da583c8e145a3a8420874a796ab4eade",
+        "source_xml_path": "sources/PMC8572681/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000005",
+        "fictional_name": "Meera Iyer",
+        "fictional_visit_date": "2026-11-10",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+      },
+      "documents": [
+        {
+          "document_id": "90000005-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000005/records/case_history.txt",
+          "sha256": "e35ed2588fd5224a84b762edaf4a9bd21a0ab310d2aef9af0ddfbc6483e70f9a",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC8572681. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000005-TAB1",
+          "kind": "published_test_table",
+          "path": "patients/90000005/records/TAB1.txt",
+          "sha256": "8deded1cf20befcbc4222388cd2cc5fcc757940e89ab6b52ea59d4f8382f9ba3",
+          "source_date": null,
+          "provenance": "Original published case table from PMC8572681. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000005/records/TAB1.html"
+        },
+        {
+          "document_id": "90000005-TAB2",
+          "kind": "published_test_table",
+          "path": "patients/90000005/records/TAB2.txt",
+          "sha256": "38aa5613eea079725245e59f053e82d2e70b0e7ca6cc9035d83c4f4ba3491eb6",
+          "source_date": null,
+          "provenance": "Original published case table from PMC8572681. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000005/records/TAB2.html"
+        },
+        {
+          "document_id": "90000005-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000005/records/imaging_descriptions.txt",
+          "sha256": "8d92cb7f4807edae08f47b45df6917946af437306d639462a52d199ce06bfa9e",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC8572681. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000005",
+        "name": "Meera Iyer",
+        "visit_date": "2026-11-10",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000005/prescriptions/prescription.png",
+        "pdf_path": "patients/90000005/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC8572681",
+        "medicine_reference": [
+          "Amlodipine"
+        ],
+        "medicine_scope": "Historical hypertension medicine reported by the source, not a new prescription.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Worsening breathlessness and coughing blood over 24 hours, with fatigue.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "worsening shortness of breath and hemoptysis for the last 24 hours"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Hypertension; no known previous autoimmune or connective-tissue disease.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "She had no known history of autoimmune or connective tissue disease."
+          },
+          {
+            "section": "Medicine reported before admission",
+            "rendered_text": "Amlodipine for hypertension.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "Her background medical history consisted of hypertension controlled by amlodipine alone."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "CT: bilateral diffuse airspace opacities. Bronchoscopy: alveolar hemorrhage. Kidney biopsy: pauci-immune glomerulonephritis.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "Bronchoscopy showed diffuse alveolar hemorrhage."
+          },
+          {
+            "section": "Previous treatment / course",
+            "rendered_text": "The source describes IV methylprednisolone and cyclophosphamide; mechanical ventilation was required.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "after treatment with daily 60mg IV methylprednisolone and 1000mg/m2"
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Creatinine and hemoptysis improved; discharged on home oxygen.",
+            "document_id": "90000005-HISTORY",
+            "supporting_quote": "patient was discharged on home oxygen."
+          }
+        ],
+        "pdf_sha256": "b0998def1a4e78f8dd2425de29e8a4bf70eea68f0a9c00db821c265b66cb7812",
+        "image_sha256": "1dce8f797810f34caa89b5284cf7840b0867d97fe53ca5bb3cb1f81f97233257"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [
+        "TAB1",
+        "TAB2"
+      ],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000005/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000005/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000005/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000006",
+      "name": "Rahul Desai",
+      "age": 24,
+      "sex": "M",
+      "specialty": "Neurology / autoimmune encephalitis",
+      "pmcid": "PMC9999510",
+      "figures": [
+        {
+          "document_id": "90000006-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000006/images/12883_2023_3129_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "ae0e08c70b7edce6e4a08bdb5b1c5245ca3aa4eac4875f6dcc21a8f1d95e6cf7",
+          "caption": "A Coronal brain MRI T1-weighted images with gadolinium contrast on April 13 (Day 0) demonstrate leptomeningeal enhancement (arrows). These findings were transient and were not demonstrated on an MRI scan on April 19 (Day 7). Usually, leptomeningeal enhancement is suggestive of infection, vasculitis or neurosarcoidosis; however, the results of a comprehensive screening for these conditions were normal. It was particularly important to exclude herpes CNS infection (HSV 1, HSV 2, HHV 6,7) because these infections can precede or coexist with AE [4]. B Coronal brain MRI T2-weighted FLAIR images on April 19 (Day 7) demonstrate bilateral hyperintensities in the medial temporal region (arrows), suggesting limbic encephalitis",
+          "same_published_patient": true,
+          "pmcid": "PMC9999510",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC9999510.1/12883_2023_3129_Fig1_HTML.jpg?md5=50158cd45eb8f285e69d699c9c3888d1",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000006-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000006/images/12883_2023_3129_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "1a1740dae16dfcabd62bc4275b0319a25bc9c3d77491171611e4b86712eee733",
+          "caption": "Overview of the clinical course and treatment of autoimmune encephalitis in a 24-year-old male. While initially testing positive for AMPA receptor antibodies and subsequently for NMDA receptor antibodies, the patient tested positive for both AMPA and NMDA receptor antibodies approximately 3 months after his clinical presentation of encephalitis symptoms. CSF: cerebrospinal fluid, IVIG: intravenous immunoglobulin treatment, RTX: rituximab",
+          "same_published_patient": true,
+          "pmcid": "PMC9999510",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC9999510.1/12883_2023_3129_Fig2_HTML.jpg?md5=870d7951d3c37b17e5c41925ec2492f8",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Pyridostigmine",
+        "Prednisolone"
+      ],
+      "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+      "visit_date": "2026-11-12",
+      "source": {
+        "pmcid": "PMC9999510",
+        "doi": "10.1186/s12883-023-03129-2",
+        "title": "AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report",
+        "authors": [
+          "Jakob Schäfer",
+          "Peter Brøgger Christensen",
+          "Kimmo Jensen"
+        ],
+        "citation": "Jakob Schäfer, Peter Brøgger Christensen, Kimmo Jensen. AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report. https://doi.org/10.1186/s12883-023-03129-2",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999510/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s) 2023https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "e2415eabcde3952a1101b10266d7865a3f9af8e299c4c194f60380871533d21e",
+        "source_xml_path": "sources/PMC9999510/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000006",
+        "fictional_name": "Rahul Desai",
+        "fictional_visit_date": "2026-11-12",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000006-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000006/records/case_history.txt",
+          "sha256": "0db03c9078782eacec224b3aceb0e80851141ee698da0e18d7045f4fd9e02f3b",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC9999510. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000006-Tab1",
+          "kind": "published_test_table",
+          "path": "patients/90000006/records/Tab1.txt",
+          "sha256": "5b70938975567e7251e4a052416c38f0d6efbcb321ec70f3fad7634cfb26804e",
+          "source_date": null,
+          "provenance": "Original published case table from PMC9999510. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000006/records/Tab1.html"
+        },
+        {
+          "document_id": "90000006-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000006/records/imaging_descriptions.txt",
+          "sha256": "a1c3ffee34d298c0d27bf525a0908853e2fa235de83049c98a269731fd7c09a8",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC9999510. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000006",
+        "name": "Rahul Desai",
+        "visit_date": "2026-11-12",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000006/prescriptions/prescription.png",
+        "pdf_path": "patients/90000006/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC9999510",
+        "medicine_reference": [
+          "Pyridostigmine",
+          "Prednisolone"
+        ],
+        "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Diplopia and eyelid drooping for two weeks; memory and behavioral changes developed three months later.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "presented with diplopia and eye lid ptosis for 2"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Initially healthy, with no previous autoimmune disease history. Initial testing suggested ocular myasthenia gravis.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "without a previous autoimmune disease history"
+          },
+          {
+            "section": "Previous medicines / treatment",
+            "rendered_text": "Pyridostigmine and oral prednisolone initially improved the ocular symptoms.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "Treatment with pyridostigmine and oral prednisolone improved the symptoms."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "MRI and CSF findings evolved over time. AMPA and later NMDA receptor antibodies were detected.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "a strong positive reaction for AMPAR in serum and CSF"
+          },
+          {
+            "section": "Previous hospital course",
+            "rendered_text": "Immunotherapy, temporary ventilation and later thymectomy were described; rehabilitation followed prolonged hospitalization.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "endoscopic thymectomy was performed."
+          },
+          {
+            "section": "Outcome / follow-up",
+            "rendered_text": "Near-complete recovery at one year, with residual memory difficulty. He returned to engineering studies.",
+            "document_id": "90000006-HISTORY",
+            "supporting_quote": "he was able to return to his engineering studies."
+          }
+        ],
+        "pdf_sha256": "d55408bcae87d492be6b3d67825a06b89cd49b3ab206f0eeddbfb7d2ae68e597",
+        "image_sha256": "1a153dc56857799a460e4ed72a119a98cb79118c14464454ef73b0602b6df10d"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [
+        "Tab1"
+      ],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000006/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000006/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000006/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000007",
+      "name": "Manoj Patel",
+      "age": 40,
+      "sex": "M",
+      "specialty": "Gastrointestinal / recurrent pancreatitis",
+      "pmcid": "PMC8960545",
+      "figures": [
+        {
+          "document_id": "90000007-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000007/images/40792_2022_1404_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "c4c17dbd04c244b121b64f73fa793de6c736ffb1dbdb3c365d33a7a1e6b9b57e",
+          "caption": "Findings of abdominal computed tomography. CT revealed a 25-mm-large mass lesion with contrast effect from the anterior wall of the gastric pylorus to the duodenum (yellow arrow). From the CT image, it is difficult to distinguish the continuity between the tumor and the pancreatic head, which looks more like a tumor. CT computed tomography",
+          "same_published_patient": true,
+          "pmcid": "PMC8960545",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig1_HTML.jpg?md5=e64fe783460fb18d833c3951b374b596",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000007-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000007/images/40792_2022_1404_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "c530223c301a9dea56d60e5dd05bfa8529e90dfcd1a6b9e730fa84cec5a46dc9",
+          "caption": "Findings of endoscopic ultrasonography (EUS). A EUS revealed a mass-like lesion in the gastric pylorus with continuity with the gastric wall, which was 26.7 × 20.0 mm in size. B The tumorous lesion (T) was suspected to be continuous with the pancreatic parenchyma (P) with a partial thickness of approximately 5 mm (yellow arrow)",
+          "same_published_patient": true,
+          "pmcid": "PMC8960545",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig2_HTML.jpg?md5=3d8940d34a8e40b44c69ed46e2c1966d",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000007-Fig3",
+          "figure_id": "Fig3",
+          "path": "patients/90000007/images/40792_2022_1404_Fig3_HTML.jpg",
+          "available": true,
+          "sha256": "f6b176a2c225056b2f7c35381dbbd2213fe9ed8810d6e39104d534bc04dd1258",
+          "caption": "Findings of upper gastrointestinal endoscopy. The endoscopic findings were normal and did not show an submucosal tumor like mass as seen in an ectopic pancreas",
+          "same_published_patient": true,
+          "pmcid": "PMC8960545",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig3_HTML.jpg?md5=001afafd116ea3a2d5ace16f22ff4f7b",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000007-Fig4",
+          "figure_id": "Fig4",
+          "path": "patients/90000007/images/40792_2022_1404_Fig4_HTML.jpg",
+          "available": true,
+          "sha256": "c007aa5c01e6c975ed731b0d37c7e134fe5ba77012f02c0807391f2b3107801e",
+          "caption": "Intraoperative findings. A Intraoperative findings showed a broad extension of the pancreatic parenchyma from the pancreatic head to the anterior gastric side of the gastric pylorus to the duodenal bulb. Slight inflammatory changes were observed around the pyloric ring (blue dotted circle). B The great omentum was resected to confirm the continuity between the pancreatic head and the pancreatic tissue extending to the pyloric ring",
+          "same_published_patient": true,
+          "pmcid": "PMC8960545",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC8960545.1/40792_2022_1404_Fig4_HTML.jpg?md5=beb735b70fdbf53ee2e1915ab7ee6b97",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [],
+      "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+      "visit_date": "2026-11-14",
+      "source": {
+        "pmcid": "PMC8960545",
+        "doi": "10.1186/s40792-022-01404-x",
+        "title": "Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report",
+        "authors": [
+          "Takuto Yoshida",
+          "Hideki Kawamura",
+          "Kazuhiro Mino",
+          "Yuji Konishi",
+          "Tomoya Saito",
+          "Yuichi Shimizu",
+          "Akinobu Taketomi"
+        ],
+        "citation": "Takuto Yoshida, Hideki Kawamura, Kazuhiro Mino, Yuji Konishi, Tomoya Saito, Yuichi Shimizu, Akinobu Taketomi. Pancreatic morphological abnormality that was challenging to differentiate from an ectopic pancreas: a case report. https://doi.org/10.1186/s40792-022-01404-x",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960545/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s) 2022https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "3e93867976762c8baf4a3a05574e76f5f1db52e880f291a6f1f748fd44779837",
+        "source_xml_path": "sources/PMC8960545/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000007",
+        "fictional_name": "Manoj Patel",
+        "fictional_visit_date": "2026-11-14",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000007-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000007/records/case_history.txt",
+          "sha256": "8bdda47747df1f6745b4374a94fc78227e32172815b014aab6b94066b061e6b1",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC8960545. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000007-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000007/records/imaging_descriptions.txt",
+          "sha256": "d08a403dbc9f33f39d962c78f0305b0700c3cedd6bbe311b2fe76a601421d8bf",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC8960545. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000007",
+        "name": "Manoj Patel",
+        "visit_date": "2026-11-14",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000007/prescriptions/prescription.png",
+        "pdf_path": "patients/90000007/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC8960545",
+        "medicine_reference": [],
+        "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Epigastric pain starting the previous day, with two previous episodes of acute pancreatitis.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "presented with epigastric pain experienced since the day before the visit."
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Recurrent pancreatitis; no history of heavy alcohol consumption or regular medication.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "he had no history of heavy alcohol consumption or regular medication."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "CT and endoscopic ultrasound showed a mass-like region near the gastric pylorus; pancreatic continuity was uncertain.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "Preoperative endoscopic ultrasound (EUS) revealed a mass-like lesion in the gastric pylorus"
+          },
+          {
+            "section": "Previous treatment",
+            "rendered_text": "Fasting and antibiotics improved pancreatitis, but similar episodes recurred.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "pancreatitis disappeared in a few days by implementing fasting and administering antibiotics"
+          },
+          {
+            "section": "Procedure / hospital course",
+            "rendered_text": "A distal gastrectomy was planned, but resection was not performed. Exploration confirmed continuity with the pancreatic head.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "was completed only by exploratory laparoscopy."
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Uneventful recovery and discharge on postoperative day four. No further pancreatitis flare was reported at publication.",
+            "document_id": "90000007-HISTORY",
+            "supporting_quote": "the patient was discharged on postoperative day 4."
+          }
+        ],
+        "pdf_sha256": "54173b9bc8c2fe73883f097beecfc608fa1c1754905779bce3220b7e0ba2a2e3",
+        "image_sha256": "182e1353d81a838187b345985072af9b85320d9f9f04a986e25b9f73c6588f8c"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000007/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000007/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000007/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000008",
+      "name": "Nisha Shah",
+      "age": 34,
+      "sex": "F",
+      "specialty": "Diabetes / infection / renal",
+      "pmcid": "PMC6990560",
+      "figures": [
+        {
+          "document_id": "90000008-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000008/images/12894_2020_575_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "91b5b9a473d9b3862c4555a5dab53bd7fff2080730f912b3c7b0b1800a48273a",
+          "caption": "Show the non-contrast urinary CT scans during hospital admission",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig1_HTML.jpg?md5=6835fb25658c02fb6ddcd54ef2524052",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000008-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000008/images/12894_2020_575_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "5ac5980d7cf8e86de93e012dfbfd7a306a4cfb4ca07678c47f410e03620a94b0",
+          "caption": "Show the non-contrast urinary CT scans during hospital admission",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig2_HTML.jpg?md5=b28754ee56003fa0012b8d541e73d6fd",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000008-Fig3",
+          "figure_id": "Fig3",
+          "path": "patients/90000008/images/12894_2020_575_Fig3_HTML.jpg",
+          "available": true,
+          "sha256": "ee1d20ae0baa3fa0bc021df46639d327c4873e927ced309575a52afcce4c8d42",
+          "caption": "Show the non-contrast urinary CT scans during hospital admission",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig3_HTML.jpg?md5=59b6e1adc4cf015dee13115fa0e0dcc0",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000008-Fig4",
+          "figure_id": "Fig4",
+          "path": "patients/90000008/images/12894_2020_575_Fig4_HTML.jpg",
+          "available": true,
+          "sha256": "e69c8453eacaa85147943f6b0274d07a6c5063a2e79d8ccbf7b22ac4bc6f7c54",
+          "caption": "Shows the repeat non-contrast CT scan before hospital discharge",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig4_HTML.jpg?md5=b9f11cc244072bddd148b27c8fd8fe50",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000008-Fig5",
+          "figure_id": "Fig5",
+          "path": "patients/90000008/images/12894_2020_575_Fig5_HTML.jpg",
+          "available": true,
+          "sha256": "b7f9448ae8b94f5f5f72dc74c7cce9e26030d4c7c90c01903f44220841572290",
+          "caption": "Shows the repeat non-contrast CT scan after the first percutaneous nephroscopy",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig5_HTML.jpg?md5=b61419eb01a7d1de28f28042f7fa88db",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000008-Fig6",
+          "figure_id": "Fig6",
+          "path": "patients/90000008/images/12894_2020_575_Fig6_HTML.jpg",
+          "available": true,
+          "sha256": "374dc6dc682078ea6b86073bbbe5868719b9e96b20f84f3da41909e98f51fa40",
+          "caption": "Shows the repeat non-contrast CT scan after the second percutaneous nephroscopy",
+          "same_published_patient": true,
+          "pmcid": "PMC6990560",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig6_HTML.jpg?md5=194c1191efaee298933024271c3490e2",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Insulin",
+        "Meropenem"
+      ],
+      "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+      "visit_date": "2026-11-16",
+      "source": {
+        "pmcid": "PMC6990560",
+        "doi": "10.1186/s12894-020-0575-0",
+        "title": "Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review",
+        "authors": [
+          "Yuanhao Song",
+          "Xingping Shen"
+        ],
+        "citation": "Yuanhao Song, Xingping Shen. Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review. https://doi.org/10.1186/s12894-020-0575-0",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990560/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s). 2020https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "59d431be18a2aa98196d9937cdba8038a22f052ecadd541ca41b419cc2fd7987",
+        "source_xml_path": "sources/PMC6990560/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000008",
+        "fictional_name": "Nisha Shah",
+        "fictional_visit_date": "2026-11-16",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000008-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000008/records/case_history.txt",
+          "sha256": "f03a609282893e5bb2e2eae3647c8aaf111048c4f2849c68b6069b4b7a3121b8",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC6990560. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000008-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000008/records/imaging_descriptions.txt",
+          "sha256": "358c43f79a30e57811cccd3cd2a45d9835fefd0d96a97b538d4e759c40ea64d2",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC6990560. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000008",
+        "name": "Nisha Shah",
+        "visit_date": "2026-11-16",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000008/prescriptions/prescription.png",
+        "pdf_path": "patients/90000008/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC6990560",
+        "medicine_reference": [
+          "Insulin",
+          "Meropenem"
+        ],
+        "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Abdominal pain, chills, fever, chest tightness and breathlessness after eating contaminated food two days earlier.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "abdominal pain, chills, fever, chest tightness, and shortness of breath"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Type 1 diabetes for 19 months, inconsistent insulin use, and recently identified kidney stones.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "She had a medical history of type I diabetes for 19"
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "Severe ketoacidosis. Blood culture grew E. coli; urine culture was negative. CT showed right-sided stones and hydronephrosis.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "Blood culture identified Escherichia coli."
+          },
+          {
+            "section": "Previous medicines / treatment",
+            "rendered_text": "IV insulin corrected ketoacidosis. Antibiotic treatment was escalated to meropenem after blood-culture results.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "Cefoperazone sulbactam was upgraded to meropenem."
+          },
+          {
+            "section": "Procedures / course",
+            "rendered_text": "Initial drainage was declined. Percutaneous stone procedures were performed one and two months after discharge.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "the patient underwent percutaneous nephrolithotomy"
+          },
+          {
+            "section": "Outcome / follow-up",
+            "rendered_text": "At three months, renal function was normal and blood glucose control was stable.",
+            "document_id": "90000008-HISTORY",
+            "supporting_quote": "clinical follow-up checks detect normal renal function and stable blood glucose control."
+          }
+        ],
+        "pdf_sha256": "4d1219a4eb66fca7fa7d8256b8877b6474225ce525044e1655b8709d8a33611d",
+        "image_sha256": "62be4e0897b01aed854205a42c0e2e1abc14e79dba1e69df62070d6d18d1bfa7"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000008/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000008/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000008/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000009",
+      "name": "Kavita Sen",
+      "age": 51,
+      "sex": "F",
+      "specialty": "Liver / treatment-associated pancreatitis",
+      "pmcid": "PMC5984416",
+      "figures": [
+        {
+          "document_id": "90000009-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000009/images/40780_2018_111_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "77e5b64ea185f90622ba697e38ff4c0475ce3cb1200edb97afe6c79fe552dad2",
+          "caption": "The clinical course of the present patient, with laboratory data and details of methylprednisolone pulse therapy and subsequent oral prednisolone. Each of the important clinical events occurred during the clinical course of the patient was described by “days” after the patient’s first visit to our hospital. Abbreviations: CT = computed tomography, T-Bil = serum total bilirubin, ALT = serum alanine aminotransferase, Amy = serum amylase, mPSL = methylprednisolone, PSL = prednisolone, PT = prothrombin time",
+          "same_published_patient": true,
+          "pmcid": "PMC5984416",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5984416.1/40780_2018_111_Fig1_HTML.jpg?md5=a61083c8bf1534d76a1e8312776fd7df",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        },
+        {
+          "document_id": "90000009-Fig2",
+          "figure_id": "Fig2",
+          "path": "patients/90000009/images/40780_2018_111_Fig2_HTML.jpg",
+          "available": true,
+          "sha256": "4cd417f84ebd9158fd773f226f39fd6aebfda7571ca6bfebd5260f6caf4422c4",
+          "caption": "The CT image taken on Day 23 showing edematous changes around the head of pancreas (denoted by arrows). The finding is compatible with a diagnosis of acute pancreatitis",
+          "same_published_patient": true,
+          "pmcid": "PMC5984416",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC5984416.1/40780_2018_111_Fig2_HTML.jpg?md5=3f78e2c8d94216dc3fe764a4bde678c6",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Methylprednisolone",
+        "Prednisolone",
+        "Famotidine"
+      ],
+      "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+      "visit_date": "2026-11-18",
+      "source": {
+        "pmcid": "PMC5984416",
+        "doi": "10.1186/s40780-018-0111-5",
+        "title": "Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature",
+        "authors": [
+          "Daisuke Nango",
+          "Hiroki Nakashima",
+          "Yukifumi Hirose",
+          "Masaaki Shiina",
+          "Hirotoshi Echizen"
+        ],
+        "citation": "Daisuke Nango, Hiroki Nakashima, Yukifumi Hirose, Masaaki Shiina, Hirotoshi Echizen. Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature. https://doi.org/10.1186/s40780-018-0111-5",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984416/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s). 2018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "b72eefa5eb82d8f2fab1bc695fa2fef7359ce704bf6bfb23f4b29990e8e4a8fa",
+        "source_xml_path": "sources/PMC5984416/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000009",
+        "fictional_name": "Kavita Sen",
+        "fictional_visit_date": "2026-11-18",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000009-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000009/records/case_history.txt",
+          "sha256": "ca99fd84c0fbe02e09de8ac1af230d3d75f33b5c620ec040d951e632208b7cc9",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC5984416. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000009-Tab1",
+          "kind": "published_test_table",
+          "path": "patients/90000009/records/Tab1.txt",
+          "sha256": "9a21c0f7aaa3013431e3f24ec96b1b088b935cba832644b8e2ec7d28168f2486",
+          "source_date": null,
+          "provenance": "Original published case table from PMC5984416. Row/cell order preserved; see source XML for merged-cell semantics.",
+          "html_path": "patients/90000009/records/Tab1.html"
+        },
+        {
+          "document_id": "90000009-Tab2",
+          "kind": "published_literature_comparison",
+          "path": "patients/90000009/records/Tab2.txt",
+          "sha256": "68047923d24035ddd265ecf92749bf54f31166757033f8426ab091d57bc22c4a",
+          "source_date": null,
+          "provenance": "Literature comparison from PMC5984416. Includes other patients; not patient-specific evidence. Excluded from the default Record-QA packet.",
+          "context_only": true,
+          "html_path": "patients/90000009/records/Tab2.html"
+        },
+        {
+          "document_id": "90000009-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000009/records/imaging_descriptions.txt",
+          "sha256": "243ac7e4c5442062cb1c6975c8cf185bde45b4f83e32832521aabbaccab93a49",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC5984416. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000009",
+        "name": "Kavita Sen",
+        "visit_date": "2026-11-18",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000009/prescriptions/prescription.png",
+        "pdf_path": "patients/90000009/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC5984416",
+        "medicine_reference": [
+          "Methylprednisolone",
+          "Prednisolone",
+          "Famotidine"
+        ],
+        "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Fatigue, jaundice and back pain, followed by worsening liver function.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "fatigue, overt jaundice, and back pain"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Previous cholecystectomy and uterine myoma. No medicines were being taken at the first visit.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "She was taking no medications."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "Liver biopsy supported probable autoimmune hepatitis. Later CT showed pancreatic-head swelling with elevated pancreatic enzymes.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "a percutaneous fine-needle aspiration biopsy of the liver was performed."
+          },
+          {
+            "section": "Previous medicines / treatment",
+            "rendered_text": "Methylprednisolone pulse therapy, followed by oral prednisolone and famotidine.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "oral prednisolone was started at 40"
+          },
+          {
+            "section": "Hospital course / uncertainty",
+            "rendered_text": "Pancreatitis developed after steroid treatment. A steroid association was suspected; prednisolone was tapered.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "Assuming that the development of acute pancreatitis was associated with administration of corticosteroids"
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Discharged on maintenance prednisolone, with no detected reactivation of hepatitis during taper monitoring.",
+            "document_id": "90000009-HISTORY",
+            "supporting_quote": "the patient was discharged from hospital with a maintenance dose of prednisolone"
+          }
+        ],
+        "pdf_sha256": "1bb3c1774df4845ea58d55e914b06bf6493b997e92dca69af15973acf49f83a9",
+        "image_sha256": "bfe630431b3890c9e4b95f08c0fd9677964560cb104aab2e786dbe0361c808e5"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [
+        "Tab1",
+        "Tab2"
+      ],
+      "complete": true,
+      "supplements": [],
+      "review_bundle_pdf": "patients/90000009/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000009/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000009/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000010",
+      "name": "Imran Khan",
+      "age": 46,
+      "sex": "M",
+      "specialty": "Hematology / vitamin B12 deficiency",
+      "pmcid": "PMC6169071",
+      "figures": [
+        {
+          "document_id": "90000010-Fig1",
+          "figure_id": "Fig1",
+          "path": "patients/90000010/images/13256_2018_1815_Fig1_HTML.jpg",
+          "available": true,
+          "sha256": "493c98db263ef1ba0d3e2f2ae80dc5638942171ae8d3adab910b53059f60a1a6",
+          "caption": "Blood smear obtained a week after the beginning of the treatment showing marked anisopoikilocytosis with few teardrop cells (5%) and disappearance of schistocytes",
+          "same_published_patient": true,
+          "pmcid": "PMC6169071",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6169071.1/13256_2018_1815_Fig1_HTML.jpg?md5=3c8d2fc351e3f729aa2da53fcd8ea655",
+          "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+          "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+        }
+      ],
+      "medicine_reference": [
+        "Vitamin B12"
+      ],
+      "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+      "visit_date": "2026-11-20",
+      "source": {
+        "pmcid": "PMC6169071",
+        "doi": "10.1186/s13256-018-1815-8",
+        "title": "Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report",
+        "authors": [
+          "Jennifer Vanoli",
+          "Andrea Carrer",
+          "Roberto Martorana",
+          "Guido Grassi",
+          "Michele Bombelli"
+        ],
+        "citation": "Jennifer Vanoli, Andrea Carrer, Roberto Martorana, Guido Grassi, Michele Bombelli. Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report. https://doi.org/10.1186/s13256-018-1815-8",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169071/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_statement": "© The Author(s). 20182018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+        "retrieved_on": "2026-12-10",
+        "source_xml_sha256": "2ac26deb763a6ce2e534e4363d7f9c6e22daa07bb6b986b2e7f18bf32cea5ce6",
+        "source_xml_path": "sources/PMC6169071/article.xml",
+        "is_retracted": false,
+        "fictional_hospital_id": "90000010",
+        "fictional_name": "Imran Khan",
+        "fictional_visit_date": "2026-11-20",
+        "original_patient_name": null,
+        "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+        "license_note": null
+      },
+      "documents": [
+        {
+          "document_id": "90000010-HISTORY",
+          "kind": "published_case_history",
+          "path": "patients/90000010/records/case_history.txt",
+          "sha256": "918966d828ffa5c234a4bb61f525e005314be942d2bb6fb9526f28c3993911fc",
+          "source_date": null,
+          "provenance": "Full case-presentation narrative from PMC6169071. Published historical episode; not a new symptom report or original EHR discharge summary."
+        },
+        {
+          "document_id": "90000010-IMAGING-TEXT",
+          "kind": "published_figure_captions",
+          "path": "patients/90000010/records/imaging_descriptions.txt",
+          "sha256": "e4483f31582376e3649dfd0230be735263c4d68994b5b83162e2636f5fa0859a",
+          "source_date": null,
+          "provenance": "Original figure captions from PMC6169071. Text evidence, not an independent model reading of pixels or an original radiology report."
+        }
+      ],
+      "prescription": {
+        "patient_id": "90000010",
+        "name": "Imran Khan",
+        "visit_date": "2026-11-20",
+        "identity_is_fictional": true,
+        "date_is_fictional": true,
+        "image_path": "patients/90000010/prescriptions/prescription.png",
+        "pdf_path": "patients/90000010/prescriptions/prescription.pdf",
+        "source_pmcid": "PMC6169071",
+        "medicine_reference": [
+          "Vitamin B12"
+        ],
+        "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+        "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+        "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+        "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+        "rendered_sections": [
+          {
+            "section": "Presenting complaint",
+            "rendered_text": "Progressive fatigue, aches and finger paresthesia, with severe anemia found during assessment.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "progressive fatigue, arthromyalgia, upper finger paresthesia"
+          },
+          {
+            "section": "Relevant history",
+            "rendered_text": "Previous cocaine and alcohol use; former smoker. No prior comorbidities or medication use were reported.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "he did not take any medication prior to hospital admission."
+          },
+          {
+            "section": "Investigations",
+            "rendered_text": "Severe normocytic anemia, hemolysis and renal impairment. Vitamin B12 was extremely low.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "extremely low, barely detectable, plasma levels"
+          },
+          {
+            "section": "Previous treatment",
+            "rendered_text": "Hydration and blood transfusions were followed by intramuscular vitamin B12 treatment.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "we started intramuscular vitamin B12"
+          },
+          {
+            "section": "Further investigations",
+            "rendered_text": "Bone marrow aspiration and upper endoscopy were performed. Endoscopy showed gastric corpus atrophy.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "upper endoscopy showed moderate gastric corpus atrophy"
+          },
+          {
+            "section": "Outcome",
+            "rendered_text": "Discharged after two weeks with normal renal function and improved blood counts; moderate anemia persisted.",
+            "document_id": "90000010-HISTORY",
+            "supporting_quote": "We discharged our asymptomatic patient 2 weeks after admission"
+          }
+        ],
+        "pdf_sha256": "01a9068011c66c2636d23e13b1030fb936d8ee8371dc316847d00af72270d8e2",
+        "image_sha256": "6708095cf13e585823300376e98c8b935a7e59d393bc02ca3b2bd2fd9fac9c8a"
+      },
+      "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+      "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+      "tables": [],
+      "complete": true,
+      "supplements": [
+        {
+          "id": "MOESM1",
+          "path": "patients/90000010/supplemental/13256_2018_1815_MOESM1_ESM.pdf",
+          "caption": "Figure S1. Timeline of the diagnostic and therapeutic flow of the present case report. (PDF 101 kb)",
+          "available": true,
+          "sha256": "ed637026bde97d930630c4bbc34a8704a51930fc53911b5ee695e8979cb30603",
+          "source_asset_url": "s3://pmc-oa-opendata/PMC6169071.1/13256_2018_1815_MOESM1_ESM.pdf?md5=f9b6eb73d364763ca42e74ab8d54b6aa",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "review_bundle_pdf": "patients/90000010/records/case_bundle.pdf",
+      "learner_complete_pdf": "patients/90000010/combined/patient_complete.pdf",
+      "model_input_manifest": "patients/90000010/model_inputs/manifest.json"
+    }
+  ],
+  "patients": 10,
+  "ready_to_review": true,
+  "contains_mimic_notes": false,
+  "contains_restricted_images": false,
+  "clinical_validation": "Not independently clinically validated; published case reports are selective and may contain original errors.",
+  "text_figure_linkage": "Each selected figure comes from the same single-patient case report as its narrative.",
+  "source_snapshot_date": "2026-12-10",
+  "ready_to_share": true
+}

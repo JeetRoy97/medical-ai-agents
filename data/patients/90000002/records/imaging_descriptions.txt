@@ -1,0 +1,13 @@
+PUBLISHED FIGURE CAPTIONS
+
+90000002-Fig1
+Electrocardiogram and chest radiography at admission in emergency department. a Electrocardiogram, showing regular sinus rhythm without any specific findings. b Chest radiography, showing no unusual findings
+
+90000002-Fig2
+Initial transthoracic echocardiogram of end-diastolic and end-systolic phase. Mid-ventricular and apical akinesia with basal hyperkinesia are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)
+
+90000002-Fig3
+Time course of creatine kinase (a), creatine kinase myocardial band (b) and high-sensitive troponin I levels (c). Panels in this figure were made by matplotlib version 3.3.4 [14]. CK = creatine kinase, CK-MB = creatine kinase myocardial band
+
+90000002-Fig4
+Follow up transthoracic echocardiogram at 5 days later of end-diastolic and end-systolic phase. Full recovery with normalized ejection fraction and no regional wall motion abnormality are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)

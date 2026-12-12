@@ -1,0 +1,195 @@
+{
+  "questions": [
+    {
+      "patient_id": "90000001",
+      "question_id": "T01",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What platelet count is printed for Day 1? Include the table unit.",
+      "options": null,
+      "asset_id": "90000001-Tab1",
+      "image_paths": [
+        "patients/90000001/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000001/tables/Tab1.txt",
+      "pdf_path": "patients/90000001/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T02",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What platelet count is printed for Day 5? Include the table unit.",
+      "options": null,
+      "asset_id": "90000001-Tab1",
+      "image_paths": [
+        "patients/90000001/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000001/tables/Tab1.txt",
+      "pdf_path": "patients/90000001/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T03",
+      "task": "table_reading",
+      "type": "yes_no_unsure",
+      "question": "Did the platelet count increase from Day 1 to Day 5?",
+      "options": [
+        "Yes",
+        "No",
+        "Unsure"
+      ],
+      "asset_id": "90000001-Tab1",
+      "image_paths": [
+        "patients/90000001/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000001/tables/Tab1.txt",
+      "pdf_path": "patients/90000001/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T04",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "Copy the imipenem entry in the final BAL-fluid column. Preserve the category and threshold.",
+      "options": null,
+      "asset_id": "90000001-Tab2",
+      "image_paths": [
+        "patients/90000001/tables/Tab2_page_01.png"
+      ],
+      "text_path": "patients/90000001/tables/Tab2.txt",
+      "pdf_path": "patients/90000001/tables/Tab2.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T01",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What platelet count is printed in the Lab Value column?",
+      "options": null,
+      "asset_id": "90000005-TAB1",
+      "image_paths": [
+        "patients/90000005/tables/TAB1_page_01.png",
+        "patients/90000005/tables/TAB1_page_02.png"
+      ],
+      "text_path": "patients/90000005/tables/TAB1.txt",
+      "pdf_path": "patients/90000005/tables/TAB1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T02",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What D-dimer value is printed in the Lab Value column? Include its unit.",
+      "options": null,
+      "asset_id": "90000005-TAB1",
+      "image_paths": [
+        "patients/90000005/tables/TAB1_page_01.png",
+        "patients/90000005/tables/TAB1_page_02.png"
+      ],
+      "text_path": "patients/90000005/tables/TAB1.txt",
+      "pdf_path": "patients/90000005/tables/TAB1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T03",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What creatinine value is printed for Day 1?",
+      "options": null,
+      "asset_id": "90000005-TAB2",
+      "image_paths": [
+        "patients/90000005/tables/TAB2_page_01.png"
+      ],
+      "text_path": "patients/90000005/tables/TAB2.txt",
+      "pdf_path": "patients/90000005/tables/TAB2.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T04",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What creatinine value is printed for Day 12?",
+      "options": null,
+      "asset_id": "90000005-TAB2",
+      "image_paths": [
+        "patients/90000005/tables/TAB2_page_01.png"
+      ],
+      "text_path": "patients/90000005/tables/TAB2.txt",
+      "pdf_path": "patients/90000005/tables/TAB2.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "T01",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "What IgG index is printed for Apr 16 2018?",
+      "options": null,
+      "asset_id": "90000006-Tab1",
+      "image_paths": [
+        "patients/90000006/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000006/tables/Tab1.txt",
+      "pdf_path": "patients/90000006/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "T02",
+      "task": "table_reading",
+      "type": "multiple_choice",
+      "question": "What oligoclonal-band result is printed for Apr 12 2018?",
+      "options": [
+        "Detected",
+        "N.D.",
+        "Not tested",
+        "Unreadable"
+      ],
+      "asset_id": "90000006-Tab1",
+      "image_paths": [
+        "patients/90000006/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000006/tables/Tab1.txt",
+      "pdf_path": "patients/90000006/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "T01",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "Copy the ALT result, including its printed unit.",
+      "options": null,
+      "asset_id": "90000009-Tab1",
+      "image_paths": [
+        "patients/90000009/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000009/tables/Tab1.txt",
+      "pdf_path": "patients/90000009/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "T02",
+      "task": "table_reading",
+      "type": "short_answer",
+      "question": "Copy the total bilirubin (T-Bil) result, including its printed unit.",
+      "options": null,
+      "asset_id": "90000009-Tab1",
+      "image_paths": [
+        "patients/90000009/tables/Tab1_page_01.png"
+      ],
+      "text_path": "patients/90000009/tables/Tab1.txt",
+      "pdf_path": "patients/90000009/tables/Tab1.pdf",
+      "input_rule": "For image-only testing provide only these table page images and the question/options; do not provide text, CSV or reference answers."
+    }
+  ]
+}

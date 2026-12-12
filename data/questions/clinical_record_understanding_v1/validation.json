@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "patients": 10,
+  "total_questions": 100,
+  "text_table_record_questions": 80,
+  "separate_figure_questions": 10,
+  "patient_current_questions": 10,
+  "source_support_quotes_verified": 97,
+  "wrong_patient_question_gate": "passed",
+  "patient_vs_clinician_gap_routing": "passed",
+  "reviewer_and_handover_receive_question_meaning": true,
+  "reference_answers_never_loaded_by_notebook": true,
+  "real_model_inference_run": false,
+  "independent_clinician_review": false
+}

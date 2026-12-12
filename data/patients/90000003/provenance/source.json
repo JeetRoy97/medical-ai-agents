@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC8675570",
+  "doi": "10.7759/cureus.19635",
+  "title": "Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity",
+  "authors": [
+    "Umar Rashid",
+    "Erin M Marra",
+    "Vu H Tran"
+  ],
+  "citation": "Umar Rashid, Erin M Marra, Vu H Tran. Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity. https://doi.org/10.7759/cureus.19635",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675570/",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "license_statement": "Copyright © 2021, Rashid et al.2021Rashid et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "b1182bbe8663855635eff0973cf23d1addb484c58272495870c64cd3f07d26ca",
+  "source_xml_path": "sources/PMC8675570/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000003",
+  "fictional_name": "Vikram Shah",
+  "fictional_visit_date": "2026-11-06",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+}

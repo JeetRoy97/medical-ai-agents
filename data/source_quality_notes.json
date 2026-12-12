@@ -1,0 +1,17 @@
+{
+  "source_quality_review": "Not independently clinician-adjudicated; source values retained rather than silently corrected.",
+  "items": [
+    {
+      "patient_id": "90000005",
+      "note": "Published narrative prints a hemoglobin unit as mg/dL; retain as source text and request review before treating as a numerical gold standard."
+    },
+    {
+      "patient_id": "90000007",
+      "note": "Published WBC expression has a scale/unit string that merits clinician review; preserved unchanged."
+    },
+    {
+      "patient_id": "90000010",
+      "note": "Published narrative calls the initial platelet count normal (15 x 10^9/L) and later describes a decrease to 46 x 10^9/L. This is an internal text/number inconsistency, not a model error."
+    }
+  ]
+}

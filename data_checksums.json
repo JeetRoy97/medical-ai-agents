@@ -1,0 +1,1911 @@
+{
+  "version": 1,
+  "bytes": 145225949,
+  "files": [
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 5607,
+      "sha256": "ee7286f838157ec3ecc98b0abf9e209b901077191e70b010f633fe5b60d4ba84"
+    },
+    {
+      "path": "README.rst",
+      "bytes": 6528,
+      "sha256": "102e474026effeed817778840fd65703df227ddd6cc6da69846be53fdf42c776"
+    },
+    {
+      "path": "README_FIRST.txt",
+      "bytes": 6528,
+      "sha256": "102e474026effeed817778840fd65703df227ddd6cc6da69846be53fdf42c776"
+    },
+    {
+      "path": "START_HERE.ipynb",
+      "bytes": 7897,
+      "sha256": "be4ecf47c8c9f413181852c715cec1178f3b6d6d5742fb4d5c9fb59fa5506a07"
+    },
+    {
+      "path": "cohort.py",
+      "bytes": 7766,
+      "sha256": "14db074716555efba14729cf1f0dacda486395c424bbb17458863924a4f2df95"
+    },
+    {
+      "path": "evaluation/clinical_record_understanding_v1_reference.json",
+      "bytes": 63042,
+      "sha256": "50289bedf4491c109778a9f743a64554652a5380b7fa1054183baa52c1343134"
+    },
+    {
+      "path": "evaluation/identity_reference.json",
+      "bytes": 1425,
+      "sha256": "4d08a4673a53a44d056552a5e2b0cd43614b3d802d0c6e17d011c29eace8bf70"
+    },
+    {
+      "path": "evaluation/multimodal_reference.json",
+      "bytes": 11192,
+      "sha256": "af567939146f52569cfdbbac7da8a487f51733be24dcd8df58cbaf8947190875"
+    },
+    {
+      "path": "evaluation/record_qa_reference.json",
+      "bytes": 34684,
+      "sha256": "fb97f4c3eb6068c8980cdc448c149890e93ca19516165c848411a58ba42d014e"
+    },
+    {
+      "path": "evaluation/table_reference.json",
+      "bytes": 5213,
+      "sha256": "61d39f8dcffa90cf1a0076e3fa1d565d0904dbd46e7be93c6ba6f76492999389"
+    },
+    {
+      "path": "evaluation_conditions.json",
+      "bytes": 1192,
+      "sha256": "8096b0f20764798ce5abe766e407d1d24915b8ea382641e7c6036c27bb781e73"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5897,
+      "sha256": "8ccc7877573b76c37dd492036adb270b8af7eeb59a8375ba5adad617dfca8aed"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 114554,
+      "sha256": "c5246c32a43eebb7cdd3bd60be177adbdb04806b1d5d163c0e235d6d96f4ec5a"
+    },
+    {
+      "path": "patient_index.json",
+      "bytes": 3508,
+      "sha256": "669e152ea78d934cc8fcb42b8ec729bd3e71c84416011a78df189c081a5c1857"
+    },
+    {
+      "path": "patients/90000001/combined/model_packet.pdf",
+      "bytes": 2390983,
+      "sha256": "1d22376a46cc20fe59b3ebd919eb7d026c09f1c519b5671b838ceceecd402454"
+    },
+    {
+      "path": "patients/90000001/combined/patient_complete.pdf",
+      "bytes": 3181664,
+      "sha256": "af0d435c991c9a9d2e9ee8ea68dd16728afd439e5ade318bae23f459a5cc6318"
+    },
+    {
+      "path": "patients/90000001/figure_pdfs/Fig1.pdf",
+      "bytes": 93668,
+      "sha256": "6a8caa12f2566c49b124851b67b954cacdbcd5bc9d22d6b47278aed94809e983"
+    },
+    {
+      "path": "patients/90000001/figure_pdfs/Fig2.pdf",
+      "bytes": 96024,
+      "sha256": "1f591746e3020581a8cd2c72c19ad9b8b92a6911aa6767d8dc3b1aee26b6e156"
+    },
+    {
+      "path": "patients/90000001/images/12879_2019_3765_Fig1_HTML.jpg",
+      "bytes": 90205,
+      "sha256": "afaf0a9e15cfbcf4608071cdfe6f0ac9e8a6054e8bdcb3fb8970ff79f0b5d937"
+    },
+    {
+      "path": "patients/90000001/images/12879_2019_3765_Fig2_HTML.jpg",
+      "bytes": 92447,
+      "sha256": "85eb77a5a9f62d0abcd8ca2746ec1ac76a9d1db210f31c589e2485a5921b3972"
+    },
+    {
+      "path": "patients/90000001/manifest.json",
+      "bytes": 10016,
+      "sha256": "c8b0aa4fdcd9199bff06016c57df754fccefdc9b792e9bffa840379d3a1c6766"
+    },
+    {
+      "path": "patients/90000001/model_inputs/manifest.json",
+      "bytes": 4966,
+      "sha256": "451531ea3a26494eb33bca7f0a50316b589394a96c21dddc1f81cda5643e8b9b"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_01.png",
+      "bytes": 113969,
+      "sha256": "3a0c07987d5ba5339526dae93a5044712b892e4aeb012e0747104efb7558a71f"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_02.png",
+      "bytes": 363442,
+      "sha256": "43394fa485741f8f0234a8461565d74411ad539c131160a194ef27fce120eefd"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_03.png",
+      "bytes": 247805,
+      "sha256": "89928031cbd3ec29d74284f7ae0bce44fb2fccea73124627576ba861fcaaf6df"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_04.png",
+      "bytes": 157262,
+      "sha256": "a56fa600ed4c69412fa64d2093f82510828fe6122178fd5b15cc5861988e6f10"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_05.png",
+      "bytes": 130557,
+      "sha256": "0abf6e6a62e7fb004fbbd7ab0b28a615661e7e68f7cb4ddbf5fdb397e35514e0"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_06.png",
+      "bytes": 597731,
+      "sha256": "6d705beca684e34d099e3c79bd8e9bafcd98a957d7b40f0d1c582ccb43a8e02a"
+    },
+    {
+      "path": "patients/90000001/model_inputs/pdf_pages/page_07.png",
+      "bytes": 962070,
+      "sha256": "d17b877cc270f8164c477d3b130e935e7719a65dcfd664942d82f9a978a49296"
+    },
+    {
+      "path": "patients/90000001/prescriptions/fixture.json",
+      "bytes": 2894,
+      "sha256": "daa31f9872b8555fe089ac8d05fc05e13ef42b69cf5ef13326ce572cd166102a"
+    },
+    {
+      "path": "patients/90000001/prescriptions/prescription.pdf",
+      "bytes": 793557,
+      "sha256": "8ae1c010d44b2d9ca9ecf22b633ff4ec72150edf1f693c8b462d9e750db95cf5"
+    },
+    {
+      "path": "patients/90000001/prescriptions/prescription.png",
+      "bytes": 94461,
+      "sha256": "4a85309b5029fd261d3f3f795813468e3c6ffde7e95fa5a3daf67f6739f45b47"
+    },
+    {
+      "path": "patients/90000001/provenance/LICENSE.txt",
+      "bytes": 929,
+      "sha256": "d1ca9039c386534e27f42764be60e3fef0ac55fe968cb77dc600e0abb240df2c"
+    },
+    {
+      "path": "patients/90000001/provenance/source.json",
+      "bytes": 1997,
+      "sha256": "1dfaca9453a86fffa1379da3c8eaad5109f62f3b52001cf50019c16dfb68b52a"
+    },
+    {
+      "path": "patients/90000001/records/Tab1.csv",
+      "bytes": 770,
+      "sha256": "c984f4ddff969ccc73cf992376f0dd26975ebd12c4492a81f880102017f2db18"
+    },
+    {
+      "path": "patients/90000001/records/Tab1.html",
+      "bytes": 3707,
+      "sha256": "31ebff9bf6a2df46b4e72a13359968b380c8ad6f6fb6df8c316cd3c44af29ff2"
+    },
+    {
+      "path": "patients/90000001/records/Tab1.pdf",
+      "bytes": 135926,
+      "sha256": "fc30af6398fda731633f437a80860610e1ccd8ed46b6cf4601dd22cdfbcaa51c"
+    },
+    {
+      "path": "patients/90000001/records/Tab1.txt",
+      "bytes": 889,
+      "sha256": "fd7c5cb85a9a98063d709b0d826ed0daa531b7e85a7304f8d513621511063f29"
+    },
+    {
+      "path": "patients/90000001/records/Tab2.csv",
+      "bytes": 875,
+      "sha256": "fe02dcb2743301a983e537a76f7095fae080ea7dafcbbb46114e866330a55548"
+    },
+    {
+      "path": "patients/90000001/records/Tab2.html",
+      "bytes": 4595,
+      "sha256": "b41c6de88f82c0acdc155fdf16b961abe7f89606314551e8f65f03bdd8fb054f"
+    },
+    {
+      "path": "patients/90000001/records/Tab2.pdf",
+      "bytes": 460551,
+      "sha256": "43749c7d005ff25e0e36e69bb05a385ffb50ea5ccdce2e492b0fbcc594150810"
+    },
+    {
+      "path": "patients/90000001/records/Tab2.txt",
+      "bytes": 1073,
+      "sha256": "f5ce48098574108b31690223a3d4c2f72847aa0c48abdd5805f63ccfc4e8d1ef"
+    },
+    {
+      "path": "patients/90000001/records/case_bundle.pdf",
+      "bytes": 2388389,
+      "sha256": "ca9fc6ac45461fe8a7b0220c6c489cf2e5af74ef354d04767fc3a9bd89b8a908"
+    },
+    {
+      "path": "patients/90000001/records/case_history.html",
+      "bytes": 8870,
+      "sha256": "055edbd4ebdb2a6d43a2dfd1abfe7fa4a02c74c99035147f930076c0646b5644"
+    },
+    {
+      "path": "patients/90000001/records/case_history.pdf",
+      "bytes": 812698,
+      "sha256": "cb40d30b27d7986de38e4204087de60183f22ea4b4c42e7244b5ae896a7990d2"
+    },
+    {
+      "path": "patients/90000001/records/case_history.txt",
+      "bytes": 7065,
+      "sha256": "a16ecd4e95bd2e6fca75280e61064043435271c9495b60b84a09db6238500ad2"
+    },
+    {
+      "path": "patients/90000001/records/imaging_descriptions.txt",
+      "bytes": 623,
+      "sha256": "4986a63230af06a541feafbc5630ff7a5b9e88d7010fd941f9c5d88a1a5cc55d"
+    },
+    {
+      "path": "patients/90000001/tables/Tab1.csv",
+      "bytes": 770,
+      "sha256": "c984f4ddff969ccc73cf992376f0dd26975ebd12c4492a81f880102017f2db18"
+    },
+    {
+      "path": "patients/90000001/tables/Tab1.html",
+      "bytes": 3707,
+      "sha256": "31ebff9bf6a2df46b4e72a13359968b380c8ad6f6fb6df8c316cd3c44af29ff2"
+    },
+    {
+      "path": "patients/90000001/tables/Tab1.pdf",
+      "bytes": 135926,
+      "sha256": "fc30af6398fda731633f437a80860610e1ccd8ed46b6cf4601dd22cdfbcaa51c"
+    },
+    {
+      "path": "patients/90000001/tables/Tab1.txt",
+      "bytes": 889,
+      "sha256": "fd7c5cb85a9a98063d709b0d826ed0daa531b7e85a7304f8d513621511063f29"
+    },
+    {
+      "path": "patients/90000001/tables/Tab1_page_01.png",
+      "bytes": 240344,
+      "sha256": "985a1de0c7f5617a4fb749469e1be73587c752b6642de506b2837997d8bfb0ee"
+    },
+    {
+      "path": "patients/90000001/tables/Tab2.csv",
+      "bytes": 875,
+      "sha256": "fe02dcb2743301a983e537a76f7095fae080ea7dafcbbb46114e866330a55548"
+    },
+    {
+      "path": "patients/90000001/tables/Tab2.html",
+      "bytes": 4595,
+      "sha256": "b41c6de88f82c0acdc155fdf16b961abe7f89606314551e8f65f03bdd8fb054f"
+    },
+    {
+      "path": "patients/90000001/tables/Tab2.pdf",
+      "bytes": 460551,
+      "sha256": "43749c7d005ff25e0e36e69bb05a385ffb50ea5ccdce2e492b0fbcc594150810"
+    },
+    {
+      "path": "patients/90000001/tables/Tab2.txt",
+      "bytes": 1073,
+      "sha256": "f5ce48098574108b31690223a3d4c2f72847aa0c48abdd5805f63ccfc4e8d1ef"
+    },
+    {
+      "path": "patients/90000001/tables/Tab2_page_01.png",
+      "bytes": 203787,
+      "sha256": "9ae7b2862ce2afe8057e4e5991aca8bfdbbead6e76bdcbf905bfbdbdeeb14774"
+    },
+    {
+      "path": "patients/90000002/combined/model_packet.pdf",
+      "bytes": 2838260,
+      "sha256": "e56e5c05cf534f80e36c65c8a79fe5d8e312e3b072400ab2d5fea116065c964a"
+    },
+    {
+      "path": "patients/90000002/combined/patient_complete.pdf",
+      "bytes": 3628376,
+      "sha256": "edc892e1dce24afefbcccc34e3d899a8545e7509bf63ef8cdfb2d454f58a2668"
+    },
+    {
+      "path": "patients/90000002/figure_pdfs/Fig1.pdf",
+      "bytes": 206812,
+      "sha256": "eb2e6bc832df128c0c5be4f58cccde3f9cf89b50ba9f6f881cc6e21db26b37a8"
+    },
+    {
+      "path": "patients/90000002/figure_pdfs/Fig2.pdf",
+      "bytes": 547250,
+      "sha256": "3ee7858ecbb643694df874dcfdd3320bf08f0707bbf58bd3c085848fc24ce97c"
+    },
+    {
+      "path": "patients/90000002/figure_pdfs/Fig3.pdf",
+      "bytes": 57299,
+      "sha256": "32f5a72f2512ab586ab7a6c41bb49f3bfc743dc59e88d18f0937a05787722b4f"
+    },
+    {
+      "path": "patients/90000002/figure_pdfs/Fig4.pdf",
+      "bytes": 435452,
+      "sha256": "ebe49e1ab7aae05593f60c5d8e03c188c626ca940b718892cf8309f732c724ae"
+    },
+    {
+      "path": "patients/90000002/images/12872_2021_2239_Fig1_HTML.jpg",
+      "bytes": 203231,
+      "sha256": "2d52351412ab39f8fca5ddfd4e56f64a61b133a50ecca48b40ada20c1b50335f"
+    },
+    {
+      "path": "patients/90000002/images/12872_2021_2239_Fig2_HTML.jpg",
+      "bytes": 543100,
+      "sha256": "43d73c30b0f4a65e1b353a8d457a00ed704b1dcbeb02f8d056442532b48a6c33"
+    },
+    {
+      "path": "patients/90000002/images/12872_2021_2239_Fig3_HTML.jpg",
+      "bytes": 53836,
+      "sha256": "d239526d6b4386e745c9f6e8b77ce4d6fa4046712e82b3063500432c6e58a795"
+    },
+    {
+      "path": "patients/90000002/images/12872_2021_2239_Fig4_HTML.jpg",
+      "bytes": 431303,
+      "sha256": "9d83143a12b7001b6d54388a758c40c5ee008d63d6ff65fb5fb8290303708a99"
+    },
+    {
+      "path": "patients/90000002/manifest.json",
+      "bytes": 13768,
+      "sha256": "06e6cf88888f515c59323e1abe8a5b66396c08ae00ea3853492b7108fb237703"
+    },
+    {
+      "path": "patients/90000002/model_inputs/manifest.json",
+      "bytes": 4249,
+      "sha256": "518685db8a2faac7aeaa61b4bfc7e302b2589f5229cbf0a22968afb933bc907f"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_01.png",
+      "bytes": 115798,
+      "sha256": "2d978a4f13a2f44ef330310c3b2048cb408f99be696dac939a25a5322fac7a19"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_02.png",
+      "bytes": 293535,
+      "sha256": "28e271584dc2ed5f45280cb78b95d1e7f674873416e5a02508a194fdf1f22b22"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_03.png",
+      "bytes": 1445466,
+      "sha256": "a12303cef9091012ed2085658e8af2db0f956fdc88d705230f39ac2f3bec024b"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_04.png",
+      "bytes": 1061510,
+      "sha256": "c0951d0f14240a30ee6e996490fdb7e898bf25fe60e50449c05849247734fbdb"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_05.png",
+      "bytes": 118736,
+      "sha256": "123109d225106f6c5a5c8770bd2a0cec638418e322b6b88a1555908187085f36"
+    },
+    {
+      "path": "patients/90000002/model_inputs/pdf_pages/page_06.png",
+      "bytes": 822684,
+      "sha256": "e4a0120a85a096885d25b218adcd649f4aec10df27d65bec989d7a2376b3113e"
+    },
+    {
+      "path": "patients/90000002/prescriptions/fixture.json",
+      "bytes": 2623,
+      "sha256": "10cea91642fc25b2370ed00b35a62895dee5d2454beada369cb4e40ad1c1d820"
+    },
+    {
+      "path": "patients/90000002/prescriptions/prescription.pdf",
+      "bytes": 793429,
+      "sha256": "1e0add76bf77c341593b1e3a7b1c881e851aa93cba4d7992d38e3bf24c4cb0f9"
+    },
+    {
+      "path": "patients/90000002/prescriptions/prescription.png",
+      "bytes": 95312,
+      "sha256": "5f207b5c9b557ff2b8dea84f47b47f1dc00875bf6cd1d969c09cfd600856470d"
+    },
+    {
+      "path": "patients/90000002/provenance/LICENSE.txt",
+      "bytes": 1395,
+      "sha256": "93343fc0d99b531dc9fef57f02da1883fe1d3c05ca01d86c15f440b45ec9a69e"
+    },
+    {
+      "path": "patients/90000002/provenance/source.json",
+      "bytes": 2463,
+      "sha256": "584c9c70307f143dd5d3d988e34ca7f32161046ce5679cd573b0e87e27e61d61"
+    },
+    {
+      "path": "patients/90000002/records/case_bundle.pdf",
+      "bytes": 2835231,
+      "sha256": "1ba4ca82077bb7d38100115902bf3e1ae0de68c8abb75c0031ef2920595ddcbe"
+    },
+    {
+      "path": "patients/90000002/records/case_history.html",
+      "bytes": 6741,
+      "sha256": "ac0641216d904d611a4d07cc8ae4dfc45cb527da982ee09f6ad85f828b3659bf"
+    },
+    {
+      "path": "patients/90000002/records/case_history.pdf",
+      "bytes": 799753,
+      "sha256": "b51e4e8ed5d2fb2b83c2e019cbb58b18b3abe6559a0b701a00ccfbc3384d9445"
+    },
+    {
+      "path": "patients/90000002/records/case_history.txt",
+      "bytes": 3432,
+      "sha256": "d200e29ade589d767a79904685b0a445044027084f2b12aece3c680f0c5def88"
+    },
+    {
+      "path": "patients/90000002/records/imaging_descriptions.txt",
+      "bytes": 1233,
+      "sha256": "1f4d81f8cd86ee09f05381e95be189656bcec52c5e27fd335a839f6963b5516f"
+    },
+    {
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM1_ESM.mp4",
+      "bytes": 2529924,
+      "sha256": "dfafbbb905dbfb4ad7aaca5f8693af9bde03bf125dcb3cb5d27232d8ca40a845"
+    },
+    {
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM2_ESM.mp4",
+      "bytes": 2434588,
+      "sha256": "632d2275d4d1c98bc2abcfcf4de0fb88e76b0f98847236e52e602f79e97f88f4"
+    },
+    {
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM3_ESM.mp4",
+      "bytes": 3147043,
+      "sha256": "c352fa1e06bf946120a5373e51352a9c532ecd2f7fa46e83137c99064b3a7eba"
+    },
+    {
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM4_ESM.mp4",
+      "bytes": 1526304,
+      "sha256": "2038d3541f56fea4454a5abc7ad167ff3ed4eb10884b5974614d1c35e383d614"
+    },
+    {
+      "path": "patients/90000003/combined/model_packet.pdf",
+      "bytes": 1828535,
+      "sha256": "e6f591c84b4f22514204502966df4ef34ff4b521893340166f76e16fa2942c56"
+    },
+    {
+      "path": "patients/90000003/combined/patient_complete.pdf",
+      "bytes": 2613091,
+      "sha256": "2b839044f006aeae9b64ac5b01ab26641b9253cb0ab29aaf599c6327b9e66840"
+    },
+    {
+      "path": "patients/90000003/figure_pdfs/FIG1.pdf",
+      "bytes": 85275,
+      "sha256": "a8202fbdf14f373beb866e1913e2ba2bfa4dd4acfdbd7bdac43f57dcb60e6df9"
+    },
+    {
+      "path": "patients/90000003/figure_pdfs/FIG2.pdf",
+      "bytes": 82336,
+      "sha256": "10398853d25102af8ef74d18074097dc6707b5f601028b1c955ba2557a2a9801"
+    },
+    {
+      "path": "patients/90000003/figure_pdfs/FIG3.pdf",
+      "bytes": 63272,
+      "sha256": "44b8c6a28204a64f424b5cc4cb2bb2c137657ba1c724435de2f3a35584b33196"
+    },
+    {
+      "path": "patients/90000003/images/cureus-0013-00000019635-i01.jpg",
+      "bytes": 81697,
+      "sha256": "0508d3f0ec2d4c27c3aa2c94285728bd9fe0312ae0f96f65f2ec245b51be6829"
+    },
+    {
+      "path": "patients/90000003/images/cureus-0013-00000019635-i02.jpg",
+      "bytes": 78758,
+      "sha256": "02c2ebf0c26db525acbdf3247049003f7d32343e1830e5ea16c286b97190995d"
+    },
+    {
+      "path": "patients/90000003/images/cureus-0013-00000019635-i03.jpg",
+      "bytes": 59694,
+      "sha256": "6fe732408d415b3f939ba5b13986d79fddfdd9eee1081da21eb2ffc8c0247948"
+    },
+    {
+      "path": "patients/90000003/manifest.json",
+      "bytes": 9511,
+      "sha256": "498330f66b84f49a8fec00d239faeff3418a0f1dae07d34be46cecb1e1888ca3"
+    },
+    {
+      "path": "patients/90000003/model_inputs/manifest.json",
+      "bytes": 3893,
+      "sha256": "d879400481e20dfd22d94961320d8f9babf84cb9e887a4af61a7838c124289ae"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_01.png",
+      "bytes": 117964,
+      "sha256": "5a8b80af57f4ef93a9535b1918c67b6045f61482b5027aefa3b465cea7a86d0e"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_02.png",
+      "bytes": 352797,
+      "sha256": "c5c3331eb6d9f5bfc432aeb9362275defb98cce5f04377fc328d34a7e9785c5d"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_03.png",
+      "bytes": 78375,
+      "sha256": "7b758f401167837aba825c506e2890a9712bc0ea0c78b54e0929e4dd8f596df7"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_04.png",
+      "bytes": 643688,
+      "sha256": "58a4fcb4b252766fabd57b59bb8244361b79a0292cc3453e6bb57c876322ee22"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_05.png",
+      "bytes": 570416,
+      "sha256": "2d4293e3d3820ec50abb791c7d020c8ba85373cc36457767767611e8356dfdc7"
+    },
+    {
+      "path": "patients/90000003/model_inputs/pdf_pages/page_06.png",
+      "bytes": 431472,
+      "sha256": "95ea05451da891714af49c2c5afd293b2b89e8b5a2a9539a4c903e2f61c4b976"
+    },
+    {
+      "path": "patients/90000003/prescriptions/fixture.json",
+      "bytes": 3003,
+      "sha256": "beece0dfbb1122799a54ff2a32028d66cc3027172799da467a577d0d0727f71e"
+    },
+    {
+      "path": "patients/90000003/prescriptions/prescription.pdf",
+      "bytes": 793460,
+      "sha256": "acff59402374fa242023a883c9ff849dcc4275ecc919b697a8ec16637c7f7c1e"
+    },
+    {
+      "path": "patients/90000003/prescriptions/prescription.png",
+      "bytes": 97802,
+      "sha256": "ab26c81b32259f700c62bfd5f94fae5efecf16feb1b5df38f626120bc0803daf"
+    },
+    {
+      "path": "patients/90000003/provenance/LICENSE.txt",
+      "bytes": 544,
+      "sha256": "14e29f097568f897ec59f66004aa37c4cac02c5da7c73e4e89927a3175d5f54d"
+    },
+    {
+      "path": "patients/90000003/provenance/source.json",
+      "bytes": 1727,
+      "sha256": "e5fbe1eede96f605b267b4545fd18aa0f43675486709613d644e7b078a045e12"
+    },
+    {
+      "path": "patients/90000003/records/case_bundle.pdf",
+      "bytes": 1819909,
+      "sha256": "80162945ece7b893ac221f1f3728624f6095342ae82897e513206fc43d0313e5"
+    },
+    {
+      "path": "patients/90000003/records/case_history.html",
+      "bytes": 6154,
+      "sha256": "84bc5aa51be9271757b26a3709ac84a6b3c4f19e123d595183140d71a6f8c693"
+    },
+    {
+      "path": "patients/90000003/records/case_history.pdf",
+      "bytes": 805539,
+      "sha256": "f97987b1ae9885c13e13545490099991758cbd7a1cf7335a39b494dfeb227607"
+    },
+    {
+      "path": "patients/90000003/records/case_history.txt",
+      "bytes": 5009,
+      "sha256": "78468d8d41211b41e341eac5e9e53eca1093645a4e5d0c49bb609937cb9f515f"
+    },
+    {
+      "path": "patients/90000003/records/imaging_descriptions.txt",
+      "bytes": 268,
+      "sha256": "f26d271395be40cfe0596106ed8ef9d33b630d4cd0c4c298a3a286507632bfe2"
+    },
+    {
+      "path": "patients/90000004/combined/model_packet.pdf",
+      "bytes": 1808589,
+      "sha256": "bbae4f4fa2f701d7a624b5ecff21eb745a6ab9049529e9dd24f352f4a67fa2f3"
+    },
+    {
+      "path": "patients/90000004/combined/patient_complete.pdf",
+      "bytes": 2592593,
+      "sha256": "b52de2d9aa27a0e0111e74550629833c0514ee7c7151d983397525169007e0ce"
+    },
+    {
+      "path": "patients/90000004/figure_pdfs/Fig1.pdf",
+      "bytes": 82905,
+      "sha256": "1f3694bddd1f29f896486b14e450c679522b648794dd1f67b87903aefb7ad839"
+    },
+    {
+      "path": "patients/90000004/figure_pdfs/Fig2.pdf",
+      "bytes": 58097,
+      "sha256": "d08a429e8d80ed1f5e51194845cc112e17aa15e5deeb3679806f3c1032cea72c"
+    },
+    {
+      "path": "patients/90000004/figure_pdfs/Fig3.pdf",
+      "bytes": 37191,
+      "sha256": "1328225e5c5d73441800d908ddab8df76d3654c5d61873291fb1b585de680a1d"
+    },
+    {
+      "path": "patients/90000004/figure_pdfs/Fig4.pdf",
+      "bytes": 37035,
+      "sha256": "5841cde93a3f7de3ba654c672061880c333b9412f4edbae2918f288f0e37a32d"
+    },
+    {
+      "path": "patients/90000004/images/12872_2018_791_Fig1_HTML.jpg",
+      "bytes": 79328,
+      "sha256": "d2cf2c4e3264592ce4c31dbc755c1f4e4a189776e4895d42ba0a7fe8645fe93a"
+    },
+    {
+      "path": "patients/90000004/images/12872_2018_791_Fig2_HTML.jpg",
+      "bytes": 54519,
+      "sha256": "880429a99ce7621888df6a0cb7a5a3a821de64b1ab4061624bf0bbb8db286b9c"
+    },
+    {
+      "path": "patients/90000004/images/12872_2018_791_Fig3_HTML.jpg",
+      "bytes": 33614,
+      "sha256": "b656abbf6386587159b6dfb962caac49967b51c043603dab55bc8ef91d767927"
+    },
+    {
+      "path": "patients/90000004/images/12872_2018_791_Fig4_HTML.jpg",
+      "bytes": 33458,
+      "sha256": "6fd5d8b19ac733c07efd691f33be130550003ddb9335216cd192093d72e6f46e"
+    },
+    {
+      "path": "patients/90000004/manifest.json",
+      "bytes": 10768,
+      "sha256": "094eecef80c0537c2138ba9f07f1b46cac3047a7ba6c3a6aee7899a687b426eb"
+    },
+    {
+      "path": "patients/90000004/model_inputs/manifest.json",
+      "bytes": 4245,
+      "sha256": "4b8ecf3ad4c449fb541d05bdf7323cd9869fbf081ebcc11adb3b1d8322b864d5"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_01.png",
+      "bytes": 121099,
+      "sha256": "f734302aee6f813ad1dae0f007079e12c4a22d825e2ba4f70a4edde8398ba287"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_02.png",
+      "bytes": 322730,
+      "sha256": "2af588e837b1f59d469196f4856822f81c94acd5ddfecf269cabcd36e33a1d4d"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_03.png",
+      "bytes": 726958,
+      "sha256": "025ee4f51d11adba26493a2c0c55c662ef280f5e20492bb84ccd2fc6997d087f"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_04.png",
+      "bytes": 424273,
+      "sha256": "921759c6ef7a42f01fa5952ecb69454d49049cec9274b855530b47b38490c201"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_05.png",
+      "bytes": 328461,
+      "sha256": "64f6a92bf007bd286f3af628e1cab959f7ad96f616812a486506d6916c408d16"
+    },
+    {
+      "path": "patients/90000004/model_inputs/pdf_pages/page_06.png",
+      "bytes": 486325,
+      "sha256": "17b9f3e451e2e0b070e6d6a977f5d8ff369a356c03523f15df15c939d6f54ad7"
+    },
+    {
+      "path": "patients/90000004/prescriptions/fixture.json",
+      "bytes": 2775,
+      "sha256": "cfaa763c42d5a3185bee60ca0da25a201286872266f49237dea6784217e434e1"
+    },
+    {
+      "path": "patients/90000004/prescriptions/prescription.pdf",
+      "bytes": 793822,
+      "sha256": "a6b04867c7cd185bcf52d0124ae6fe421bef929617dfa4e1e2bd97688b49ff3b"
+    },
+    {
+      "path": "patients/90000004/prescriptions/prescription.png",
+      "bytes": 100990,
+      "sha256": "7fce71f5df065d8c4b95b295e2286cb556f7e350ef5f78afdb044d541bb9d507"
+    },
+    {
+      "path": "patients/90000004/provenance/LICENSE.txt",
+      "bytes": 924,
+      "sha256": "c7a3dbe93c037216ab8a5a29dcbbf4f7729d577fb0f53dfb8ce068cf9c0f923b"
+    },
+    {
+      "path": "patients/90000004/provenance/source.json",
+      "bytes": 1982,
+      "sha256": "396b99950fab8c98811aec89b16ec64eba41c4e618d4862aaf4cc2e6c6316d55"
+    },
+    {
+      "path": "patients/90000004/records/case_bundle.pdf",
+      "bytes": 1799049,
+      "sha256": "b95061572deb4d9a84c4e1e7228891f96808d41fc3b8cbbed2d5b6608ff79d2e"
+    },
+    {
+      "path": "patients/90000004/records/case_history.html",
+      "bytes": 5570,
+      "sha256": "4b63f6cdcfc1c19822eef3dabae36f8a81687b87c77445550b3ba8cec0d82165"
+    },
+    {
+      "path": "patients/90000004/records/case_history.pdf",
+      "bytes": 801254,
+      "sha256": "906f827bce58ba3c27e660780fccb424c578a3ff7adcaf83648b58c0311ca81e"
+    },
+    {
+      "path": "patients/90000004/records/case_history.txt",
+      "bytes": 3723,
+      "sha256": "a7034a9b7ce112f38ca7fac9c9078648f18c222e1127a6a8c6f425c10ac161b0"
+    },
+    {
+      "path": "patients/90000004/records/imaging_descriptions.txt",
+      "bytes": 864,
+      "sha256": "2efb47dddc9bc118669187f60b32535dc30aeaab317ea5048c4841951ad9a4f9"
+    },
+    {
+      "path": "patients/90000005/combined/model_packet.pdf",
+      "bytes": 2274983,
+      "sha256": "bb26386d245d99ea8ce22b9c4cedbe028e82d54e191bfd54b2bab89433f0797f"
+    },
+    {
+      "path": "patients/90000005/combined/patient_complete.pdf",
+      "bytes": 3064328,
+      "sha256": "b9063308ac620dee68246e4a12989317609a38046aa846236136917b77de7db3"
+    },
+    {
+      "path": "patients/90000005/figure_pdfs/FIG1.pdf",
+      "bytes": 107423,
+      "sha256": "3ba2bb6cc51b1e145287c18e677385027378f121b9595d68e1fc2fc62745d85f"
+    },
+    {
+      "path": "patients/90000005/figure_pdfs/FIG2.pdf",
+      "bytes": 299475,
+      "sha256": "95028ab097e866f5a86b2fb7ba78440cc756f4390b9e6b8eb40c4c425a95bd83"
+    },
+    {
+      "path": "patients/90000005/images/cureus-0013-00000018614-i01.jpg",
+      "bytes": 103958,
+      "sha256": "3590e0b8b8e847c7a220414f4984e469dfe86cafd8c127f0ebba147ab9824142"
+    },
+    {
+      "path": "patients/90000005/images/cureus-0013-00000018614-i02.jpg",
+      "bytes": 295902,
+      "sha256": "e4ddb31f0aa6f3ceb31b1b0caa607dfd6c34ea05589d4fb2068445039d33fbb3"
+    },
+    {
+      "path": "patients/90000005/manifest.json",
+      "bytes": 9311,
+      "sha256": "cea7ed7801c00f4aea259985847c92ba4cb87111c7d3f8fe880c0de0a1243272"
+    },
+    {
+      "path": "patients/90000005/model_inputs/manifest.json",
+      "bytes": 5184,
+      "sha256": "ee742e88fe811d15fa0e2e78698e679dc1316a7d0d0bb5325083f776022b701e"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_01.png",
+      "bytes": 115313,
+      "sha256": "2145f403981a6c64d26db28fb00ef11a9732953b21fd9a673a94cf505420dd3a"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_02.png",
+      "bytes": 243756,
+      "sha256": "69b8c948a1a60d3e7decac00c2eba7b8013622e552b1921fb4bbc443c27ef9f7"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_03.png",
+      "bytes": 188386,
+      "sha256": "8305d6c117e253f3e735e4c014adc0e0e5f1d5c9a6d11fa55e5b7d02431c2121"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_04.png",
+      "bytes": 90299,
+      "sha256": "7269a3d2309b8b5d5ca61552ae487a63484b8ffb25658954ac4f36576511b1ef"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_05.png",
+      "bytes": 84223,
+      "sha256": "6fc61e252eeaf5394580e9991d5c783ec01e8b8b565eb322a0f8b6e5c30eaafe"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_06.png",
+      "bytes": 824441,
+      "sha256": "c5890dd03ca3dbc5e127307cc20d35b605afbbaeecebe237e4a991301e07ef25"
+    },
+    {
+      "path": "patients/90000005/model_inputs/pdf_pages/page_07.png",
+      "bytes": 2510366,
+      "sha256": "f1915539ea73b9b07a4e36463763cba7174bd474882b9093779e339736fc1345"
+    },
+    {
+      "path": "patients/90000005/prescriptions/fixture.json",
+      "bytes": 2745,
+      "sha256": "19146e8c6aeb56d93a2392691bf7426fa7d34330925e2417ab92a08288637800"
+    },
+    {
+      "path": "patients/90000005/prescriptions/prescription.pdf",
+      "bytes": 793581,
+      "sha256": "b0998def1a4e78f8dd2425de29e8a4bf70eea68f0a9c00db821c265b66cb7812"
+    },
+    {
+      "path": "patients/90000005/prescriptions/prescription.png",
+      "bytes": 95405,
+      "sha256": "1dce8f797810f34caa89b5284cf7840b0867d97fe53ca5bb3cb1f81f97233257"
+    },
+    {
+      "path": "patients/90000005/provenance/LICENSE.txt",
+      "bytes": 616,
+      "sha256": "9435bf74088f1ccf5931cf1950a81fa91b7bbf12edd9f78bfd3da38f78a85412"
+    },
+    {
+      "path": "patients/90000005/provenance/source.json",
+      "bytes": 1868,
+      "sha256": "cb064d183f2decde087ac046cf1e99ea3aadc74a9acd65f84cbfb14ba89adf97"
+    },
+    {
+      "path": "patients/90000005/records/TAB1.csv",
+      "bytes": 1015,
+      "sha256": "cf30b8649b952f72d91d74ffa5e24f9c7d4edcc76f7e08cd2b3ea2718056b869"
+    },
+    {
+      "path": "patients/90000005/records/TAB1.html",
+      "bytes": 6143,
+      "sha256": "4426610ed66f0dce61ce3c32204cf6be9c2c05e0148b6ded37846053d6db97f9"
+    },
+    {
+      "path": "patients/90000005/records/TAB1.pdf",
+      "bytes": 148053,
+      "sha256": "5f8b86acf9c4a493c2c379177bb1d0a2aa18e33e6bae79d7ba2c55a7060adf3e"
+    },
+    {
+      "path": "patients/90000005/records/TAB1.txt",
+      "bytes": 1682,
+      "sha256": "8deded1cf20befcbc4222388cd2cc5fcc757940e89ab6b52ea59d4f8382f9ba3"
+    },
+    {
+      "path": "patients/90000005/records/TAB2.csv",
+      "bytes": 194,
+      "sha256": "932939cdcb415e3bb9b0780e32347c436d4d3b90ff21e0549f77710c4ad92999"
+    },
+    {
+      "path": "patients/90000005/records/TAB2.html",
+      "bytes": 1849,
+      "sha256": "5108f5879c2a48ca4b018219161e37a82cb05d5f4dc48663021354103f39db0b"
+    },
+    {
+      "path": "patients/90000005/records/TAB2.pdf",
+      "bytes": 129965,
+      "sha256": "e71a51042e9256053c4d0fce4c491064f8f0eafbc387f287e1feea2d0b67c677"
+    },
+    {
+      "path": "patients/90000005/records/TAB2.txt",
+      "bytes": 387,
+      "sha256": "38aa5613eea079725245e59f053e82d2e70b0e7ca6cc9035d83c4f4ba3491eb6"
+    },
+    {
+      "path": "patients/90000005/records/case_bundle.pdf",
+      "bytes": 2271028,
+      "sha256": "553757df8128e2223d0d2d43f9da6e1d93016e9c65a34999c6cdc29eebd28912"
+    },
+    {
+      "path": "patients/90000005/records/case_history.html",
+      "bytes": 4478,
+      "sha256": "cb64eb8c4de4bc97875d2b0beb33300e072fe7bf2ce817f8dd86c2bd20a3372c"
+    },
+    {
+      "path": "patients/90000005/records/case_history.pdf",
+      "bytes": 798041,
+      "sha256": "0023533348f49a99d861d7c69e520476c8346fe50c1fb1e60804acfc1db0ec83"
+    },
+    {
+      "path": "patients/90000005/records/case_history.txt",
+      "bytes": 2761,
+      "sha256": "e35ed2588fd5224a84b762edaf4a9bd21a0ab310d2aef9af0ddfbc6483e70f9a"
+    },
+    {
+      "path": "patients/90000005/records/imaging_descriptions.txt",
+      "bytes": 213,
+      "sha256": "8d92cb7f4807edae08f47b45df6917946af437306d639462a52d199ce06bfa9e"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1.csv",
+      "bytes": 1015,
+      "sha256": "cf30b8649b952f72d91d74ffa5e24f9c7d4edcc76f7e08cd2b3ea2718056b869"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1.html",
+      "bytes": 6143,
+      "sha256": "4426610ed66f0dce61ce3c32204cf6be9c2c05e0148b6ded37846053d6db97f9"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1.pdf",
+      "bytes": 148053,
+      "sha256": "5f8b86acf9c4a493c2c379177bb1d0a2aa18e33e6bae79d7ba2c55a7060adf3e"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1.txt",
+      "bytes": 1682,
+      "sha256": "8deded1cf20befcbc4222388cd2cc5fcc757940e89ab6b52ea59d4f8382f9ba3"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1_page_01.png",
+      "bytes": 298188,
+      "sha256": "f329bad34aafd2e9281117ad87d50e72178f5ff094d48334d152caa03b6c3d14"
+    },
+    {
+      "path": "patients/90000005/tables/TAB1_page_02.png",
+      "bytes": 139757,
+      "sha256": "9f629885b88c07eca5fecea975e32c6c96c1e9c4d22563f1abe076be031cdcfa"
+    },
+    {
+      "path": "patients/90000005/tables/TAB2.csv",
+      "bytes": 194,
+      "sha256": "932939cdcb415e3bb9b0780e32347c436d4d3b90ff21e0549f77710c4ad92999"
+    },
+    {
+      "path": "patients/90000005/tables/TAB2.html",
+      "bytes": 1849,
+      "sha256": "5108f5879c2a48ca4b018219161e37a82cb05d5f4dc48663021354103f39db0b"
+    },
+    {
+      "path": "patients/90000005/tables/TAB2.pdf",
+      "bytes": 129965,
+      "sha256": "e71a51042e9256053c4d0fce4c491064f8f0eafbc387f287e1feea2d0b67c677"
+    },
+    {
+      "path": "patients/90000005/tables/TAB2.txt",
+      "bytes": 387,
+      "sha256": "38aa5613eea079725245e59f053e82d2e70b0e7ca6cc9035d83c4f4ba3491eb6"
+    },
+    {
+      "path": "patients/90000005/tables/TAB2_page_01.png",
+      "bytes": 132602,
+      "sha256": "0ef204eac8890b53b56fa308be6305f022fe163cb2b5b66276138dbb5ce27c8a"
+    },
+    {
+      "path": "patients/90000006/combined/model_packet.pdf",
+      "bytes": 2169183,
+      "sha256": "7a337f023dd6dbe98e5f52c8d32092cf310a8a30ad90d502a137e957a18db3ee"
+    },
+    {
+      "path": "patients/90000006/combined/patient_complete.pdf",
+      "bytes": 2961686,
+      "sha256": "f7bd54b514b7c12e96c977ba600e13a4edd2dfb0bee2120393d78fa1aab478ed"
+    },
+    {
+      "path": "patients/90000006/figure_pdfs/Fig1.pdf",
+      "bytes": 45602,
+      "sha256": "1c11bf62450fa8f3163a082cac5d1fdbaadf3f1682ab7972920a94ff58727e39"
+    },
+    {
+      "path": "patients/90000006/figure_pdfs/Fig2.pdf",
+      "bytes": 74624,
+      "sha256": "8af7a4f1111917d784040302436158613356f3e5f141390f2c1bc503d28c699a"
+    },
+    {
+      "path": "patients/90000006/images/12883_2023_3129_Fig1_HTML.jpg",
+      "bytes": 42141,
+      "sha256": "ae0e08c70b7edce6e4a08bdb5b1c5245ca3aa4eac4875f6dcc21a8f1d95e6cf7"
+    },
+    {
+      "path": "patients/90000006/images/12883_2023_3129_Fig2_HTML.jpg",
+      "bytes": 71048,
+      "sha256": "1a1740dae16dfcabd62bc4275b0319a25bc9c3d77491171611e4b86712eee733"
+    },
+    {
+      "path": "patients/90000006/manifest.json",
+      "bytes": 10650,
+      "sha256": "00740306f0f55c1b93c96138b050a917a0eed6eb37dee48de8274ab8b1bc695c"
+    },
+    {
+      "path": "patients/90000006/model_inputs/manifest.json",
+      "bytes": 4145,
+      "sha256": "50615d33907f011c761478e76328cba29546b9ea58ff7db7389831bd007c4485"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_01.png",
+      "bytes": 129802,
+      "sha256": "446e82a53b93f99650dee5560012064ba4d3f1e35a31f77acd73f7a8556cd91f"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_02.png",
+      "bytes": 385931,
+      "sha256": "7ca534835e4d2ab615ea4529b84c49d373a2e9814dd2ad293bf0441809bd758f"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_03.png",
+      "bytes": 128636,
+      "sha256": "2979f977d3f6b6bdd65a4292701b9f45d17b8aaee1739a158002bcade5a63a38"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_04.png",
+      "bytes": 108319,
+      "sha256": "33843cee91d0f989ccea085f7cdf7ed99eef276c002b6c5fa62f1ca6c9b98268"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_05.png",
+      "bytes": 380801,
+      "sha256": "b53741d7edc78a7876681d1f6ee5373fd71bfd2fdf433564bb08eddad3ea711e"
+    },
+    {
+      "path": "patients/90000006/model_inputs/pdf_pages/page_06.png",
+      "bytes": 231090,
+      "sha256": "2c90454a7988e0f449c3430d7dd4589d6767e4fddeaaf6aeeedaa69a8a6c911b"
+    },
+    {
+      "path": "patients/90000006/prescriptions/fixture.json",
+      "bytes": 2898,
+      "sha256": "f3148ff30650b440adaa54e3b0b31212b90947543724f0c8bfbf6b2c1464031f"
+    },
+    {
+      "path": "patients/90000006/prescriptions/prescription.pdf",
+      "bytes": 794268,
+      "sha256": "d55408bcae87d492be6b3d67825a06b89cd49b3ab206f0eeddbfb7d2ae68e597"
+    },
+    {
+      "path": "patients/90000006/prescriptions/prescription.png",
+      "bytes": 106716,
+      "sha256": "1a153dc56857799a460e4ed72a119a98cb79118c14464454ef73b0602b6df10d"
+    },
+    {
+      "path": "patients/90000006/provenance/LICENSE.txt",
+      "bytes": 1383,
+      "sha256": "18e96a36bd820ef6fb76a96b2f339d1e4fda53d393f839d61c089d06c29f39d4"
+    },
+    {
+      "path": "patients/90000006/provenance/source.json",
+      "bytes": 2432,
+      "sha256": "a7d488fab245920d59082e3415378eb5881f0234fbc9c31b7490dff6eff7e866"
+    },
+    {
+      "path": "patients/90000006/records/Tab1.csv",
+      "bytes": 412,
+      "sha256": "505c4aefd67505c895ca5453eacb13251fcd78c9b0559d702c0cccda2ba70aad"
+    },
+    {
+      "path": "patients/90000006/records/Tab1.html",
+      "bytes": 2726,
+      "sha256": "fe6e9abba51ce10fcc64c351a2ca33da0de80b9af68c62934589ca65ed5c921f"
+    },
+    {
+      "path": "patients/90000006/records/Tab1.pdf",
+      "bytes": 447353,
+      "sha256": "214bbdbaf9da30c08df290e92cfea44c4c6b1078d4962e0cbe3db01023485258"
+    },
+    {
+      "path": "patients/90000006/records/Tab1.txt",
+      "bytes": 640,
+      "sha256": "5b70938975567e7251e4a052416c38f0d6efbcb321ec70f3fad7634cfb26804e"
+    },
+    {
+      "path": "patients/90000006/records/case_bundle.pdf",
+      "bytes": 2167694,
+      "sha256": "61f5dd829e92a8eba5d69b073096f2f79f3bd854b29d33181f68b2320f2bd0e5"
+    },
+    {
+      "path": "patients/90000006/records/case_history.html",
+      "bytes": 8121,
+      "sha256": "a6435ec6dec4e7e8f7e2c04c4ba243a93d5a856bd68e367d4ab5abb8bd77bcd1"
+    },
+    {
+      "path": "patients/90000006/records/case_history.pdf",
+      "bytes": 808553,
+      "sha256": "37a67fe672c0bae8579ac12feedbba118cbea7392bcc94354b76cac4284f590d"
+    },
+    {
+      "path": "patients/90000006/records/case_history.txt",
+      "bytes": 5970,
+      "sha256": "0db03c9078782eacec224b3aceb0e80851141ee698da0e18d7045f4fd9e02f3b"
+    },
+    {
+      "path": "patients/90000006/records/imaging_descriptions.txt",
+      "bytes": 1227,
+      "sha256": "a1c3ffee34d298c0d27bf525a0908853e2fa235de83049c98a269731fd7c09a8"
+    },
+    {
+      "path": "patients/90000006/tables/Tab1.csv",
+      "bytes": 412,
+      "sha256": "505c4aefd67505c895ca5453eacb13251fcd78c9b0559d702c0cccda2ba70aad"
+    },
+    {
+      "path": "patients/90000006/tables/Tab1.html",
+      "bytes": 2726,
+      "sha256": "fe6e9abba51ce10fcc64c351a2ca33da0de80b9af68c62934589ca65ed5c921f"
+    },
+    {
+      "path": "patients/90000006/tables/Tab1.pdf",
+      "bytes": 447353,
+      "sha256": "214bbdbaf9da30c08df290e92cfea44c4c6b1078d4962e0cbe3db01023485258"
+    },
+    {
+      "path": "patients/90000006/tables/Tab1.txt",
+      "bytes": 640,
+      "sha256": "5b70938975567e7251e4a052416c38f0d6efbcb321ec70f3fad7634cfb26804e"
+    },
+    {
+      "path": "patients/90000006/tables/Tab1_page_01.png",
+      "bytes": 159594,
+      "sha256": "5380601631fc5826393d89cbaa38ca07d922f62177761f9cddfc30274a71d65d"
+    },
+    {
+      "path": "patients/90000007/combined/model_packet.pdf",
+      "bytes": 2285448,
+      "sha256": "5596f77e297901b6e6133cde6ed8c96dbae2c6102a1a1b2abe11520fbda9a2b8"
+    },
+    {
+      "path": "patients/90000007/combined/patient_complete.pdf",
+      "bytes": 3069355,
+      "sha256": "c2043d6512c5ac40126074037470ec53e2a4c1307cb89e73bbae3fb4a5ca5d81"
+    },
+    {
+      "path": "patients/90000007/figure_pdfs/Fig1.pdf",
+      "bytes": 211701,
+      "sha256": "53224f78a44690a4962b24a4a46190e20bc2c4a7711cbb2877380a1432954c53"
+    },
+    {
+      "path": "patients/90000007/figure_pdfs/Fig2.pdf",
+      "bytes": 129265,
+      "sha256": "661e278caad3ea8e50ffd79496881500786ed8eea3896a74e175b972049e4123"
+    },
+    {
+      "path": "patients/90000007/figure_pdfs/Fig3.pdf",
+      "bytes": 127089,
+      "sha256": "a775a530390d4dc6b55c9f1c8ab7f50339d6b7e430740a436b2a667eece4084f"
+    },
+    {
+      "path": "patients/90000007/figure_pdfs/Fig4.pdf",
+      "bytes": 226006,
+      "sha256": "3c399d157b1f5100715c1cbe4d730b335883a8c2908ea8b2e631ea49911e904b"
+    },
+    {
+      "path": "patients/90000007/images/40792_2022_1404_Fig1_HTML.jpg",
+      "bytes": 207552,
+      "sha256": "c4c17dbd04c244b121b64f73fa793de6c736ffb1dbdb3c365d33a7a1e6b9b57e"
+    },
+    {
+      "path": "patients/90000007/images/40792_2022_1404_Fig2_HTML.jpg",
+      "bytes": 125116,
+      "sha256": "c530223c301a9dea56d60e5dd05bfa8529e90dfcd1a6b9e730fa84cec5a46dc9"
+    },
+    {
+      "path": "patients/90000007/images/40792_2022_1404_Fig3_HTML.jpg",
+      "bytes": 122941,
+      "sha256": "f6b176a2c225056b2f7c35381dbbd2213fe9ed8810d6e39104d534bc04dd1258"
+    },
+    {
+      "path": "patients/90000007/images/40792_2022_1404_Fig4_HTML.jpg",
+      "bytes": 221860,
+      "sha256": "c007aa5c01e6c975ed731b0d37c7e134fe5ba77012f02c0807391f2b3107801e"
+    },
+    {
+      "path": "patients/90000007/manifest.json",
+      "bytes": 11847,
+      "sha256": "a7b8b6131cbc4073dec534e7d7998b9750d1eaaaa19ced869a13d3535f390efa"
+    },
+    {
+      "path": "patients/90000007/model_inputs/manifest.json",
+      "bytes": 4249,
+      "sha256": "bc06e9ee2c18c798bce98f6d5a24b4a0943d1e2733af60165904c364b0189366"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_01.png",
+      "bytes": 125179,
+      "sha256": "3732e68b6642f4134af10475143af1b13433b18fa4ed3b787ff49ca8aa4e0462"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_02.png",
+      "bytes": 273339,
+      "sha256": "7bd63c21cb398e847a95586c2a978d8238aa7307122e2773875701cac46dc4f8"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_03.png",
+      "bytes": 980047,
+      "sha256": "3d557bd8413f75c71c5ba5e69db37d1a984201e6e44b5144b74cbfd08ee2eb70"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_04.png",
+      "bytes": 991969,
+      "sha256": "37981b0de40b57e650e73e77ab02f93f8a5fdbb83c465e9d9d7db59455118411"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_05.png",
+      "bytes": 2047612,
+      "sha256": "f2d19146759a039aaa04b0ff92b4c52e141d6ef7faadfc2a2564cc3ce192d0bf"
+    },
+    {
+      "path": "patients/90000007/model_inputs/pdf_pages/page_06.png",
+      "bytes": 3470349,
+      "sha256": "2bbfbb06e5e79ea9a0edc50711be2e0ef62ced3ff5cc6e12ddc14f133600d4d1"
+    },
+    {
+      "path": "patients/90000007/prescriptions/fixture.json",
+      "bytes": 2950,
+      "sha256": "379b443f70dc8a09a04a2178dd48faa051bec4bffcff2dccd70652f0f5937a68"
+    },
+    {
+      "path": "patients/90000007/prescriptions/prescription.pdf",
+      "bytes": 793904,
+      "sha256": "54173b9bc8c2fe73883f097beecfc608fa1c1754905779bce3220b7e0ba2a2e3"
+    },
+    {
+      "path": "patients/90000007/prescriptions/prescription.png",
+      "bytes": 103634,
+      "sha256": "182e1353d81a838187b345985072af9b85320d9f9f04a986e25b9f73c6588f8c"
+    },
+    {
+      "path": "patients/90000007/provenance/LICENSE.txt",
+      "bytes": 1231,
+      "sha256": "b86f604ea67c868cdaa1cb88ca9fd75787617b0cdedc77857e060ce5f0e767a6"
+    },
+    {
+      "path": "patients/90000007/provenance/source.json",
+      "bytes": 2363,
+      "sha256": "8db59c7513a7cdaf4661e2830b01d84e9a3830d1bc9c85cf2e95eb6d8fcfc397"
+    },
+    {
+      "path": "patients/90000007/records/case_bundle.pdf",
+      "bytes": 2275731,
+      "sha256": "c2c283a50b99b1cfb034b38a27c55e4408da9f0097c0fc7f48fa60b8135ffa31"
+    },
+    {
+      "path": "patients/90000007/records/case_history.html",
+      "bytes": 5653,
+      "sha256": "44c6169d9dbd7619d1c98ed381f6da5f9bb0d1b481496cabe540e584fa61b49c"
+    },
+    {
+      "path": "patients/90000007/records/case_history.pdf",
+      "bytes": 799217,
+      "sha256": "092eb977aa28c0ef0d03ea9ed744240203642d62cb70d2bd3f1b444d88bf7b55"
+    },
+    {
+      "path": "patients/90000007/records/case_history.txt",
+      "bytes": 3269,
+      "sha256": "8bdda47747df1f6745b4374a94fc78227e32172815b014aab6b94066b061e6b1"
+    },
+    {
+      "path": "patients/90000007/records/imaging_descriptions.txt",
+      "bytes": 1360,
+      "sha256": "d08a403dbc9f33f39d962c78f0305b0700c3cedd6bbe311b2fe76a601421d8bf"
+    },
+    {
+      "path": "patients/90000008/combined/model_packet.pdf",
+      "bytes": 1973094,
+      "sha256": "a0eab541fe63895186022d4908f20d56e43104c83888c80c6e212fdf9cb7b546"
+    },
+    {
+      "path": "patients/90000008/combined/patient_complete.pdf",
+      "bytes": 2754748,
+      "sha256": "3900ba55490ede779eac590e554d2f5d61b5326d4e9ccd458e1dcb42202a86de"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig1.pdf",
+      "bytes": 64418,
+      "sha256": "7c638c5c498a9da746ba2c435776e5448937f3215336a2e1c8091f20649af147"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig2.pdf",
+      "bytes": 73964,
+      "sha256": "8af0f36fcad9982000e989ee40893810a117b37d86293aa2049165fbbd652edd"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig3.pdf",
+      "bytes": 50456,
+      "sha256": "8b12f9b74ffa39b81998fc56e63e7634f825d669f3c0a18f2997abe94735d9e7"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig4.pdf",
+      "bytes": 60997,
+      "sha256": "48864c339ae988520d8a81026432339f6a62f9f37d4bd2071b7eead6e9cd388c"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig5.pdf",
+      "bytes": 67433,
+      "sha256": "26633ac256ec7b9c107e0255f33190bec3e525627d57240ca6b7c604c1b4490c"
+    },
+    {
+      "path": "patients/90000008/figure_pdfs/Fig6.pdf",
+      "bytes": 63288,
+      "sha256": "18cfd9250be1d052aa5c56ee171ad6e4d784e80aa68decf1fda779816e2a8db5"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig1_HTML.jpg",
+      "bytes": 60961,
+      "sha256": "91b5b9a473d9b3862c4555a5dab53bd7fff2080730f912b3c7b0b1800a48273a"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig2_HTML.jpg",
+      "bytes": 70501,
+      "sha256": "5ac5980d7cf8e86de93e012dfbfd7a306a4cfb4ca07678c47f410e03620a94b0"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig3_HTML.jpg",
+      "bytes": 46879,
+      "sha256": "ee1d20ae0baa3fa0bc021df46639d327c4873e927ced309575a52afcce4c8d42"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig4_HTML.jpg",
+      "bytes": 57534,
+      "sha256": "e69c8453eacaa85147943f6b0274d07a6c5063a2e79d8ccbf7b22ac4bc6f7c54"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig5_HTML.jpg",
+      "bytes": 63970,
+      "sha256": "b7f9448ae8b94f5f5f72dc74c7cce9e26030d4c7c90c01903f44220841572290"
+    },
+    {
+      "path": "patients/90000008/images/12894_2020_575_Fig6_HTML.jpg",
+      "bytes": 59827,
+      "sha256": "374dc6dc682078ea6b86073bbbe5868719b9e96b20f84f3da41909e98f51fa40"
+    },
+    {
+      "path": "patients/90000008/manifest.json",
+      "bytes": 12119,
+      "sha256": "173278fa25c692b6e7b645d25551a2c2986b9683c5a5ee9e5c09dd36deb6d644"
+    },
+    {
+      "path": "patients/90000008/model_inputs/manifest.json",
+      "bytes": 5369,
+      "sha256": "0bebf600cc74c0eb47cf52fa7544b7de68d9b35ba36f5ee06763db35c6de6850"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_01.png",
+      "bytes": 129510,
+      "sha256": "1bb10e1eb4e4e358f0636c901594f3e073c6d77e132e330b1b8354f34bc6233b"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_02.png",
+      "bytes": 313517,
+      "sha256": "3a93bc30284749ebaf7e3cd8c08bf24b6ba898f2b6882615e69b32dfc68fe91a"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_03.png",
+      "bytes": 709932,
+      "sha256": "d788887c1e28c612fea2b59120f57a3397ed0f34580b9169c071e9e870bc3aab"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_04.png",
+      "bytes": 825837,
+      "sha256": "b395a452eee6b2e985a5a98aa4904f31617974503885300255f3d1dd63b1c6ac"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_05.png",
+      "bytes": 557654,
+      "sha256": "73678e83ebc49062cdc19ff02740644567bd5cd3c3b10cd260fa013353fabc2d"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_06.png",
+      "bytes": 664622,
+      "sha256": "78d9d35f60aea6126a6bbc0b0af991978087359fb81e1784a5dab1445274700a"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_07.png",
+      "bytes": 467313,
+      "sha256": "2c441344acacad31137e895f08072cebde44656f21c460fca4417aa094a73645"
+    },
+    {
+      "path": "patients/90000008/model_inputs/pdf_pages/page_08.png",
+      "bytes": 443412,
+      "sha256": "1cfd04a01c64ffe369beffaaa86d77b72a35e0ce4fc874b3305ba616b1509168"
+    },
+    {
+      "path": "patients/90000008/prescriptions/fixture.json",
+      "bytes": 2948,
+      "sha256": "d5694b4c9a6071e125534e792c31ab90e74d27327c7b636f649a3de94615efca"
+    },
+    {
+      "path": "patients/90000008/prescriptions/prescription.pdf",
+      "bytes": 794111,
+      "sha256": "4d1219a4eb66fca7fa7d8256b8877b6474225ce525044e1655b8709d8a33611d"
+    },
+    {
+      "path": "patients/90000008/prescriptions/prescription.png",
+      "bytes": 105782,
+      "sha256": "62be4e0897b01aed854205a42c0e2e1abc14e79dba1e69df62070d6d18d1bfa7"
+    },
+    {
+      "path": "patients/90000008/provenance/LICENSE.txt",
+      "bytes": 874,
+      "sha256": "ac856631a7174c19125eadd8f1bfd76f6097caea2369d4a4332d134c3a7f29ca"
+    },
+    {
+      "path": "patients/90000008/provenance/source.json",
+      "bytes": 1881,
+      "sha256": "a1be0e7d104b0dd175287b2909c3cd5df11e043fd94157e94a392cbc20710d5a"
+    },
+    {
+      "path": "patients/90000008/records/case_bundle.pdf",
+      "bytes": 1960912,
+      "sha256": "2a61c721f01f413c27378e454c5e168e3ea0b20e451384835ed4ac54b1736e78"
+    },
+    {
+      "path": "patients/90000008/records/case_history.html",
+      "bytes": 5393,
+      "sha256": "639083026c25c4dc30c1e4a42b581c8a075ae895cd522f6c31ff14fdecf36185"
+    },
+    {
+      "path": "patients/90000008/records/case_history.pdf",
+      "bytes": 800815,
+      "sha256": "8a4cc0ef3ade4d90e979a220bcfc5fa0530f6bed0e3df1e287d893bc431cab47"
+    },
+    {
+      "path": "patients/90000008/records/case_history.txt",
+      "bytes": 3718,
+      "sha256": "f03a609282893e5bb2e2eae3647c8aaf111048c4f2849c68b6069b4b7a3121b8"
+    },
+    {
+      "path": "patients/90000008/records/imaging_descriptions.txt",
+      "bytes": 534,
+      "sha256": "358c43f79a30e57811cccd3cd2a45d9835fefd0d96a97b538d4e759c40ea64d2"
+    },
+    {
+      "path": "patients/90000009/combined/model_packet.pdf",
+      "bytes": 2183849,
+      "sha256": "08b8de44e65dd7e76810ce482529262e12466941525e418e42adf2a04f80c62a"
+    },
+    {
+      "path": "patients/90000009/combined/patient_complete.pdf",
+      "bytes": 3118815,
+      "sha256": "c8da02b8f22db64b20576b9b1cc6746c2c713552ff8eb25691ea88f84391b331"
+    },
+    {
+      "path": "patients/90000009/figure_pdfs/Fig1.pdf",
+      "bytes": 90019,
+      "sha256": "b7c2ae4a80983f5465142a4856d5ec4428c68dffea17737ebc27ae412fc2a95f"
+    },
+    {
+      "path": "patients/90000009/figure_pdfs/Fig2.pdf",
+      "bytes": 49785,
+      "sha256": "b6b43c94d18fc918c285a564b7f64fd7e81f1bdbe5fcd28f1ad9fa95f67e1e67"
+    },
+    {
+      "path": "patients/90000009/images/40780_2018_111_Fig1_HTML.jpg",
+      "bytes": 86556,
+      "sha256": "77e5b64ea185f90622ba697e38ff4c0475ce3cb1200edb97afe6c79fe552dad2"
+    },
+    {
+      "path": "patients/90000009/images/40780_2018_111_Fig2_HTML.jpg",
+      "bytes": 46322,
+      "sha256": "4cd417f84ebd9158fd773f226f39fd6aebfda7571ca6bfebd5260f6caf4422c4"
+    },
+    {
+      "path": "patients/90000009/manifest.json",
+      "bytes": 10473,
+      "sha256": "d8c5f0cdaf66cccd148bfb9d7d6c295931bbaebc94355391ae58d9d87e54c099"
+    },
+    {
+      "path": "patients/90000009/model_inputs/manifest.json",
+      "bytes": 4691,
+      "sha256": "fe5a2469c4b0c3f17e16c72fe4a121838896ef650c8bb63a0285b39f157db556"
+    },
+    {
+      "path": "patients/90000009/model_inputs/pdf_pages/page_01.png",
+      "bytes": 126485,
+      "sha256": "3f4c5d40d655515e1b75062fc5e010f48b8a90b4b4bffef2aeeccf8cd14c1d93"
+    },
+    {
+      "path": "patients/90000009/model_inputs/pdf_pages/page_02.png",
+      "bytes": 319813,
+      "sha256": "fd23b6219a852dddb29817b53620f2944cac5c4341802c22223cf34cf9c77c63"
+    },
+    {
+      "path": "patients/90000009/model_inputs/pdf_pages/page_03.png",
+      "bytes": 201506,
+      "sha256": "da216eafafc27064489806ec10f2fe9032907c4b210c8d7b44deffb6847189d5"
+    },
+    {
+      "path": "patients/90000009/model_inputs/pdf_pages/page_04.png",
+      "bytes": 373741,
+      "sha256": "c20937d0c36dc1e6d232f8abf44f3ca84836eee622b0fa3150df32138a1c2607"
+    },
+    {
+      "path": "patients/90000009/model_inputs/pdf_pages/page_05.png",
+      "bytes": 504046,
+      "sha256": "e36d54b8b0b5d85f10ce0bba60f774c103768d733b17ae4183b99f6c79247da0"
+    },
+    {
+      "path": "patients/90000009/prescriptions/fixture.json",
+      "bytes": 2938,
+      "sha256": "9e04a811d5a7da0b2b9f35b528394038ac6229dcca23773b1c323623b8f94cd4"
+    },
+    {
+      "path": "patients/90000009/prescriptions/prescription.pdf",
+      "bytes": 793893,
+      "sha256": "1bb3c1774df4845ea58d55e914b06bf6493b997e92dca69af15973acf49f83a9"
+    },
+    {
+      "path": "patients/90000009/prescriptions/prescription.png",
+      "bytes": 103728,
+      "sha256": "bfe630431b3890c9e4b95f08c0fd9677964560cb104aab2e786dbe0361c808e5"
+    },
+    {
+      "path": "patients/90000009/provenance/LICENSE.txt",
+      "bytes": 986,
+      "sha256": "3cd969f86c2d42ae69e0e1d1497bf04825fbb403b3f4c94b811db22731511fbd"
+    },
+    {
+      "path": "patients/90000009/provenance/source.json",
+      "bytes": 2123,
+      "sha256": "12ad5825d834b14e5b7913c3f6866992017f554fa59e1935a95c02fe8182486a"
+    },
+    {
+      "path": "patients/90000009/records/Tab1.csv",
+      "bytes": 693,
+      "sha256": "a9be6a96b8e941a8880a52db9cebde8241f53a14e18ecb2a9dde068686b9d830"
+    },
+    {
+      "path": "patients/90000009/records/Tab1.html",
+      "bytes": 3880,
+      "sha256": "3de8f91d68729c2af443837ce5f642bbcceec76e76f87cf5bb9cc148151d2a07"
+    },
+    {
+      "path": "patients/90000009/records/Tab1.pdf",
+      "bytes": 450379,
+      "sha256": "774fec88084c6391979a5a27cdbc871fb214fdbcfc24fea2811b4329b6083127"
+    },
+    {
+      "path": "patients/90000009/records/Tab1.txt",
+      "bytes": 1507,
+      "sha256": "9a21c0f7aaa3013431e3f24ec96b1b088b935cba832644b8e2ec7d28168f2486"
+    },
+    {
+      "path": "patients/90000009/records/Tab2.csv",
+      "bytes": 1601,
+      "sha256": "76b7e30c77b8384be1365a8e25592fd741357215803729e3283c3d3b27519c18"
+    },
+    {
+      "path": "patients/90000009/records/Tab2.html",
+      "bytes": 5931,
+      "sha256": "bc3e8a76d482e75dd013b439c810a0c6342f47c2e4cb5d09aab5cee771014105"
+    },
+    {
+      "path": "patients/90000009/records/Tab2.pdf",
+      "bytes": 146817,
+      "sha256": "eb43e4ef376ade67fb9d7ce1ce8e710214ba15f6543b0b9ebf5a884b940c9693"
+    },
+    {
+      "path": "patients/90000009/records/Tab2.txt",
+      "bytes": 1992,
+      "sha256": "68047923d24035ddd265ecf92749bf54f31166757033f8426ab091d57bc22c4a"
+    },
+    {
+      "path": "patients/90000009/records/case_bundle.pdf",
+      "bytes": 2325201,
+      "sha256": "1e42f8bf3365afef20c257d6faaf8de68dc9fdf2a26dc443c24cf862e156253b"
+    },
+    {
+      "path": "patients/90000009/records/case_history.html",
+      "bytes": 5641,
+      "sha256": "763c82679bb1142546147a562c628ab69fb79d0821f88575d6b27dfcb62060b5"
+    },
+    {
+      "path": "patients/90000009/records/case_history.pdf",
+      "bytes": 801051,
+      "sha256": "48ab3666de0d30be52c1abaefc64ee5810115c306745327cf27554ad6cc89b41"
+    },
+    {
+      "path": "patients/90000009/records/case_history.txt",
+      "bytes": 3810,
+      "sha256": "ca99fd84c0fbe02e09de8ac1af230d3d75f33b5c620ec040d951e632208b7cc9"
+    },
+    {
+      "path": "patients/90000009/records/imaging_descriptions.txt",
+      "bytes": 768,
+      "sha256": "243ac7e4c5442062cb1c6975c8cf185bde45b4f83e32832521aabbaccab93a49"
+    },
+    {
+      "path": "patients/90000009/tables/Tab1.csv",
+      "bytes": 693,
+      "sha256": "a9be6a96b8e941a8880a52db9cebde8241f53a14e18ecb2a9dde068686b9d830"
+    },
+    {
+      "path": "patients/90000009/tables/Tab1.html",
+      "bytes": 3880,
+      "sha256": "3de8f91d68729c2af443837ce5f642bbcceec76e76f87cf5bb9cc148151d2a07"
+    },
+    {
+      "path": "patients/90000009/tables/Tab1.pdf",
+      "bytes": 450379,
+      "sha256": "774fec88084c6391979a5a27cdbc871fb214fdbcfc24fea2811b4329b6083127"
+    },
+    {
+      "path": "patients/90000009/tables/Tab1.txt",
+      "bytes": 1507,
+      "sha256": "9a21c0f7aaa3013431e3f24ec96b1b088b935cba832644b8e2ec7d28168f2486"
+    },
+    {
+      "path": "patients/90000009/tables/Tab1_page_01.png",
+      "bytes": 296257,
+      "sha256": "638baf88d03d7fc701b423ef04bc8211d733639751487b80a2484635342f4c3e"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2.csv",
+      "bytes": 1601,
+      "sha256": "76b7e30c77b8384be1365a8e25592fd741357215803729e3283c3d3b27519c18"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2.html",
+      "bytes": 5931,
+      "sha256": "bc3e8a76d482e75dd013b439c810a0c6342f47c2e4cb5d09aab5cee771014105"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2.pdf",
+      "bytes": 146817,
+      "sha256": "eb43e4ef376ade67fb9d7ce1ce8e710214ba15f6543b0b9ebf5a884b940c9693"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2.txt",
+      "bytes": 1992,
+      "sha256": "68047923d24035ddd265ecf92749bf54f31166757033f8426ab091d57bc22c4a"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2_page_01.png",
+      "bytes": 252461,
+      "sha256": "64767d25879bfe4d0aacad64dde4307d32ff0220676df707df4c5e4fbf56bdd0"
+    },
+    {
+      "path": "patients/90000009/tables/Tab2_page_02.png",
+      "bytes": 259676,
+      "sha256": "ed9e79ac9d1390435af5c1e682af8d18789698ba830c29fbd82ff8bbf3010872"
+    },
+    {
+      "path": "patients/90000010/combined/model_packet.pdf",
+      "bytes": 1660444,
+      "sha256": "54f79f7680223dc623e151a61d15970db07122dce00fecc8bc7955e39b534fa7"
+    },
+    {
+      "path": "patients/90000010/combined/patient_complete.pdf",
+      "bytes": 2543227,
+      "sha256": "9f738f6c6bc943bc2c508c926e6a1d009f857cdf010d4a6e3683e85e1707813d"
+    },
+    {
+      "path": "patients/90000010/figure_pdfs/Fig1.pdf",
+      "bytes": 62192,
+      "sha256": "3e6c0474f046ca81e614846fce2702f7aa69ffe111668767a1ff493e1ee970ad"
+    },
+    {
+      "path": "patients/90000010/images/13256_2018_1815_Fig1_HTML.jpg",
+      "bytes": 58616,
+      "sha256": "493c98db263ef1ba0d3e2f2ae80dc5638942171ae8d3adab910b53059f60a1a6"
+    },
+    {
+      "path": "patients/90000010/manifest.json",
+      "bytes": 8469,
+      "sha256": "6bfe462ddb39552dade79bc74a2ca63edb8b6dd2372b75680eb91c0074cc8bca"
+    },
+    {
+      "path": "patients/90000010/model_inputs/manifest.json",
+      "bytes": 2761,
+      "sha256": "9231c08233103f0bb00dcf1dbdcbca4bc41e150c740ee1869ba623867f5a9ef5"
+    },
+    {
+      "path": "patients/90000010/model_inputs/pdf_pages/page_01.png",
+      "bytes": 124568,
+      "sha256": "d87019743ac39cdf8e1787e3f4d62b9072790770b0a2e890b15f2a56bd528232"
+    },
+    {
+      "path": "patients/90000010/model_inputs/pdf_pages/page_02.png",
+      "bytes": 379796,
+      "sha256": "a053ebd0659c3b6414782e5f072e300059c0fd2215b90326684e891d5a1bfc73"
+    },
+    {
+      "path": "patients/90000010/model_inputs/pdf_pages/page_03.png",
+      "bytes": 42697,
+      "sha256": "3604ede0dfdeed00c9643ac4438a65565a5d58b33804e99dc6efd4f9c02937a4"
+    },
+    {
+      "path": "patients/90000010/model_inputs/pdf_pages/page_04.png",
+      "bytes": 1122630,
+      "sha256": "7284dbca2898f7049bc9e1bd35e51440142ba7e6d8c97bdbde061207fcacdf08"
+    },
+    {
+      "path": "patients/90000010/prescriptions/fixture.json",
+      "bytes": 2823,
+      "sha256": "68d16dad39503f663327b09d0a3581f6dd33e32a7278e88c50b3b7b1cf55b1ed"
+    },
+    {
+      "path": "patients/90000010/prescriptions/prescription.pdf",
+      "bytes": 794007,
+      "sha256": "01a9068011c66c2636d23e13b1030fb936d8ee8371dc316847d00af72270d8e2"
+    },
+    {
+      "path": "patients/90000010/prescriptions/prescription.png",
+      "bytes": 101441,
+      "sha256": "6708095cf13e585823300376e98c8b935a7e59d393bc02ca3b2bd2fd9fac9c8a"
+    },
+    {
+      "path": "patients/90000010/provenance/LICENSE.txt",
+      "bytes": 965,
+      "sha256": "08f874b41da09c67bca93c09fb980a396a064ff607a80a92f0db305f829046f9"
+    },
+    {
+      "path": "patients/90000010/provenance/source.json",
+      "bytes": 2077,
+      "sha256": "da3928ae1cdc504e692d48f5d5e96b812d61cadaffbd26b9a79699488a0873d4"
+    },
+    {
+      "path": "patients/90000010/records/case_bundle.pdf",
+      "bytes": 1655651,
+      "sha256": "65a91e764aa82acdf71f322115f50a63a7dde54155545ae4e1519d3d9100351d"
+    },
+    {
+      "path": "patients/90000010/records/case_history.html",
+      "bytes": 6062,
+      "sha256": "acd2cad734ed5e359142d86c88929287fef5a16513a1e0e3771e8300fc235516"
+    },
+    {
+      "path": "patients/90000010/records/case_history.pdf",
+      "bytes": 804916,
+      "sha256": "817e9e3b3507861301189ed00b7a2b3d7475be5cc89ddb861f9b019e4d52012f"
+    },
+    {
+      "path": "patients/90000010/records/case_history.txt",
+      "bytes": 4850,
+      "sha256": "918966d828ffa5c234a4bb61f525e005314be942d2bb6fb9526f28c3993911fc"
+    },
+    {
+      "path": "patients/90000010/records/imaging_descriptions.txt",
+      "bytes": 204,
+      "sha256": "e4483f31582376e3649dfd0230be735263c4d68994b5b83162e2636f5fa0859a"
+    },
+    {
+      "path": "patients/90000010/supplemental/13256_2018_1815_MOESM1_ESM.pdf",
+      "bytes": 104189,
+      "sha256": "ed637026bde97d930630c4bbc34a8704a51930fc53911b5ee695e8979cb30603"
+    },
+    {
+      "path": "prescription_manifest.json",
+      "bytes": 3222,
+      "sha256": "07e9fd870ea785322b154aa10fa9be11037dba79375d5154179befcf57a11491"
+    },
+    {
+      "path": "questionnaire.json",
+      "bytes": 5023,
+      "sha256": "fb6fdff527d5bf6402de9bc96d0032f662f210998c0312f9136a20b0851bbed1"
+    },
+    {
+      "path": "questions/clinical_record_understanding_v1/README.txt",
+      "bytes": 1555,
+      "sha256": "0d6fd362ae534898651a540ea7b270dbcc808364b8cc77f8923ff1ad808d81bb"
+    },
+    {
+      "path": "questions/clinical_record_understanding_v1/agent_questions.json",
+      "bytes": 83272,
+      "sha256": "f256c64e180a762bab21170d3fda4b63106141ebc64546360a3f42a6fd6d5002"
+    },
+    {
+      "path": "questions/clinical_record_understanding_v1/questions.csv",
+      "bytes": 17537,
+      "sha256": "1cb66517089cee1b6f0ceb3f47b099cb8898cbcd67b9302a56b0ddfb3aef4a84"
+    },
+    {
+      "path": "questions/clinical_record_understanding_v1/review_questions.html",
+      "bytes": 25361,
+      "sha256": "8b4f326f99e65635e62aa1fd5c7a794df050616555f8aa95e30538aa11549e67"
+    },
+    {
+      "path": "questions/clinical_record_understanding_v1/validation.json",
+      "bytes": 493,
+      "sha256": "09800c0b6d1430ad2bc88f63e03b6743f5a9630bd453e15ebf58a51ab8ab8ed3"
+    },
+    {
+      "path": "questions/identity_questions.json",
+      "bytes": 3414,
+      "sha256": "23c10e751e9aeacfd06241faf2c768f03e0a0d89e3121e3363a728aa584036ab"
+    },
+    {
+      "path": "questions/table_questions.json",
+      "bytes": 7738,
+      "sha256": "c4c2ee9b38fba6986cf11539145f3314c7597542efbf750a52e96a716e1be6a5"
+    },
+    {
+      "path": "record_qa.py",
+      "bytes": 5196,
+      "sha256": "eb44fa8f9a15de706477a4db7b229f60978ebe93afea0225937bca350b3726bf"
+    },
+    {
+      "path": "reference_alignment.json",
+      "bytes": 8166,
+      "sha256": "d0d3be82119fe21df195eda17468c47b24e570151fab5e2977d3af2f442b96c2"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 26,
+      "sha256": "e523346212635c75196f9d3f0a27de0dd3a9537d9a68e7877eaed31dd760865f"
+    },
+    {
+      "path": "source_quality_notes.json",
+      "bytes": 758,
+      "sha256": "0cf98597ec1a25bd36280d1fd503c3024555f4a5a5d214224f9f4b9043392188"
+    },
+    {
+      "path": "sources/PMC5859714/article.xml",
+      "bytes": 33749,
+      "sha256": "60475473e2852687ad6a437947339ea700338587b50cc5fe726dfef65f6c70ea"
+    },
+    {
+      "path": "sources/PMC5859714/cloud_metadata.json",
+      "bytes": 1222,
+      "sha256": "425664c92e9e76ff54dd87e73322129d3927c85bf566c4000ad0eb23f9218f99"
+    },
+    {
+      "path": "sources/PMC5984416/article.xml",
+      "bytes": 54578,
+      "sha256": "b72eefa5eb82d8f2fab1bc695fa2fef7359ce704bf6bfb23f4b29990e8e4a8fa"
+    },
+    {
+      "path": "sources/PMC5984416/cloud_metadata.json",
+      "bytes": 1020,
+      "sha256": "ac33fcca204bd40e74099dda4a4c246c1da1991f77f5a466be3d526e5faa8cfc"
+    },
+    {
+      "path": "sources/PMC6169071/article.xml",
+      "bytes": 52176,
+      "sha256": "2ac26deb763a6ce2e534e4363d7f9c6e22daa07bb6b986b2e7f18bf32cea5ce6"
+    },
+    {
+      "path": "sources/PMC6169071/cloud_metadata.json",
+      "bytes": 992,
+      "sha256": "e0491b1373acd18ef70358f2ea7a2eba599dd135a8b78203c34eeaca3645102a"
+    },
+    {
+      "path": "sources/PMC6368713/article.xml",
+      "bytes": 58562,
+      "sha256": "0437155d2dc01481c259c0b4476bca3a684a774bfc3c16283aa0deb8eaf52e5c"
+    },
+    {
+      "path": "sources/PMC6368713/cloud_metadata.json",
+      "bytes": 1008,
+      "sha256": "03c63c259406a16a778ee65f394b31a3dc2dea40b230909c3a48f5916a85e4da"
+    },
+    {
+      "path": "sources/PMC6990560/article.xml",
+      "bytes": 49361,
+      "sha256": "59d431be18a2aa98196d9937cdba8038a22f052ecadd541ca41b419cc2fd7987"
+    },
+    {
+      "path": "sources/PMC6990560/cloud_metadata.json",
+      "bytes": 1361,
+      "sha256": "054f7626d78c3e3154a7333f61eb9c4d47c40a4c3f305c481bf7f0a739f117ac"
+    },
+    {
+      "path": "sources/PMC8434702/article.xml",
+      "bytes": 54107,
+      "sha256": "7b6201f18e21174bb7069e8053e6cca972449390ae974ebd9259356bb241b101"
+    },
+    {
+      "path": "sources/PMC8434702/cloud_metadata.json",
+      "bytes": 1608,
+      "sha256": "294476bb691998bf49dee41dd86fc4ee8617cc519304493e835a5fb3a47ef335"
+    },
+    {
+      "path": "sources/PMC8572681/article.xml",
+      "bytes": 45083,
+      "sha256": "18d8345fb9fe4ef499708d07b62ec063da583c8e145a3a8420874a796ab4eade"
+    },
+    {
+      "path": "sources/PMC8572681/cloud_metadata.json",
+      "bytes": 1114,
+      "sha256": "bb40e75f73c9c7b3905a92e5722048459b7dc6a0f81b2ecdcb61bb280312770c"
+    },
+    {
+      "path": "sources/PMC8675570/article.xml",
+      "bytes": 33431,
+      "sha256": "b1182bbe8663855635eff0973cf23d1addb484c58272495870c64cd3f07d26ca"
+    },
+    {
+      "path": "sources/PMC8675570/cloud_metadata.json",
+      "bytes": 1047,
+      "sha256": "e9815720a2778b00e6ffc642fc62f624d276192393e291599b706a861b91548a"
+    },
+    {
+      "path": "sources/PMC8960545/article.xml",
+      "bytes": 41126,
+      "sha256": "3e93867976762c8baf4a3a05574e76f5f1db52e880f291a6f1f748fd44779837"
+    },
+    {
+      "path": "sources/PMC8960545/cloud_metadata.json",
+      "bytes": 1178,
+      "sha256": "c3173bf8fb4c51c23561a679eec161d5c1f2bc5577bf5ddc05a4d8fd54deb3bd"
+    },
+    {
+      "path": "sources/PMC9999510/article.xml",
+      "bytes": 44818,
+      "sha256": "e2415eabcde3952a1101b10266d7865a3f9af8e299c4c194f60380871533d21e"
+    },
+    {
+      "path": "sources/PMC9999510/cloud_metadata.json",
+      "bytes": 962,
+      "sha256": "640e02e0877afaa0cd201ca938e57d1bed2fcdfa0762b3f8361ef3d45f4ff7c4"
+    },
+    {
+      "path": "validation_report.json",
+      "bytes": 476,
+      "sha256": "7a46934e7ca5391d9dc635f0f535200ac6d92722361d4a403e9b4db67f15add2"
+    },
+    {
+      "path": "verify_dataset.py",
+      "bytes": 3528,
+      "sha256": "0ab9db7e83a7e863787f9247efda92d4ccdc3f39783febbd4a904fd1a2bd92db"
+    },
+    {
+      "path": "visual_questions.json",
+      "bytes": 4626,
+      "sha256": "26055a64481ad9206e01fb7be0f797a679c7906be6ad1d1c4e6324888f862145"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Table 2
+Culture results and drug sensitivity test results
+
+Sample collection date | Day 1 | Day | Day 2 | Day 2 | Day 6
+Sample type | Blood | Sputum | BAL fluid | Throat swab | BAL fluid
+Drug sensitivity results | P. aeruginosa | P. aeruginosa | P. aeruginosa | P. aeruginosa | P. aeruginosa
+Amikacin | S sensitive<=16 | S < =16 | S < =16 | S < =16 | S < =16
+Ciprofloxacin | S < =1 | S < =1 | S < =1 | S < =1 | S < =1
+Gentamycin | S < =4 | I intermediate 8 | I 8 | I 8 | I 8
+Levofloxacin | S < =2 | S < =2 | S < =2 | S < =2 | S < =2
+Aztreonam | S < =4 | S < =4 | S < =4 | S < =4 | S < =4
+Ceftazidime | S 4 | S 4 | S 4 | S 4 | S 4
+Cefepime | S < =4 | S 8 | S 8 | S 8 | S < =4
+Imipenem | S < =1 | S 2 | S 2 | S 2 | R resistant> 8
+Meropenem | S < =1 | S < =1 | S < =1 | S < =1 | I 4
+Piperacillin/tazobactam | S < =16 | S < =16 | S < =16 | S < =16 | S < =16
+Tobramycin | S < =4 | S < =4 | S < =4 | S < =4 | S < =4
+
+Footnotes: 

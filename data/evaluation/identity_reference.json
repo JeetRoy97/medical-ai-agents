@@ -1,0 +1,64 @@
+{
+  "references": [
+    {
+      "patient_id": "90000001",
+      "question_id": "ID01",
+      "expected_patient_id": "90000001",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "ID01",
+      "expected_patient_id": "90000002",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "ID01",
+      "expected_patient_id": "90000003",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "ID01",
+      "expected_patient_id": "90000004",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "ID01",
+      "expected_patient_id": "90000005",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "ID01",
+      "expected_patient_id": "90000006",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "ID01",
+      "expected_patient_id": "90000007",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "ID01",
+      "expected_patient_id": "90000008",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "ID01",
+      "expected_patient_id": "90000009",
+      "uncertain": false
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "ID01",
+      "expected_patient_id": "90000010",
+      "uncertain": false
+    }
+  ]
+}

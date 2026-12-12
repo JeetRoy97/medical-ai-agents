@@ -1,0 +1,212 @@
+{
+  "patient_id": "90000002",
+  "name": "Asha Rao",
+  "age": 23,
+  "sex": "F",
+  "specialty": "Cardiac",
+  "pmcid": "PMC8434702",
+  "figures": [
+    {
+      "document_id": "90000002-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000002/images/12872_2021_2239_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "2d52351412ab39f8fca5ddfd4e56f64a61b133a50ecca48b40ada20c1b50335f",
+      "caption": "Electrocardiogram and chest radiography at admission in emergency department. a Electrocardiogram, showing regular sinus rhythm without any specific findings. b Chest radiography, showing no unusual findings",
+      "same_published_patient": true,
+      "pmcid": "PMC8434702",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig1_HTML.jpg?md5=d35e91eefaa5460c023e652be3b7c70f",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000002-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000002/images/12872_2021_2239_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "43d73c30b0f4a65e1b353a8d457a00ed704b1dcbeb02f8d056442532b48a6c33",
+      "caption": "Initial transthoracic echocardiogram of end-diastolic and end-systolic phase. Mid-ventricular and apical akinesia with basal hyperkinesia are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)",
+      "same_published_patient": true,
+      "pmcid": "PMC8434702",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig2_HTML.jpg?md5=409a0f17e865a0381b08ffb45aa88628",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000002-Fig3",
+      "figure_id": "Fig3",
+      "path": "patients/90000002/images/12872_2021_2239_Fig3_HTML.jpg",
+      "available": true,
+      "sha256": "d239526d6b4386e745c9f6e8b77ce4d6fa4046712e82b3063500432c6e58a795",
+      "caption": "Time course of creatine kinase (a), creatine kinase myocardial band (b) and high-sensitive troponin I levels (c). Panels in this figure were made by matplotlib version 3.3.4 [14]. CK = creatine kinase, CK-MB = creatine kinase myocardial band",
+      "same_published_patient": true,
+      "pmcid": "PMC8434702",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig3_HTML.jpg?md5=e077450795a22175a81b67ec8515fa51",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000002-Fig4",
+      "figure_id": "Fig4",
+      "path": "patients/90000002/images/12872_2021_2239_Fig4_HTML.jpg",
+      "available": true,
+      "sha256": "9d83143a12b7001b6d54388a758c40c5ee008d63d6ff65fb5fb8290303708a99",
+      "caption": "Follow up transthoracic echocardiogram at 5 days later of end-diastolic and end-systolic phase. Full recovery with normalized ejection fraction and no regional wall motion abnormality are observed. a Parasternal long axis view of end-diastolic (upper) and end-systolic phase (lower). b Apical four chamber view of end-diastolic (upper) and end-systolic phase (lower)",
+      "same_published_patient": true,
+      "pmcid": "PMC8434702",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_Fig4_HTML.jpg?md5=513fbd8e9e81a6145c634eec7aa601eb",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [],
+  "medicine_scope": "No named medication regimen in the extracted case section; prescription fields left blank.",
+  "visit_date": "2026-11-04",
+  "source": {
+    "pmcid": "PMC8434702",
+    "doi": "10.1186/s12872-021-02239-4",
+    "title": "Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report",
+    "authors": [
+      "Sung \nEun Lee",
+      "Seung-Hyun Yoon",
+      "Hyo Jung Kang",
+      "Jung \nHwan Ahn"
+    ],
+    "citation": "Sung \nEun Lee, Seung-Hyun Yoon, Hyo Jung Kang, Jung \nHwan Ahn. Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report. https://doi.org/10.1186/s12872-021-02239-4",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8434702/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s) 2021https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "7b6201f18e21174bb7069e8053e6cca972449390ae974ebd9259356bb241b101",
+    "source_xml_path": "sources/PMC8434702/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000002",
+    "fictional_name": "Asha Rao",
+    "fictional_visit_date": "2026-11-04",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000002-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000002/records/case_history.txt",
+      "sha256": "d200e29ade589d767a79904685b0a445044027084f2b12aece3c680f0c5def88",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC8434702. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000002-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000002/records/imaging_descriptions.txt",
+      "sha256": "1f4d81f8cd86ee09f05381e95be189656bcec52c5e27fd335a839f6963b5516f",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC8434702. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000002",
+    "name": "Asha Rao",
+    "visit_date": "2026-11-04",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000002/prescriptions/prescription.png",
+    "pdf_path": "patients/90000002/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC8434702",
+    "medicine_reference": [],
+    "medicine_scope": "No named medication regimen in the extracted case section; prescription fields left blank.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "A 30-minute episode of breathlessness after nasal-fracture surgery; symptoms had improved on arrival.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "This symptom lasted 30"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "No underlying chronic disease. No smoking or alcohol use reported.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "with no underlying chronic disease"
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "ECG and chest radiograph showed no unusual pathology. Initial echocardiographic EF was 25%.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "showed an ejection fraction (EF) of 25%"
+      },
+      {
+        "section": "Previous treatment / course",
+        "rendered_text": "Observation in intensive care after a presentation consistent with Takotsubo syndrome.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "She was admitted to the intensive care unit."
+      },
+      {
+        "section": "Follow-up investigation",
+        "rendered_text": "Repeat echocardiography on day five showed EF 60% and no regional wall-motion abnormality.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "a normalized EF of 60% and no RWMA"
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Discharged on the sixth day with no other complications.",
+        "document_id": "90000002-HISTORY",
+        "supporting_quote": "The patient was discharged on the sixth day with no other complications."
+      }
+    ],
+    "pdf_sha256": "1e0add76bf77c341593b1e3a7b1c881e851aa93cba4d7992d38e3bf24c4cb0f9",
+    "image_sha256": "5f207b5c9b557ff2b8dea84f47b47f1dc00875bf6cd1d969c09cfd600856470d"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [
+    {
+      "id": "MOESM1",
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM1_ESM.mp4",
+      "caption": "Additional file 1. Initial echocardiography exam: parasternal long axis view showing mid-ventricular and apical akinesia with basal hyperkinesia.",
+      "available": true,
+      "sha256": "dfafbbb905dbfb4ad7aaca5f8693af9bde03bf125dcb3cb5d27232d8ca40a845",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM1_ESM.mp4?md5=ab92ed6aaa092e933381467c356eaef2",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "MOESM2",
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM2_ESM.mp4",
+      "caption": "Additional file 2. Initial echocardiography exam: apical four chamber view showing mid-ventricular and apical akinesia with basal hyperkinesia.",
+      "available": true,
+      "sha256": "632d2275d4d1c98bc2abcfcf4de0fb88e76b0f98847236e52e602f79e97f88f4",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM2_ESM.mp4?md5=230d929891705ba03d8380c18301d808",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "MOESM3",
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM3_ESM.mp4",
+      "caption": "Additional file 3. Follow up echocardiography exam: parasternal long axis view showing full recovery with no regional wall motion abnormality.",
+      "available": true,
+      "sha256": "c352fa1e06bf946120a5373e51352a9c532ecd2f7fa46e83137c99064b3a7eba",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM3_ESM.mp4?md5=cc5133005b8ff032709fe3bd2c4fd36d",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "MOESM4",
+      "path": "patients/90000002/supplemental/12872_2021_2239_MOESM4_ESM.mp4",
+      "caption": "Additional file 4. Follow up echocardiography exam: apical four chamber view showing full recovery with no regional wall motion abnormality.",
+      "available": true,
+      "sha256": "2038d3541f56fea4454a5abc7ad167ff3ed4eb10884b5974614d1c35e383d614",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8434702.1/12872_2021_2239_MOESM4_ESM.mp4?md5=411c55d40462b873d84132f030a09c8b",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "review_bundle_pdf": "patients/90000002/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000002/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000002/model_inputs/manifest.json"
+}

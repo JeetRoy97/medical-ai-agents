@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC6990560",
+  "doi": "10.1186/s12894-020-0575-0",
+  "title": "Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review",
+  "authors": [
+    "Yuanhao Song",
+    "Xingping Shen"
+  ],
+  "citation": "Yuanhao Song, Xingping Shen. Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review. https://doi.org/10.1186/s12894-020-0575-0",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990560/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s). 2020https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "59d431be18a2aa98196d9937cdba8038a22f052ecadd541ca41b419cc2fd7987",
+  "source_xml_path": "sources/PMC6990560/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000008",
+  "fictional_name": "Nisha Shah",
+  "fictional_visit_date": "2026-11-16",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

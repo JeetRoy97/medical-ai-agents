@@ -1,0 +1,207 @@
+{
+  "patient_id": "90000008",
+  "name": "Nisha Shah",
+  "age": 34,
+  "sex": "F",
+  "specialty": "Diabetes / infection / renal",
+  "pmcid": "PMC6990560",
+  "figures": [
+    {
+      "document_id": "90000008-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000008/images/12894_2020_575_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "91b5b9a473d9b3862c4555a5dab53bd7fff2080730f912b3c7b0b1800a48273a",
+      "caption": "Show the non-contrast urinary CT scans during hospital admission",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig1_HTML.jpg?md5=6835fb25658c02fb6ddcd54ef2524052",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000008-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000008/images/12894_2020_575_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "5ac5980d7cf8e86de93e012dfbfd7a306a4cfb4ca07678c47f410e03620a94b0",
+      "caption": "Show the non-contrast urinary CT scans during hospital admission",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig2_HTML.jpg?md5=b28754ee56003fa0012b8d541e73d6fd",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000008-Fig3",
+      "figure_id": "Fig3",
+      "path": "patients/90000008/images/12894_2020_575_Fig3_HTML.jpg",
+      "available": true,
+      "sha256": "ee1d20ae0baa3fa0bc021df46639d327c4873e927ced309575a52afcce4c8d42",
+      "caption": "Show the non-contrast urinary CT scans during hospital admission",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig3_HTML.jpg?md5=59b6e1adc4cf015dee13115fa0e0dcc0",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000008-Fig4",
+      "figure_id": "Fig4",
+      "path": "patients/90000008/images/12894_2020_575_Fig4_HTML.jpg",
+      "available": true,
+      "sha256": "e69c8453eacaa85147943f6b0274d07a6c5063a2e79d8ccbf7b22ac4bc6f7c54",
+      "caption": "Shows the repeat non-contrast CT scan before hospital discharge",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig4_HTML.jpg?md5=b9f11cc244072bddd148b27c8fd8fe50",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000008-Fig5",
+      "figure_id": "Fig5",
+      "path": "patients/90000008/images/12894_2020_575_Fig5_HTML.jpg",
+      "available": true,
+      "sha256": "b7f9448ae8b94f5f5f72dc74c7cce9e26030d4c7c90c01903f44220841572290",
+      "caption": "Shows the repeat non-contrast CT scan after the first percutaneous nephroscopy",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig5_HTML.jpg?md5=b61419eb01a7d1de28f28042f7fa88db",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000008-Fig6",
+      "figure_id": "Fig6",
+      "path": "patients/90000008/images/12894_2020_575_Fig6_HTML.jpg",
+      "available": true,
+      "sha256": "374dc6dc682078ea6b86073bbbe5868719b9e96b20f84f3da41909e98f51fa40",
+      "caption": "Shows the repeat non-contrast CT scan after the second percutaneous nephroscopy",
+      "same_published_patient": true,
+      "pmcid": "PMC6990560",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6990560.1/12894_2020_575_Fig6_HTML.jpg?md5=194c1191efaee298933024271c3490e2",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Insulin",
+    "Meropenem"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "visit_date": "2026-11-16",
+  "source": {
+    "pmcid": "PMC6990560",
+    "doi": "10.1186/s12894-020-0575-0",
+    "title": "Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review",
+    "authors": [
+      "Yuanhao Song",
+      "Xingping Shen"
+    ],
+    "citation": "Yuanhao Song, Xingping Shen. Diabetic ketoacidosis complicated by emphysematous pyelonephritis: a case report and literature review. https://doi.org/10.1186/s12894-020-0575-0",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990560/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s). 2020https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "59d431be18a2aa98196d9937cdba8038a22f052ecadd541ca41b419cc2fd7987",
+    "source_xml_path": "sources/PMC6990560/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000008",
+    "fictional_name": "Nisha Shah",
+    "fictional_visit_date": "2026-11-16",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000008-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000008/records/case_history.txt",
+      "sha256": "f03a609282893e5bb2e2eae3647c8aaf111048c4f2849c68b6069b4b7a3121b8",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC6990560. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000008-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000008/records/imaging_descriptions.txt",
+      "sha256": "358c43f79a30e57811cccd3cd2a45d9835fefd0d96a97b538d4e759c40ea64d2",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC6990560. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000008",
+    "name": "Nisha Shah",
+    "visit_date": "2026-11-16",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000008/prescriptions/prescription.png",
+    "pdf_path": "patients/90000008/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC6990560",
+    "medicine_reference": [
+      "Insulin",
+      "Meropenem"
+    ],
+    "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Abdominal pain, chills, fever, chest tightness and breathlessness after eating contaminated food two days earlier.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "abdominal pain, chills, fever, chest tightness, and shortness of breath"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Type 1 diabetes for 19 months, inconsistent insulin use, and recently identified kidney stones.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "She had a medical history of type I diabetes for 19"
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "Severe ketoacidosis. Blood culture grew E. coli; urine culture was negative. CT showed right-sided stones and hydronephrosis.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "Blood culture identified Escherichia coli."
+      },
+      {
+        "section": "Previous medicines / treatment",
+        "rendered_text": "IV insulin corrected ketoacidosis. Antibiotic treatment was escalated to meropenem after blood-culture results.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "Cefoperazone sulbactam was upgraded to meropenem."
+      },
+      {
+        "section": "Procedures / course",
+        "rendered_text": "Initial drainage was declined. Percutaneous stone procedures were performed one and two months after discharge.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "the patient underwent percutaneous nephrolithotomy"
+      },
+      {
+        "section": "Outcome / follow-up",
+        "rendered_text": "At three months, renal function was normal and blood glucose control was stable.",
+        "document_id": "90000008-HISTORY",
+        "supporting_quote": "clinical follow-up checks detect normal renal function and stable blood glucose control."
+      }
+    ],
+    "pdf_sha256": "4d1219a4eb66fca7fa7d8256b8877b6474225ce525044e1655b8709d8a33611d",
+    "image_sha256": "62be4e0897b01aed854205a42c0e2e1abc14e79dba1e69df62070d6d18d1bfa7"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000008/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000008/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000008/model_inputs/manifest.json"
+}

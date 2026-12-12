@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC9999510",
+  "doi": "10.1186/s12883-023-03129-2",
+  "title": "AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report",
+  "authors": [
+    "Jakob Schäfer",
+    "Peter Brøgger Christensen",
+    "Kimmo Jensen"
+  ],
+  "citation": "Jakob Schäfer, Peter Brøgger Christensen, Kimmo Jensen. AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report. https://doi.org/10.1186/s12883-023-03129-2",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999510/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s) 2023https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "e2415eabcde3952a1101b10266d7865a3f9af8e299c4c194f60380871533d21e",
+  "source_xml_path": "sources/PMC9999510/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000006",
+  "fictional_name": "Rahul Desai",
+  "fictional_visit_date": "2026-11-12",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

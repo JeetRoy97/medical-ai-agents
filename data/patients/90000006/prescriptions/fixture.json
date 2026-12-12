@@ -1,0 +1,58 @@
+{
+  "patient_id": "90000006",
+  "name": "Rahul Desai",
+  "visit_date": "2026-11-12",
+  "identity_is_fictional": true,
+  "date_is_fictional": true,
+  "image_path": "patients/90000006/prescriptions/prescription.png",
+  "pdf_path": "patients/90000006/prescriptions/prescription.pdf",
+  "source_pmcid": "PMC9999510",
+  "medicine_reference": [
+    "Pyridostigmine",
+    "Prednisolone"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+  "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+  "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+  "rendered_sections": [
+    {
+      "section": "Presenting complaint",
+      "rendered_text": "Diplopia and eyelid drooping for two weeks; memory and behavioral changes developed three months later.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "presented with diplopia and eye lid ptosis for 2"
+    },
+    {
+      "section": "Relevant history",
+      "rendered_text": "Initially healthy, with no previous autoimmune disease history. Initial testing suggested ocular myasthenia gravis.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "without a previous autoimmune disease history"
+    },
+    {
+      "section": "Previous medicines / treatment",
+      "rendered_text": "Pyridostigmine and oral prednisolone initially improved the ocular symptoms.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "Treatment with pyridostigmine and oral prednisolone improved the symptoms."
+    },
+    {
+      "section": "Investigations",
+      "rendered_text": "MRI and CSF findings evolved over time. AMPA and later NMDA receptor antibodies were detected.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "a strong positive reaction for AMPAR in serum and CSF"
+    },
+    {
+      "section": "Previous hospital course",
+      "rendered_text": "Immunotherapy, temporary ventilation and later thymectomy were described; rehabilitation followed prolonged hospitalization.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "endoscopic thymectomy was performed."
+    },
+    {
+      "section": "Outcome / follow-up",
+      "rendered_text": "Near-complete recovery at one year, with residual memory difficulty. He returned to engineering studies.",
+      "document_id": "90000006-HISTORY",
+      "supporting_quote": "he was able to return to his engineering studies."
+    }
+  ],
+  "pdf_sha256": "d55408bcae87d492be6b3d67825a06b89cd49b3ab206f0eeddbfb7d2ae68e597",
+  "image_sha256": "1a153dc56857799a460e4ed72a119a98cb79118c14464454ef73b0602b6df10d"
+}

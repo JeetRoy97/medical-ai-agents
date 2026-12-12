@@ -1,0 +1,103 @@
+{
+  "questions": [
+    {
+      "id": "R01",
+      "field": "age_at_historical_visit",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What age is explicitly stated at the historical presentation?",
+      "patient_question": "What is your age?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R02",
+      "field": "prior_history",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What pre-existing medical conditions, or explicit absence of chronic disease, are documented?",
+      "patient_question": "Do you have any long-term medical conditions?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R03",
+      "field": "historical_home_medicines",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "Which home medicines are explicitly reported BEFORE the historical acute admission? Do not substitute inpatient treatments.",
+      "patient_question": "Which medicines are you taking now?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R04",
+      "field": "allergies",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What drug allergies are explicitly documented? If none are mentioned, keep this not_documented, not no allergies.",
+      "patient_question": "Do you have any medicine allergies?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R05",
+      "field": "previous_procedures",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What previous procedures or interventions are described for this historical episode?",
+      "patient_question": "Have you had any procedures or operations?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R06",
+      "field": "imaging_available",
+      "type": "yes_no_unsure",
+      "options": [
+        "Yes",
+        "No",
+        "Unsure"
+      ],
+      "record_question": "Does this supplied historical packet include imaging examinations or their descriptions?",
+      "patient_question": "Do you have any previous imaging reports?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R07",
+      "field": "documented_outcome",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What outcome or discharge timing is documented for the historical episode?",
+      "patient_question": "What happened after your last hospital admission?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R08",
+      "field": "current_symptom",
+      "type": "short_answer",
+      "options": null,
+      "record_question": "What brings the patient to the NEW OPD visit today? Old presenting symptoms are not today\u2019s account.",
+      "patient_question": "What brings you to the hospital today?",
+      "collection_policy": "patient_current",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    },
+    {
+      "id": "R09",
+      "field": "historical_home_diabetes_drug",
+      "type": "multiple_choice",
+      "options": [
+        "Metformin",
+        "Insulin",
+        "Another medicine",
+        "Not documented"
+      ],
+      "record_question": "Which diabetes medicine is explicitly listed among the home medicines before admission?",
+      "patient_question": "Were you taking any medicines for diabetes?",
+      "collection_policy": "records_then_patient",
+      "extraction_rule": "Use only supplied source evidence. Preserve historical timing and uncertainty. Current visit symptoms must come from the patient. Absence is not No."
+    }
+  ]
+}

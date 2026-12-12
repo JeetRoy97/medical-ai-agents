@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "id": "text_only",
+      "input": "Question plus selected patient-specific narrative/table text. No images or references."
+    },
+    {
+      "id": "table_image_only",
+      "input": "Question plus standalone rendered table page(s). No CSV, extracted table text or narrative."
+    },
+    {
+      "id": "figure_image_only",
+      "input": "Question plus original figure pixels. No caption, title, narrative, specialty or reference answers."
+    },
+    {
+      "id": "complete_multimodal_packet",
+      "input": "Same question plus model_packet.pdf rendered pages. Record exactly which pages and text were supplied; full-packet answers may use narrative evidence."
+    }
+  ],
+  "comparison_rule": "Compare the same question under eligible input conditions and both models. Log input asset hashes, page selection, prompt/model revision, raw response, omissions and unsupported additions. Image-only accuracy cannot be claimed from full-packet or caption-assisted runs.",
+  "pdf_support": "The existing model.ask wrapper accepts an image, not a native PDF. Rendered pages are provided; send every required page explicitly or label a run as a selected-page run."
+}

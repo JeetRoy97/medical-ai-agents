@@ -1,0 +1,76 @@
+{
+  "patient_id": "90000010",
+  "assets": [
+    {
+      "asset_id": "90000010-OPD",
+      "kind": "authored_opd",
+      "image_path": "patients/90000010/prescriptions/prescription.png",
+      "pdf_path": "patients/90000010/prescriptions/prescription.pdf"
+    },
+    {
+      "asset_id": "90000010-HISTORY",
+      "kind": "published_case_history",
+      "text_path": "patients/90000010/records/case_history.txt",
+      "pdf_path": "patients/90000010/records/case_history.pdf"
+    },
+    {
+      "asset_id": "90000010-Fig1",
+      "kind": "published_figure",
+      "image_path": "patients/90000010/images/13256_2018_1815_Fig1_HTML.jpg",
+      "pdf_path": "patients/90000010/figure_pdfs/Fig1.pdf",
+      "caption_document": "90000010-IMAGING-TEXT"
+    }
+  ],
+  "human_review_pdf": "patients/90000010/combined/patient_complete.pdf",
+  "multimodal_packet_pdf": "patients/90000010/combined/model_packet.pdf",
+  "pdf_page_map": [
+    {
+      "asset_id": "90000010-OPD",
+      "first_page": 1,
+      "last_page": 1
+    },
+    {
+      "asset_id": "90000010-HISTORY",
+      "first_page": 2,
+      "last_page": 3
+    },
+    {
+      "asset_id": "90000010-Fig1",
+      "first_page": 4,
+      "last_page": 4
+    }
+  ],
+  "pdf_page_images": [
+    {
+      "page": 1,
+      "path": "patients/90000010/model_inputs/pdf_pages/page_01.png",
+      "sha256": "d87019743ac39cdf8e1787e3f4d62b9072790770b0a2e890b15f2a56bd528232",
+      "dpi": 144
+    },
+    {
+      "page": 2,
+      "path": "patients/90000010/model_inputs/pdf_pages/page_02.png",
+      "sha256": "a053ebd0659c3b6414782e5f072e300059c0fd2215b90326684e891d5a1bfc73",
+      "dpi": 144
+    },
+    {
+      "page": 3,
+      "path": "patients/90000010/model_inputs/pdf_pages/page_03.png",
+      "sha256": "3604ede0dfdeed00c9643ac4438a65565a5d58b33804e99dc6efd4f9c02937a4",
+      "dpi": 144
+    },
+    {
+      "page": 4,
+      "path": "patients/90000010/model_inputs/pdf_pages/page_04.png",
+      "sha256": "7284dbca2898f7049bc9e1bd35e51440142ba7e6d8c97bdbde061207fcacdf08",
+      "dpi": 144
+    }
+  ],
+  "rules": {
+    "image_only": "Send only the chosen figure or table image plus the question/options. Withhold captions, narrative, article title and expected answers.",
+    "text_only": "Use patient-specific text documents; do not send image files or evaluation references.",
+    "combined_pdf": "The PDF is a multimodal workflow input, not an image-only test. Narrative descriptions may reveal image findings.",
+    "model_adapter": "Current model.ask accepts one image path. Select a rendered PDF page per call, or explicitly extend the wrapper for multiple images; never silently ignore pages.",
+    "context_only": "Literature comparison table is retained for review but excluded from the controlled model packet."
+  }
+}

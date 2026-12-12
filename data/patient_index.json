@@ -1,0 +1,84 @@
+{
+  "patients": [
+    {
+      "patient_id": "90000001",
+      "name": "Arun Mehta",
+      "coverage": "Respiratory / infection",
+      "complete_pdf": "patients/90000001/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000001/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000001/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000002",
+      "name": "Asha Rao",
+      "coverage": "Cardiac",
+      "complete_pdf": "patients/90000002/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000002/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000002/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000003",
+      "name": "Vikram Shah",
+      "coverage": "Renal / metabolic",
+      "complete_pdf": "patients/90000003/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000003/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000003/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000004",
+      "name": "Suresh Nair",
+      "coverage": "Mixed cardiac / renal",
+      "complete_pdf": "patients/90000004/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000004/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000004/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000005",
+      "name": "Meera Iyer",
+      "coverage": "Mixed respiratory / renal",
+      "complete_pdf": "patients/90000005/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000005/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000005/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000006",
+      "name": "Rahul Desai",
+      "coverage": "Neurology / autoimmune encephalitis",
+      "complete_pdf": "patients/90000006/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000006/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000006/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000007",
+      "name": "Manoj Patel",
+      "coverage": "Gastrointestinal / recurrent pancreatitis",
+      "complete_pdf": "patients/90000007/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000007/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000007/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000008",
+      "name": "Nisha Shah",
+      "coverage": "Diabetes / infection / renal",
+      "complete_pdf": "patients/90000008/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000008/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000008/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000009",
+      "name": "Kavita Sen",
+      "coverage": "Liver / treatment-associated pancreatitis",
+      "complete_pdf": "patients/90000009/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000009/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000009/model_inputs/manifest.json"
+    },
+    {
+      "patient_id": "90000010",
+      "name": "Imran Khan",
+      "coverage": "Hematology / vitamin B12 deficiency",
+      "complete_pdf": "patients/90000010/combined/patient_complete.pdf",
+      "model_packet_pdf": "patients/90000010/combined/model_packet.pdf",
+      "separate_asset_manifest": "patients/90000010/model_inputs/manifest.json"
+    }
+  ]
+}

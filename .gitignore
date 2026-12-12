@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+huggingface/
+.cache/
+outputs/
+*.safetensors
+*.bin
+
+# Patient binary assets are restored from data_archive/.
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.pdf
+data/**/*.mp4

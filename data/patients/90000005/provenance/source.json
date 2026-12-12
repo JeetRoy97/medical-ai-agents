@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC8572681",
+  "doi": "10.7759/cureus.18614",
+  "title": "Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies",
+  "authors": [
+    "Lucas Jiaxue Wang",
+    "Roberto Collazo-Maldonado"
+  ],
+  "citation": "Lucas Jiaxue Wang, Roberto Collazo-Maldonado. Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies. https://doi.org/10.7759/cureus.18614",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8572681/",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "license_statement": "Copyright © 2021, Wang et al.2021Wang et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "18d8345fb9fe4ef499708d07b62ec063da583c8e145a3a8420874a796ab4eade",
+  "source_xml_path": "sources/PMC8572681/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000005",
+  "fictional_name": "Meera Iyer",
+  "fictional_visit_date": "2026-11-10",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+}

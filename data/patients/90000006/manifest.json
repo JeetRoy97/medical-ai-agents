@@ -1,0 +1,163 @@
+{
+  "patient_id": "90000006",
+  "name": "Rahul Desai",
+  "age": 24,
+  "sex": "M",
+  "specialty": "Neurology / autoimmune encephalitis",
+  "pmcid": "PMC9999510",
+  "figures": [
+    {
+      "document_id": "90000006-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000006/images/12883_2023_3129_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "ae0e08c70b7edce6e4a08bdb5b1c5245ca3aa4eac4875f6dcc21a8f1d95e6cf7",
+      "caption": "A Coronal brain MRI T1-weighted images with gadolinium contrast on April 13 (Day 0) demonstrate leptomeningeal enhancement (arrows). These findings were transient and were not demonstrated on an MRI scan on April 19 (Day 7). Usually, leptomeningeal enhancement is suggestive of infection, vasculitis or neurosarcoidosis; however, the results of a comprehensive screening for these conditions were normal. It was particularly important to exclude herpes CNS infection (HSV 1, HSV 2, HHV 6,7) because these infections can precede or coexist with AE [4]. B Coronal brain MRI T2-weighted FLAIR images on April 19 (Day 7) demonstrate bilateral hyperintensities in the medial temporal region (arrows), suggesting limbic encephalitis",
+      "same_published_patient": true,
+      "pmcid": "PMC9999510",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC9999510.1/12883_2023_3129_Fig1_HTML.jpg?md5=50158cd45eb8f285e69d699c9c3888d1",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000006-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000006/images/12883_2023_3129_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "1a1740dae16dfcabd62bc4275b0319a25bc9c3d77491171611e4b86712eee733",
+      "caption": "Overview of the clinical course and treatment of autoimmune encephalitis in a 24-year-old male. While initially testing positive for AMPA receptor antibodies and subsequently for NMDA receptor antibodies, the patient tested positive for both AMPA and NMDA receptor antibodies approximately 3 months after his clinical presentation of encephalitis symptoms. CSF: cerebrospinal fluid, IVIG: intravenous immunoglobulin treatment, RTX: rituximab",
+      "same_published_patient": true,
+      "pmcid": "PMC9999510",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC9999510.1/12883_2023_3129_Fig2_HTML.jpg?md5=870d7951d3c37b17e5c41925ec2492f8",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Pyridostigmine",
+    "Prednisolone"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "visit_date": "2026-11-12",
+  "source": {
+    "pmcid": "PMC9999510",
+    "doi": "10.1186/s12883-023-03129-2",
+    "title": "AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report",
+    "authors": [
+      "Jakob Schäfer",
+      "Peter Brøgger Christensen",
+      "Kimmo Jensen"
+    ],
+    "citation": "Jakob Schäfer, Peter Brøgger Christensen, Kimmo Jensen. AMPA and NMDA receptor antibody autoimmune encephalitis preceded by ocular myasthenia gravis: a case report. https://doi.org/10.1186/s12883-023-03129-2",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999510/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s) 2023https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "e2415eabcde3952a1101b10266d7865a3f9af8e299c4c194f60380871533d21e",
+    "source_xml_path": "sources/PMC9999510/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000006",
+    "fictional_name": "Rahul Desai",
+    "fictional_visit_date": "2026-11-12",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000006-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000006/records/case_history.txt",
+      "sha256": "0db03c9078782eacec224b3aceb0e80851141ee698da0e18d7045f4fd9e02f3b",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC9999510. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000006-Tab1",
+      "kind": "published_test_table",
+      "path": "patients/90000006/records/Tab1.txt",
+      "sha256": "5b70938975567e7251e4a052416c38f0d6efbcb321ec70f3fad7634cfb26804e",
+      "source_date": null,
+      "provenance": "Original published case table from PMC9999510. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000006/records/Tab1.html"
+    },
+    {
+      "document_id": "90000006-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000006/records/imaging_descriptions.txt",
+      "sha256": "a1c3ffee34d298c0d27bf525a0908853e2fa235de83049c98a269731fd7c09a8",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC9999510. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000006",
+    "name": "Rahul Desai",
+    "visit_date": "2026-11-12",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000006/prescriptions/prescription.png",
+    "pdf_path": "patients/90000006/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC9999510",
+    "medicine_reference": [
+      "Pyridostigmine",
+      "Prednisolone"
+    ],
+    "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Diplopia and eyelid drooping for two weeks; memory and behavioral changes developed three months later.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "presented with diplopia and eye lid ptosis for 2"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Initially healthy, with no previous autoimmune disease history. Initial testing suggested ocular myasthenia gravis.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "without a previous autoimmune disease history"
+      },
+      {
+        "section": "Previous medicines / treatment",
+        "rendered_text": "Pyridostigmine and oral prednisolone initially improved the ocular symptoms.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "Treatment with pyridostigmine and oral prednisolone improved the symptoms."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "MRI and CSF findings evolved over time. AMPA and later NMDA receptor antibodies were detected.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "a strong positive reaction for AMPAR in serum and CSF"
+      },
+      {
+        "section": "Previous hospital course",
+        "rendered_text": "Immunotherapy, temporary ventilation and later thymectomy were described; rehabilitation followed prolonged hospitalization.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "endoscopic thymectomy was performed."
+      },
+      {
+        "section": "Outcome / follow-up",
+        "rendered_text": "Near-complete recovery at one year, with residual memory difficulty. He returned to engineering studies.",
+        "document_id": "90000006-HISTORY",
+        "supporting_quote": "he was able to return to his engineering studies."
+      }
+    ],
+    "pdf_sha256": "d55408bcae87d492be6b3d67825a06b89cd49b3ab206f0eeddbfb7d2ae68e597",
+    "image_sha256": "1a153dc56857799a460e4ed72a119a98cb79118c14464454ef73b0602b6df10d"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [
+    "Tab1"
+  ],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000006/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000006/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000006/model_inputs/manifest.json"
+}

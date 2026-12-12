@@ -1,0 +1,144 @@
+{
+  "questions": [
+    {
+      "patient_id": "90000001",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type or combination is shown in the supplied figure?",
+      "options": [
+        "CT/scout images of chest and brain",
+        "Kidney biopsy only",
+        "Echocardiography only",
+        "Cannot determine"
+      ],
+      "image_document_id": "90000001-Fig1",
+      "image_path": "patients/90000001/images/12879_2019_3765_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type or combination is shown in the supplied figure?",
+      "options": [
+        "Kidney biopsy only",
+        "Echocardiography only",
+        "Cannot determine",
+        "ECG and chest X-ray"
+      ],
+      "image_document_id": "90000002-Fig1",
+      "image_path": "patients/90000002/images/12872_2021_2239_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type or combination is shown in the supplied figure?",
+      "options": [
+        "Echocardiography only",
+        "Cannot determine",
+        "Coronal abdominal CT",
+        "Kidney biopsy only"
+      ],
+      "image_document_id": "90000003-FIG1",
+      "image_path": "patients/90000003/images/cureus-0013-00000019635-i01.jpg"
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type or combination is shown in the supplied figure?",
+      "options": [
+        "Cannot determine",
+        "Chest X-ray and ECG",
+        "Kidney biopsy only",
+        "Echocardiography only"
+      ],
+      "image_document_id": "90000004-Fig1",
+      "image_path": "patients/90000004/images/12872_2018_791_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type or combination is shown in the supplied figure?",
+      "options": [
+        "Chest CT",
+        "Kidney biopsy only",
+        "Echocardiography only",
+        "Cannot determine"
+      ],
+      "image_document_id": "90000005-FIG1",
+      "image_path": "patients/90000005/images/cureus-0013-00000018614-i01.jpg"
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type is shown in the supplied figure?",
+      "options": [
+        "Echocardiography only",
+        "Cannot determine",
+        "Brain MRI",
+        "Chest radiograph only"
+      ],
+      "image_document_id": "90000006-Fig1",
+      "image_path": "patients/90000006/images/12883_2023_3129_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type is shown in the supplied figure?",
+      "options": [
+        "Cannot determine",
+        "Abdominal CT",
+        "Chest radiograph only",
+        "Echocardiography only"
+      ],
+      "image_document_id": "90000007-Fig1",
+      "image_path": "patients/90000007/images/40792_2022_1404_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type is shown in the supplied figure?",
+      "options": [
+        "Urinary tract CT",
+        "Chest radiograph only",
+        "Echocardiography only",
+        "Cannot determine"
+      ],
+      "image_document_id": "90000008-Fig1",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type is shown in the supplied figure?",
+      "options": [
+        "Chest radiograph only",
+        "Echocardiography only",
+        "Cannot determine",
+        "Abdominal CT"
+      ],
+      "image_document_id": "90000009-Fig2",
+      "image_path": "patients/90000009/images/40780_2018_111_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "V01",
+      "type": "multiple_choice",
+      "question": "Which examination type is shown in the supplied figure?",
+      "options": [
+        "Blood smear microscopy",
+        "Chest radiograph only",
+        "Echocardiography only",
+        "Cannot determine"
+      ],
+      "image_document_id": "90000010-Fig1",
+      "image_path": "patients/90000010/images/13256_2018_1815_Fig1_HTML.jpg"
+    }
+  ]
+}

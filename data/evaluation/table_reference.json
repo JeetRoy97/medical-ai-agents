@@ -1,0 +1,178 @@
+{
+  "references": [
+    {
+      "patient_id": "90000001",
+      "question_id": "T01",
+      "answer": "150 \u00d710^9/L",
+      "source_csv_path": "patients/90000001/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 4,
+          "column_index_zero_based": 1,
+          "value": "150"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T02",
+      "answer": "27 \u00d710^9/L",
+      "source_csv_path": "patients/90000001/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 4,
+          "column_index_zero_based": 2,
+          "value": "27"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T03",
+      "answer": "No",
+      "source_csv_path": "patients/90000001/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 4,
+          "column_index_zero_based": 1,
+          "value": "150"
+        },
+        {
+          "row_index_zero_based": 4,
+          "column_index_zero_based": 2,
+          "value": "27"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "T04",
+      "answer": "R resistant>\u20098",
+      "source_csv_path": "patients/90000001/tables/Tab2.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 10,
+          "column_index_zero_based": 5,
+          "value": "R resistant>\u20098"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T01",
+      "answer": "211",
+      "source_csv_path": "patients/90000005/tables/TAB1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 3,
+          "column_index_zero_based": 2,
+          "value": "211"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T02",
+      "answer": "5.4 ug/mL",
+      "source_csv_path": "patients/90000005/tables/TAB1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 5,
+          "column_index_zero_based": 2,
+          "value": "5.4"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T03",
+      "answer": "3.09 mg/dL",
+      "source_csv_path": "patients/90000005/tables/TAB2.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 1,
+          "column_index_zero_based": 2,
+          "value": "3.09"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "T04",
+      "answer": "1.90 mg/dL",
+      "source_csv_path": "patients/90000005/tables/TAB2.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 1,
+          "column_index_zero_based": 13,
+          "value": "1.90"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "T01",
+      "answer": "1.01",
+      "source_csv_path": "patients/90000006/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 3,
+          "column_index_zero_based": 3,
+          "value": "1.01"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "T02",
+      "answer": "Detected",
+      "source_csv_path": "patients/90000006/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 4,
+          "column_index_zero_based": 2,
+          "value": "Detected"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "T01",
+      "answer": "ALT 1055 (U/L)",
+      "source_csv_path": "patients/90000009/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 6,
+          "column_index_zero_based": 1,
+          "value": "ALT 1055 (U/L)"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "T02",
+      "answer": "T-Bil 5.54 (mg/dL)",
+      "source_csv_path": "patients/90000009/tables/Tab1.csv",
+      "source_cells": [
+        {
+          "row_index_zero_based": 3,
+          "column_index_zero_based": 1,
+          "value": "T-Bil 5.54 (mg/dL)"
+        }
+      ],
+      "reference_basis": "Original published table cells, not a model-generated answer."
+    }
+  ],
+  "clinical_review": "Transcribed table-cell references; no independent clinical interpretation."
+}

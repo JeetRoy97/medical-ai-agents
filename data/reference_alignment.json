@@ -1,0 +1,331 @@
+{
+  "passed": true,
+  "cross_references": [
+    {
+      "patient_id": "90000001",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12879_2019_3765_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "table",
+      "source_target": "Tab1",
+      "included": true,
+      "path": "Tab1.html"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "table",
+      "source_target": "Tab1",
+      "included": true,
+      "path": "Tab1.html"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "table",
+      "source_target": "Tab1",
+      "included": true,
+      "path": "Tab1.html"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "table",
+      "source_target": "Tab2",
+      "included": true,
+      "path": "Tab2.html"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12879_2019_3765_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12879_2019_3765_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12879_2019_3765_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000001",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12879_2019_3765_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000002",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12872_2021_2239_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000002",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12872_2021_2239_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000002",
+      "kind": "fig",
+      "source_target": "Fig3",
+      "included": true,
+      "path": "../images/12872_2021_2239_Fig3_HTML.jpg"
+    },
+    {
+      "patient_id": "90000002",
+      "kind": "fig",
+      "source_target": "Fig4",
+      "included": true,
+      "path": "../images/12872_2021_2239_Fig4_HTML.jpg"
+    },
+    {
+      "patient_id": "90000003",
+      "kind": "fig",
+      "source_target": "FIG1",
+      "included": true,
+      "path": "../images/cureus-0013-00000019635-i01.jpg"
+    },
+    {
+      "patient_id": "90000003",
+      "kind": "fig",
+      "source_target": "FIG2",
+      "included": true,
+      "path": "../images/cureus-0013-00000019635-i02.jpg"
+    },
+    {
+      "patient_id": "90000003",
+      "kind": "fig",
+      "source_target": "FIG3",
+      "included": true,
+      "path": "../images/cureus-0013-00000019635-i03.jpg"
+    },
+    {
+      "patient_id": "90000003",
+      "kind": "fig",
+      "source_target": "FIG1",
+      "included": true,
+      "path": "../images/cureus-0013-00000019635-i01.jpg"
+    },
+    {
+      "patient_id": "90000004",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12872_2018_791_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000004",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12872_2018_791_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000004",
+      "kind": "fig",
+      "source_target": "Fig3",
+      "included": true,
+      "path": "../images/12872_2018_791_Fig3_HTML.jpg"
+    },
+    {
+      "patient_id": "90000004",
+      "kind": "fig",
+      "source_target": "Fig4",
+      "included": true,
+      "path": "../images/12872_2018_791_Fig4_HTML.jpg"
+    },
+    {
+      "patient_id": "90000005",
+      "kind": "table",
+      "source_target": "TAB1",
+      "included": true,
+      "path": "TAB1.html"
+    },
+    {
+      "patient_id": "90000005",
+      "kind": "fig",
+      "source_target": "FIG1",
+      "included": true,
+      "path": "../images/cureus-0013-00000018614-i01.jpg"
+    },
+    {
+      "patient_id": "90000005",
+      "kind": "fig",
+      "source_target": "FIG2",
+      "included": true,
+      "path": "../images/cureus-0013-00000018614-i02.jpg"
+    },
+    {
+      "patient_id": "90000005",
+      "kind": "table",
+      "source_target": "TAB2",
+      "included": true,
+      "path": "TAB2.html"
+    },
+    {
+      "patient_id": "90000006",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12883_2023_3129_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000006",
+      "kind": "table",
+      "source_target": "Tab1",
+      "included": true,
+      "path": "Tab1.html"
+    },
+    {
+      "patient_id": "90000006",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12883_2023_3129_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000006",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12883_2023_3129_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/40792_2022_1404_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/40792_2022_1404_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/40792_2022_1404_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "kind": "fig",
+      "source_target": "Fig3",
+      "included": true,
+      "path": "../images/40792_2022_1404_Fig3_HTML.jpg"
+    },
+    {
+      "patient_id": "90000007",
+      "kind": "fig",
+      "source_target": "Fig4",
+      "included": true,
+      "path": "../images/40792_2022_1404_Fig4_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig3",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig3_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig4",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig4_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig5",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig5_HTML.jpg"
+    },
+    {
+      "patient_id": "90000008",
+      "kind": "fig",
+      "source_target": "Fig6",
+      "included": true,
+      "path": "../images/12894_2020_575_Fig6_HTML.jpg"
+    },
+    {
+      "patient_id": "90000009",
+      "kind": "table",
+      "source_target": "Tab1",
+      "included": true,
+      "path": "Tab1.html"
+    },
+    {
+      "patient_id": "90000009",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/40780_2018_111_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000009",
+      "kind": "fig",
+      "source_target": "Fig2",
+      "included": true,
+      "path": "../images/40780_2018_111_Fig2_HTML.jpg"
+    },
+    {
+      "patient_id": "90000009",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/40780_2018_111_Fig1_HTML.jpg"
+    },
+    {
+      "patient_id": "90000009",
+      "kind": "table",
+      "source_target": "Tab2",
+      "included": true,
+      "path": "Tab2.html"
+    },
+    {
+      "patient_id": "90000010",
+      "kind": "fig",
+      "source_target": "Fig1",
+      "included": true,
+      "path": "../images/13256_2018_1815_Fig1_HTML.jpg"
+    }
+  ],
+  "tables_exported": 7,
+  "figures_included": 30,
+  "supplementary_files": 5,
+  "scope": "All figure/table references in the extracted case-presentation narratives. Bibliographic citations are not clinical-record attachments."
+}

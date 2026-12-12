@@ -1,0 +1,179 @@
+{
+  "patient_id": "90000004",
+  "name": "Suresh Nair",
+  "age": 82,
+  "sex": "M",
+  "specialty": "Mixed cardiac / renal",
+  "pmcid": "PMC5859714",
+  "figures": [
+    {
+      "document_id": "90000004-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000004/images/12872_2018_791_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "d2cf2c4e3264592ce4c31dbc755c1f4e4a189776e4895d42ba0a7fe8645fe93a",
+      "caption": "Preoperative findings. a Chest X-ray. b Electrocardiography",
+      "same_published_patient": true,
+      "pmcid": "PMC5859714",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig1_HTML.jpg?md5=560c8668da0f625cb4850b4aadb47524",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000004-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000004/images/12872_2018_791_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "880429a99ce7621888df6a0cb7a5a3a821de64b1ab4061624bf0bbb8db286b9c",
+      "caption": "Two-dimensional echocardiography findings. a Before the TAVR procedure, echocardiography showed degenerative change in the aortic valve with severe calcification and left ventricular hypertrophy. b The aortic valve area was 0.69 cm2 based on 2D planimetry. c The mean systolic pressure gradient was 16.3 mmHg and aortic valve area was 0.86 cm2 based on the continuity eq. RA: right atrium; LV: left ventricle; LA: left atrium",
+      "same_published_patient": true,
+      "pmcid": "PMC5859714",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig2_HTML.jpg?md5=811d3dc77e34da221e7e3121039c2855",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000004-Fig3",
+      "figure_id": "Fig3",
+      "path": "patients/90000004/images/12872_2018_791_Fig3_HTML.jpg",
+      "available": true,
+      "sha256": "b656abbf6386587159b6dfb962caac49967b51c043603dab55bc8ef91d767927",
+      "caption": "Three-dimensional transesophageal echocardiography findings. Annulus diameter was 23.5 mm",
+      "same_published_patient": true,
+      "pmcid": "PMC5859714",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig3_HTML.jpg?md5=234487dc42fdc6a066f2847ee0a4514f",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000004-Fig4",
+      "figure_id": "Fig4",
+      "path": "patients/90000004/images/12872_2018_791_Fig4_HTML.jpg",
+      "available": true,
+      "sha256": "6fd5d8b19ac733c07efd691f33be130550003ddb9335216cd192093d72e6f46e",
+      "caption": "Immediate post-procedural findings. a The aortogram revealed mild paravalvular aortic regurgitation (arrow). b Transesophageal echocardiography showed mild paravalvular aortic regurgitation (arrow)",
+      "same_published_patient": true,
+      "pmcid": "PMC5859714",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5859714.1/12872_2018_791_Fig4_HTML.jpg?md5=90cede5efce7c382408d054ae9e78ec4",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Dobutamine",
+    "Furosemide"
+  ],
+  "medicine_scope": "Inpatient infusions described before the procedure, not an outpatient prescription.",
+  "visit_date": "2026-11-08",
+  "source": {
+    "pmcid": "PMC5859714",
+    "doi": "10.1186/s12872-018-0791-7",
+    "title": "Emergency transcatheter aortic valve replacement for a patient with decompensated severe aortic stenosis accompanied by cardiorenal syndrome: a case report",
+    "authors": [
+      "Hongju Kim",
+      "Jung-Hee Lee"
+    ],
+    "citation": "Hongju Kim, Jung-Hee Lee. Emergency transcatheter aortic valve replacement for a patient with decompensated severe aortic stenosis accompanied by cardiorenal syndrome: a case report. https://doi.org/10.1186/s12872-018-0791-7",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5859714/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s). 2018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "60475473e2852687ad6a437947339ea700338587b50cc5fe726dfef65f6c70ea",
+    "source_xml_path": "sources/PMC5859714/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000004",
+    "fictional_name": "Suresh Nair",
+    "fictional_visit_date": "2026-11-08",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000004-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000004/records/case_history.txt",
+      "sha256": "a7034a9b7ce112f38ca7fac9c9078648f18c222e1127a6a8c6f425c10ac161b0",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC5859714. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000004-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000004/records/imaging_descriptions.txt",
+      "sha256": "2efb47dddc9bc118669187f60b32535dc30aeaab317ea5048c4841951ad9a4f9",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC5859714. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000004",
+    "name": "Suresh Nair",
+    "visit_date": "2026-11-08",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000004/prescriptions/prescription.png",
+    "pdf_path": "patients/90000004/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC5859714",
+    "medicine_reference": [
+      "Dobutamine",
+      "Furosemide"
+    ],
+    "medicine_scope": "Inpatient infusions described before the procedure, not an outpatient prescription.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Aggravated breathlessness, NYHA functional class IV.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "aggravated dyspnea classified as New York Heart Association functional class IV"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Severe aortic stenosis diagnosed one year earlier; surgery had previously been declined.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "He has been diagnosed with severe AS 1"
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "Creatinine 3.8 mg/dL; initial EF 34%. Chest radiograph showed cardiomegaly and bilateral pulmonary edema.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "chest X-ray showed cardiomegaly with bilateral pulmonary edema"
+      },
+      {
+        "section": "Medicines / previous treatment",
+        "rendered_text": "Dobutamine and furosemide infusions were used before the valve procedure.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "intravenous dobutamine infusion with furosemide infusion"
+      },
+      {
+        "section": "Procedure / course",
+        "rendered_text": "Emergency transcatheter aortic valve replacement (TAVR). Post-procedure EF improved to 45%.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "we ultimately decided to perform emergent TAVR."
+      },
+      {
+        "section": "Outcome / follow-up",
+        "rendered_text": "Creatinine fell to 1.4 mg/dL. Discharged seven days after the procedure; follow-up echo at three months was stable.",
+        "document_id": "90000004-HISTORY",
+        "supporting_quote": "creatinine level was decreased to 1.4"
+      }
+    ],
+    "pdf_sha256": "a6b04867c7cd185bcf52d0124ae6fe421bef929617dfa4e1e2bd97688b49ff3b",
+    "image_sha256": "7fce71f5df065d8c4b95b295e2286cb556f7e350ef5f78afdb044d541bb9d507"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000004/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000004/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000004/model_inputs/manifest.json"
+}

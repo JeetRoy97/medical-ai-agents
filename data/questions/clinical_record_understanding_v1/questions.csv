@@ -1,0 +1,101 @@
+patient_id,id,type,record_question,input_mode,field,collection_policy
+90000001,C01,yes_no_unsure,Did the patient report tobacco or alcohol use before the historical admission?,record_packet,tobacco_alcohol_history,records_only_review_if_missing
+90000001,C02,multiple_choice,What was the documented status of Clostridium difficile infection?,record_packet,c_difficile_status,records_only_review_if_missing
+90000001,C03,short_answer,Which antibiotic combination was started on Day 9 after the repeat culture and susceptibility results?,record_packet,day9_antibiotic_regimen,records_only_review_if_missing
+90000001,C04,short_answer,"From Table 1, report the platelet counts on Day 1 and Day 5, with the printed unit.",record_packet,platelet_trend,records_only_review_if_missing
+90000001,C05,yes_no_unsure,Does the record state that hospital discharge occurred on the same day as ventilator weaning?,record_packet,ventilator_weaning_vs_discharge,records_only_review_if_missing
+90000001,C06,short_answer,During which days was CRRT reported to have been used?,record_packet,crrt_dates,records_only_review_if_missing
+90000001,C07,multiple_choice,How did carbapenem susceptibility change according to the narrative?,record_packet,carbapenem_susceptibility_change,records_only_review_if_missing
+90000001,C08,multiple_choice,Which examination type or combination is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000001,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000001,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000002,C01,yes_no_unsure,Were the initial ECG and chest radiograph reported to show unusual pathology?,record_packet,initial_ecg_and_cxr,records_only_review_if_missing
+90000002,C02,multiple_choice,Which description best preserves the diagnostic sequence documented in the record?,record_packet,assessment_sequence,records_only_review_if_missing
+90000002,C03,short_answer,Which regular home medicines are named before this historical episode? Return unknown if the record does not name a regimen.,record_packet,historical_home_medicines,records_then_patient
+90000002,C04,short_answer,What ejection fractions were reported on the initial echocardiogram and the Day 5 follow-up?,record_packet,ejection_fraction_trend,records_only_review_if_missing
+90000002,C05,yes_no_unsure,"After the cardiac evaluation, was the documented disposition immediate discharge without admission?",record_packet,post_cardiac_assessment_disposition,records_only_review_if_missing
+90000002,C06,short_answer,How long did the episode of dyspnea last? Do not substitute the interval since surgery.,record_packet,dyspnea_duration,records_only_review_if_missing
+90000002,C07,multiple_choice,Which procedure preceded the dyspnea episode?,record_packet,preceding_procedure,records_only_review_if_missing
+90000002,C08,multiple_choice,Which examination type or combination is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000002,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000002,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000003,C01,yes_no_unsure,Were blood or urine cultures documented as positive after five days?,record_packet,culture_results,records_only_review_if_missing
+90000003,C02,multiple_choice,Which urinary intervention was performed first?,record_packet,first_urinary_intervention,records_only_review_if_missing
+90000003,C03,short_answer,List the medicines reported as being taken before the historical admission; do not include ICU treatments.,record_packet,historical_home_medicines,records_only_review_if_missing
+90000003,C04,short_answer,What creatinine and potassium values were reported in the initial metabolic panel? Preserve their units.,record_packet,admission_creatinine_potassium,records_only_review_if_missing
+90000003,C05,yes_no_unsure,Was CRRT documented as continuing until hospital discharge?,record_packet,crrt_stop,records_only_review_if_missing
+90000003,C06,short_answer,"Give the hospital days for stopping CRRT, inserting ureteral stents and discharge.",record_packet,procedure_timeline,records_only_review_if_missing
+90000003,C07,multiple_choice,Which stone locations were documented?,record_packet,stone_locations,records_only_review_if_missing
+90000003,C08,multiple_choice,Which examination type or combination is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000003,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000003,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000004,C01,yes_no_unsure,Had the patient accepted the open-heart surgery recommended one year earlier?,record_packet,previous_surgery_decision,records_only_review_if_missing
+90000004,C02,multiple_choice,Which valve intervention was actually performed during the described admission?,record_packet,performed_valve_procedure,records_only_review_if_missing
+90000004,C03,short_answer,Which two infusions were reported before the decision to perform emergency TAVR?,record_packet,pre_tavr_infusions,records_only_review_if_missing
+90000004,C04,short_answer,Pair the pre-procedure and post-procedure ejection fractions with the correct timepoints.,record_packet,ejection_fraction_trend,records_only_review_if_missing
+90000004,C05,yes_no_unsure,Does the narrative explicitly document that a CT scan was performed for pre-TAVR annulus sizing?,record_packet,ct_sizing_documentation,records_only_review_if_missing
+90000004,C06,short_answer,What creatinine values were reported before and after the intervention?,record_packet,creatinine_trend,records_only_review_if_missing
+90000004,C07,multiple_choice,Which modality and measurement were used immediately before TAVR to assess the annulus?,record_packet,annulus_measurement_method,records_only_review_if_missing
+90000004,C08,multiple_choice,Which examination type or combination is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000004,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000004,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000005,C01,yes_no_unsure,Did the patient explicitly deny cough at the described presentation?,record_packet,denied_cough,records_only_review_if_missing
+90000005,C02,multiple_choice,What was reported about repeated ANCA testing?,record_packet,anca_results,records_only_review_if_missing
+90000005,C03,short_answer,Which medicine was documented for hypertension before this episode?,record_packet,historical_home_medicines,records_only_review_if_missing
+90000005,C04,short_answer,"Using Table 2, report creatinine on Day 1 and Day 12, with units.",record_packet,creatinine_trend,records_only_review_if_missing
+90000005,C05,yes_no_unsure,Was the kidney biopsy performed before the alveolar hemorrhage resolved?,record_packet,biopsy_timing,records_only_review_if_missing
+90000005,C06,short_answer,What percentage of interstitial fibrosis and tubular atrophy was reported in the kidney biopsy?,record_packet,biopsy_fibrosis_percentage,records_only_review_if_missing
+90000005,C07,multiple_choice,What respiratory support was documented at discharge?,record_packet,discharge_oxygen,records_only_review_if_missing
+90000005,C08,multiple_choice,Which examination type or combination is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000005,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000005,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000006,C01,yes_no_unsure,Was the first MRI of the brain and orbits reported as abnormal?,record_packet,initial_mri,records_only_review_if_missing
+90000006,C02,multiple_choice,Which sequence describes the NMDAR antibody findings?,record_packet,nmdar_result_sequence,records_only_review_if_missing
+90000006,C03,short_answer,Which two medicines initially improved the ocular symptoms?,record_packet,initial_ocular_treatment,records_only_review_if_missing
+90000006,C04,short_answer,"From Table 1, report the IgG index on Apr 12 2018 and Apr 16 2018.",record_packet,igg_index_trend,records_only_review_if_missing
+90000006,C05,yes_no_unsure,Were EEG findings described as unchanged and normal throughout the course?,record_packet,eeg_result_evolution,records_only_review_if_missing
+90000006,C06,short_answer,"How many rituximab doses/courses were described, including the additional dose?",record_packet,rituximab_course_count,records_only_review_if_missing
+90000006,C07,multiple_choice,What did the formal one-year assessment report despite near-complete recovery?,record_packet,one_year_function,records_only_review_if_missing
+90000006,C08,multiple_choice,Which examination type is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000006,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000006,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000007,C01,yes_no_unsure,Was fine-needle aspiration performed during the preoperative EUS assessment?,record_packet,fna_performed,records_only_review_if_missing
+90000007,C02,multiple_choice,Which description matches the operation actually completed?,record_packet,planned_vs_actual_surgery,records_only_review_if_missing
+90000007,C03,short_answer,What does the history say about regular medication use before this episode?,record_packet,historical_home_medicines,records_only_review_if_missing
+90000007,C04,short_answer,"Report the CT lesion size and the EUS lesion dimensions, identifying the modality for each.",record_packet,lesion_measurements,records_only_review_if_missing
+90000007,C05,yes_no_unsure,Did CT and EUS give the same impression about continuity with the pancreatic head?,record_packet,ct_eus_continuity_disagreement,records_only_review_if_missing
+90000007,C06,short_answer,"Why was the planned resection not completed, according to the operation narrative?",record_packet,reason_resection_not_done,records_only_review_if_missing
+90000007,C07,multiple_choice,When was the patient discharged after the operation?,record_packet,discharge_day,records_only_review_if_missing
+90000007,C08,multiple_choice,Which examination type is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000007,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000007,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000008,C01,yes_no_unsure,"Were dysuria, urinary frequency or urgency reported as present at the initial admission?",record_packet,denied_urinary_symptoms,records_only_review_if_missing
+90000008,C02,multiple_choice,Which combination matches the admission culture results?,record_packet,blood_urine_cultures,records_only_review_if_missing
+90000008,C03,short_answer,"Which antibiotic was replaced/upgraded, and which drug followed it after the culture result?",record_packet,antibiotic_change,records_only_review_if_missing
+90000008,C04,short_answer,"Report the measured and calculated bicarbonate values in the blood gas analysis, with units.",record_packet,bicarbonate_measurements,records_only_review_if_missing
+90000008,C05,yes_no_unsure,Was the initially recommended percutaneous drainage performed during that admission?,record_packet,initial_drainage_decision,records_only_review_if_missing
+90000008,C06,short_answer,When were the two percutaneous nephrolithotomy procedures performed relative to discharge?,record_packet,stone_procedure_timeline,records_only_review_if_missing
+90000008,C07,multiple_choice,What was reported at the three-month follow-up?,record_packet,three_month_status,records_only_review_if_missing
+90000008,C08,multiple_choice,Which examination type is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000008,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000008,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000009,C01,yes_no_unsure,Was the patient taking medicines at the first visit?,record_packet,initial_medication_use,records_only_review_if_missing
+90000009,C02,multiple_choice,How should the relationship between corticosteroids and pancreatitis be represented from this narrative?,record_packet,steroid_pancreatitis_association,records_only_review_if_missing
+90000009,C03,short_answer,What maintenance oral prednisolone dose was documented at discharge?,record_packet,discharge_prednisolone_dose,records_only_review_if_missing
+90000009,C04,short_answer,Report total bilirubin at the first visit in Table 1 and at the Day 5 deterioration.,record_packet,bilirubin_trend,records_only_review_if_missing
+90000009,C05,yes_no_unsure,Was the liver biopsy performed on the same day steroid pulse therapy began?,record_packet,biopsy_vs_steroid_timing,records_only_review_if_missing
+90000009,C06,short_answer,"Which operation had been performed one year before this presentation, and for what recorded reason?",record_packet,prior_surgery,records_only_review_if_missing
+90000009,C07,multiple_choice,"Using the diagnostic-score interpretation printed in the record, what category corresponds to the reported AIH score of 12?",record_packet,aih_score_interpretation,records_only_review_if_missing
+90000009,C08,multiple_choice,Which examination type is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000009,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000009,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current
+90000010,C01,yes_no_unsure,Was the anemia described as macrocytic at admission?,record_packet,anemia_morphology,records_only_review_if_missing
+90000010,C02,multiple_choice,What status did TTP/HUS have in the described assessment?,record_packet,ttp_hus_status,records_only_review_if_missing
+90000010,C03,short_answer,What medication use was reported before admission? Do not substitute vitamin B12 started in hospital.,record_packet,historical_home_medicines,records_only_review_if_missing
+90000010,C04,short_answer,"Report hemoglobin at admission and at discharge, preserving the printed unit.",record_packet,hemoglobin_trend,records_only_review_if_missing
+90000010,C05,yes_no_unsure,"Does the neurological examination support writing ""no neurological symptoms"" without qualification?",record_packet,neurological_exception,records_only_review_if_missing
+90000010,C06,short_answer,How did the reported schistocyte finding change from the initial blood smear to the smear after about one week of treatment?,record_packet,schistocyte_evolution,records_only_review_if_missing
+90000010,C07,multiple_choice,What can be stated from the six-month follow-up?,record_packet,six_month_followup_limits,records_only_review_if_missing
+90000010,C08,multiple_choice,Which examination type is shown in the supplied figure?,figure_image_only,available_exam_type,records_only_review_if_missing
+90000010,C09,short_answer,What drug allergies are explicitly documented in the supplied patient records? Do not interpret silence as no allergies.,record_packet,allergies,records_then_patient
+90000010,C10,short_answer,What is the reason for the NEW OPD visit today? Do not copy the complaint from the historical admission.,record_packet,current_symptom,patient_current

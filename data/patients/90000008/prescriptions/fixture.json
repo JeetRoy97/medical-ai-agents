@@ -1,0 +1,58 @@
+{
+  "patient_id": "90000008",
+  "name": "Nisha Shah",
+  "visit_date": "2026-11-16",
+  "identity_is_fictional": true,
+  "date_is_fictional": true,
+  "image_path": "patients/90000008/prescriptions/prescription.png",
+  "pdf_path": "patients/90000008/prescriptions/prescription.pdf",
+  "source_pmcid": "PMC6990560",
+  "medicine_reference": [
+    "Insulin",
+    "Meropenem"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+  "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+  "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+  "rendered_sections": [
+    {
+      "section": "Presenting complaint",
+      "rendered_text": "Abdominal pain, chills, fever, chest tightness and breathlessness after eating contaminated food two days earlier.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "abdominal pain, chills, fever, chest tightness, and shortness of breath"
+    },
+    {
+      "section": "Relevant history",
+      "rendered_text": "Type 1 diabetes for 19 months, inconsistent insulin use, and recently identified kidney stones.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "She had a medical history of type I diabetes for 19"
+    },
+    {
+      "section": "Investigations",
+      "rendered_text": "Severe ketoacidosis. Blood culture grew E. coli; urine culture was negative. CT showed right-sided stones and hydronephrosis.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "Blood culture identified Escherichia coli."
+    },
+    {
+      "section": "Previous medicines / treatment",
+      "rendered_text": "IV insulin corrected ketoacidosis. Antibiotic treatment was escalated to meropenem after blood-culture results.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "Cefoperazone sulbactam was upgraded to meropenem."
+    },
+    {
+      "section": "Procedures / course",
+      "rendered_text": "Initial drainage was declined. Percutaneous stone procedures were performed one and two months after discharge.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "the patient underwent percutaneous nephrolithotomy"
+    },
+    {
+      "section": "Outcome / follow-up",
+      "rendered_text": "At three months, renal function was normal and blood glucose control was stable.",
+      "document_id": "90000008-HISTORY",
+      "supporting_quote": "clinical follow-up checks detect normal renal function and stable blood glucose control."
+    }
+  ],
+  "pdf_sha256": "4d1219a4eb66fca7fa7d8256b8877b6474225ce525044e1655b8709d8a33611d",
+  "image_sha256": "62be4e0897b01aed854205a42c0e2e1abc14e79dba1e69df62070d6d18d1bfa7"
+}

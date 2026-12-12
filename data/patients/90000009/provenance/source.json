@@ -1,0 +1,26 @@
+{
+  "pmcid": "PMC5984416",
+  "doi": "10.1186/s40780-018-0111-5",
+  "title": "Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature",
+  "authors": [
+    "Daisuke Nango",
+    "Hiroki Nakashima",
+    "Yukifumi Hirose",
+    "Masaaki Shiina",
+    "Hirotoshi Echizen"
+  ],
+  "citation": "Daisuke Nango, Hiroki Nakashima, Yukifumi Hirose, Masaaki Shiina, Hirotoshi Echizen. Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature. https://doi.org/10.1186/s40780-018-0111-5",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984416/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s). 2018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "b72eefa5eb82d8f2fab1bc695fa2fef7359ce704bf6bfb23f4b29990e8e4a8fa",
+  "source_xml_path": "sources/PMC5984416/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000009",
+  "fictional_name": "Kavita Sen",
+  "fictional_visit_date": "2026-11-18",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

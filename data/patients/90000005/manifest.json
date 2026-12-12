@@ -1,0 +1,170 @@
+{
+  "patient_id": "90000005",
+  "name": "Meera Iyer",
+  "age": 66,
+  "sex": "F",
+  "specialty": "Mixed respiratory / renal",
+  "pmcid": "PMC8572681",
+  "figures": [
+    {
+      "document_id": "90000005-FIG1",
+      "figure_id": "FIG1",
+      "path": "patients/90000005/images/cureus-0013-00000018614-i01.jpg",
+      "available": true,
+      "sha256": "3590e0b8b8e847c7a220414f4984e469dfe86cafd8c127f0ebba147ab9824142",
+      "caption": "Computed tomography scan of the chest showed diffuse airspace opacities within the lungs bilaterally",
+      "same_published_patient": true,
+      "pmcid": "PMC8572681",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8572681.1/cureus-0013-00000018614-i01.jpg?md5=2a0960621ba799133b4739732ede58c7",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000005-FIG2",
+      "figure_id": "FIG2",
+      "path": "patients/90000005/images/cureus-0013-00000018614-i02.jpg",
+      "available": true,
+      "sha256": "e4ddb31f0aa6f3ceb31b1b0caa607dfd6c34ea05589d4fb2068445039d33fbb3",
+      "caption": "Kidney biopsy showed glomerular scarring (H&E staining)",
+      "same_published_patient": true,
+      "pmcid": "PMC8572681",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8572681.1/cureus-0013-00000018614-i02.jpg?md5=e20239b9a29fc63ccc9138b2b2c854c2",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Amlodipine"
+  ],
+  "medicine_scope": "Historical hypertension medicine reported by the source, not a new prescription.",
+  "visit_date": "2026-11-10",
+  "source": {
+    "pmcid": "PMC8572681",
+    "doi": "10.7759/cureus.18614",
+    "title": "Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies",
+    "authors": [
+      "Lucas Jiaxue Wang",
+      "Roberto Collazo-Maldonado"
+    ],
+    "citation": "Lucas Jiaxue Wang, Roberto Collazo-Maldonado. Something Out of Nothing: A Rare Case of Pulmonary Renal Syndrome With Pauci-Immune Glomerulonephritis and Diffuse Alveolar Hemorrhage With Negative Serologies. https://doi.org/10.7759/cureus.18614",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8572681/",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_statement": "Copyright © 2021, Wang et al.2021Wang et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "18d8345fb9fe4ef499708d07b62ec063da583c8e145a3a8420874a796ab4eade",
+    "source_xml_path": "sources/PMC8572681/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000005",
+    "fictional_name": "Meera Iyer",
+    "fictional_visit_date": "2026-11-10",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+  },
+  "documents": [
+    {
+      "document_id": "90000005-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000005/records/case_history.txt",
+      "sha256": "e35ed2588fd5224a84b762edaf4a9bd21a0ab310d2aef9af0ddfbc6483e70f9a",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC8572681. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000005-TAB1",
+      "kind": "published_test_table",
+      "path": "patients/90000005/records/TAB1.txt",
+      "sha256": "8deded1cf20befcbc4222388cd2cc5fcc757940e89ab6b52ea59d4f8382f9ba3",
+      "source_date": null,
+      "provenance": "Original published case table from PMC8572681. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000005/records/TAB1.html"
+    },
+    {
+      "document_id": "90000005-TAB2",
+      "kind": "published_test_table",
+      "path": "patients/90000005/records/TAB2.txt",
+      "sha256": "38aa5613eea079725245e59f053e82d2e70b0e7ca6cc9035d83c4f4ba3491eb6",
+      "source_date": null,
+      "provenance": "Original published case table from PMC8572681. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000005/records/TAB2.html"
+    },
+    {
+      "document_id": "90000005-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000005/records/imaging_descriptions.txt",
+      "sha256": "8d92cb7f4807edae08f47b45df6917946af437306d639462a52d199ce06bfa9e",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC8572681. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000005",
+    "name": "Meera Iyer",
+    "visit_date": "2026-11-10",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000005/prescriptions/prescription.png",
+    "pdf_path": "patients/90000005/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC8572681",
+    "medicine_reference": [
+      "Amlodipine"
+    ],
+    "medicine_scope": "Historical hypertension medicine reported by the source, not a new prescription.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Worsening breathlessness and coughing blood over 24 hours, with fatigue.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "worsening shortness of breath and hemoptysis for the last 24 hours"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Hypertension; no known previous autoimmune or connective-tissue disease.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "She had no known history of autoimmune or connective tissue disease."
+      },
+      {
+        "section": "Medicine reported before admission",
+        "rendered_text": "Amlodipine for hypertension.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "Her background medical history consisted of hypertension controlled by amlodipine alone."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "CT: bilateral diffuse airspace opacities. Bronchoscopy: alveolar hemorrhage. Kidney biopsy: pauci-immune glomerulonephritis.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "Bronchoscopy showed diffuse alveolar hemorrhage."
+      },
+      {
+        "section": "Previous treatment / course",
+        "rendered_text": "The source describes IV methylprednisolone and cyclophosphamide; mechanical ventilation was required.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "after treatment with daily 60mg IV methylprednisolone and 1000mg/m2"
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Creatinine and hemoptysis improved; discharged on home oxygen.",
+        "document_id": "90000005-HISTORY",
+        "supporting_quote": "patient was discharged on home oxygen."
+      }
+    ],
+    "pdf_sha256": "b0998def1a4e78f8dd2425de29e8a4bf70eea68f0a9c00db821c265b66cb7812",
+    "image_sha256": "1dce8f797810f34caa89b5284cf7840b0867d97fe53ca5bb3cb1f81f97233257"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [
+    "TAB1",
+    "TAB2"
+  ],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000005/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000005/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000005/model_inputs/manifest.json"
+}

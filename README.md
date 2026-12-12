@@ -19,7 +19,7 @@ We will build that workflow in small, editable steps. The model provides extract
 7. Run the cells from top to bottom. The notebook clones this repository, installs dependencies, verifies the ten-patient data, checks HF downloads and LangGraph, and runs short text and image calls with one 4-bit model.
 8. Download the generated readiness JSON report. If a step fails, send the organizer the failed step and error, with credentials removed. The last report cell can save partial results.
 
-**Complete this by 14 December.** Keep your laptop/charger, signed-in accounts, saved notebook link, dataset access and readiness report ready for the session. Allow time to download weights again if your runtime resets. No OpenAI key, paid model API, local GPU or GitHub account is needed to use the public Colab notebook.
+**Complete this by 14 December.** Have model access, HF_TOKEN in Secrets, the current notebook, dataset access and a readiness report verified before the session. Allow time to download weights again if your runtime resets. No OpenAI key, paid model API, local GPU or GitHub account is needed to use the public Colab notebook.
 
 [Detailed participant guide with screenshots](https://docs.google.com/document/d/1UjeNdDwSPIpTf0i7qdkD2Q2_7x1NPqzbOoKsLmuPOKU)
 
@@ -63,6 +63,7 @@ The current shared cohort comes from **ten openly licensed PubMed Central case r
 | `data/cohort.py` | Retrieval and review helpers |
 | `data/questions/clinical_record_understanding_v1/agent_questions.json` | Case-specific Yes/No, MCQ and short-answer prompts |
 | `data/evaluation/` | Reference answers, for scoring after generation |
+| `data_archive/` | Compressed complete patient dataset; automatically unpacked by setup |
 | `data_checksums.json` | Release file sizes and SHA-256 checksums |
 | `notebooks/00_check_your_setup.ipynb` | Preparation notebook |
 | `workshop/readiness.py` | Setup checks and interchangeable model wrapper |
@@ -73,7 +74,7 @@ Download all files using [the repository ZIP](https://github.com/JeetRoy97/medic
 git clone https://github.com/JeetRoy97/medical-ai-agents.git
 ```
 
-Keep the folder structure intact. The notebook fetches the data automatically, so a separate Drive mount is not required.
+Keep the folder structure intact. The notebook fetches the data automatically and unpacks the checksummed archive parts in `data_archive/` into `data/`; a separate Drive mount is not required. For a downloaded repository ZIP, run `python workshop/unpack_data.py` to restore all images/PDFs before using the standalone data helpers.
 
 ## Kaggle backup
 

@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC6368713",
+  "doi": "10.1186/s12879-019-3765-1",
+  "title": "A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review",
+  "authors": [
+    "Tao Wang",
+    "Yijun Hou",
+    "Ruilan Wang"
+  ],
+  "citation": "Tao Wang, Yijun Hou, Ruilan Wang. A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review. https://doi.org/10.1186/s12879-019-3765-1",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368713/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s). 2019https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "0437155d2dc01481c259c0b4476bca3a684a774bfc3c16283aa0deb8eaf52e5c",
+  "source_xml_path": "sources/PMC6368713/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000001",
+  "fictional_name": "Arun Mehta",
+  "fictional_visit_date": "2026-11-02",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

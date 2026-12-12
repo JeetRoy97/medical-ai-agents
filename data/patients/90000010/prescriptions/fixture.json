@@ -1,0 +1,57 @@
+{
+  "patient_id": "90000010",
+  "name": "Imran Khan",
+  "visit_date": "2026-11-20",
+  "identity_is_fictional": true,
+  "date_is_fictional": true,
+  "image_path": "patients/90000010/prescriptions/prescription.png",
+  "pdf_path": "patients/90000010/prescriptions/prescription.pdf",
+  "source_pmcid": "PMC6169071",
+  "medicine_reference": [
+    "Vitamin B12"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+  "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+  "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+  "rendered_sections": [
+    {
+      "section": "Presenting complaint",
+      "rendered_text": "Progressive fatigue, aches and finger paresthesia, with severe anemia found during assessment.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "progressive fatigue, arthromyalgia, upper finger paresthesia"
+    },
+    {
+      "section": "Relevant history",
+      "rendered_text": "Previous cocaine and alcohol use; former smoker. No prior comorbidities or medication use were reported.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "he did not take any medication prior to hospital admission."
+    },
+    {
+      "section": "Investigations",
+      "rendered_text": "Severe normocytic anemia, hemolysis and renal impairment. Vitamin B12 was extremely low.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "extremely low, barely detectable, plasma levels"
+    },
+    {
+      "section": "Previous treatment",
+      "rendered_text": "Hydration and blood transfusions were followed by intramuscular vitamin B12 treatment.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "we started intramuscular vitamin B12"
+    },
+    {
+      "section": "Further investigations",
+      "rendered_text": "Bone marrow aspiration and upper endoscopy were performed. Endoscopy showed gastric corpus atrophy.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "upper endoscopy showed moderate gastric corpus atrophy"
+    },
+    {
+      "section": "Outcome",
+      "rendered_text": "Discharged after two weeks with normal renal function and improved blood counts; moderate anemia persisted.",
+      "document_id": "90000010-HISTORY",
+      "supporting_quote": "We discharged our asymptomatic patient 2 weeks after admission"
+    }
+  ],
+  "pdf_sha256": "01a9068011c66c2636d23e13b1030fb936d8ee8371dc316847d00af72270d8e2",
+  "image_sha256": "6708095cf13e585823300376e98c8b935a7e59d393bc02ca3b2bd2fd9fac9c8a"
+}

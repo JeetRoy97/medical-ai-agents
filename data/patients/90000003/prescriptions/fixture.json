@@ -1,0 +1,60 @@
+{
+  "patient_id": "90000003",
+  "name": "Vikram Shah",
+  "visit_date": "2026-11-06",
+  "identity_is_fictional": true,
+  "date_is_fictional": true,
+  "image_path": "patients/90000003/prescriptions/prescription.png",
+  "pdf_path": "patients/90000003/prescriptions/prescription.pdf",
+  "source_pmcid": "PMC8675570",
+  "medicine_reference": [
+    "Metformin",
+    "Amlodipine",
+    "Losartan",
+    "Atenolol"
+  ],
+  "medicine_scope": "Home medicines reported at the historical presentation, not discharge or current medicines. Metformin toxicity was suspected in this case; this fixture is not an instruction to take it.",
+  "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+  "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+  "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+  "rendered_sections": [
+    {
+      "section": "Presenting complaint",
+      "rendered_text": "Sudden breathlessness with three days of lumbar back pain and two episodes of vomiting.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "three days of non-radiating lumbar back pain and two episodes of non-bloody emesis"
+    },
+    {
+      "section": "Relevant history",
+      "rendered_text": "Hypertension and type 2 diabetes mellitus.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "His medical history included hypertension and type 2 diabetes mellitus."
+    },
+    {
+      "section": "Medicines reported before admission",
+      "rendered_text": "Metformin, amlodipine, losartan and atenolol. This is the recorded pre-admission list.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+    },
+    {
+      "section": "Investigations",
+      "rendered_text": "Creatinine 14.7 mg/dL and potassium 6.1 mmol/L. CT identified bilateral obstructing stones with hydronephrosis.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "creatinine 14.7 mg/dL"
+    },
+    {
+      "section": "Previous treatment / course",
+      "rendered_text": "Bilateral nephrostomy and dialysis/CRRT; bilateral ureteral stents were placed on day six.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "Urology performed a cystoscopy with bilateral ureteral stent placement and removal of bilateral percutaneous nephrostomy tubes."
+    },
+    {
+      "section": "Outcome / follow-up",
+      "rendered_text": "Discharged home on day eight. Urology follow-up was planned in 1-2 weeks.",
+      "document_id": "90000003-HISTORY",
+      "supporting_quote": "he was discharged home with urology follow-up in 1-2 weeks."
+    }
+  ],
+  "pdf_sha256": "acff59402374fa242023a883c9ff849dcc4275ecc919b697a8ec16637c7f7c1e",
+  "image_sha256": "ab26c81b32259f700c62bfd5f94fae5efecf16feb1b5df38f626120bc0803daf"
+}

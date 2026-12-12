@@ -1,0 +1,178 @@
+{
+  "patient_id": "90000009",
+  "name": "Kavita Sen",
+  "age": 51,
+  "sex": "F",
+  "specialty": "Liver / treatment-associated pancreatitis",
+  "pmcid": "PMC5984416",
+  "figures": [
+    {
+      "document_id": "90000009-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000009/images/40780_2018_111_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "77e5b64ea185f90622ba697e38ff4c0475ce3cb1200edb97afe6c79fe552dad2",
+      "caption": "The clinical course of the present patient, with laboratory data and details of methylprednisolone pulse therapy and subsequent oral prednisolone. Each of the important clinical events occurred during the clinical course of the patient was described by “days” after the patient’s first visit to our hospital. Abbreviations: CT = computed tomography, T-Bil = serum total bilirubin, ALT = serum alanine aminotransferase, Amy = serum amylase, mPSL = methylprednisolone, PSL = prednisolone, PT = prothrombin time",
+      "same_published_patient": true,
+      "pmcid": "PMC5984416",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5984416.1/40780_2018_111_Fig1_HTML.jpg?md5=a61083c8bf1534d76a1e8312776fd7df",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000009-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000009/images/40780_2018_111_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "4cd417f84ebd9158fd773f226f39fd6aebfda7571ca6bfebd5260f6caf4422c4",
+      "caption": "The CT image taken on Day 23 showing edematous changes around the head of pancreas (denoted by arrows). The finding is compatible with a diagnosis of acute pancreatitis",
+      "same_published_patient": true,
+      "pmcid": "PMC5984416",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC5984416.1/40780_2018_111_Fig2_HTML.jpg?md5=3f78e2c8d94216dc3fe764a4bde678c6",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Methylprednisolone",
+    "Prednisolone",
+    "Famotidine"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "visit_date": "2026-11-18",
+  "source": {
+    "pmcid": "PMC5984416",
+    "doi": "10.1186/s40780-018-0111-5",
+    "title": "Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature",
+    "authors": [
+      "Daisuke Nango",
+      "Hiroki Nakashima",
+      "Yukifumi Hirose",
+      "Masaaki Shiina",
+      "Hirotoshi Echizen"
+    ],
+    "citation": "Daisuke Nango, Hiroki Nakashima, Yukifumi Hirose, Masaaki Shiina, Hirotoshi Echizen. Causal relationship between acute pancreatitis and methylprednisolone pulse therapy for fulminant autoimmune hepatitis: a case report and review of literature. https://doi.org/10.1186/s40780-018-0111-5",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984416/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s). 2018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "b72eefa5eb82d8f2fab1bc695fa2fef7359ce704bf6bfb23f4b29990e8e4a8fa",
+    "source_xml_path": "sources/PMC5984416/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000009",
+    "fictional_name": "Kavita Sen",
+    "fictional_visit_date": "2026-11-18",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000009-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000009/records/case_history.txt",
+      "sha256": "ca99fd84c0fbe02e09de8ac1af230d3d75f33b5c620ec040d951e632208b7cc9",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC5984416. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000009-Tab1",
+      "kind": "published_test_table",
+      "path": "patients/90000009/records/Tab1.txt",
+      "sha256": "9a21c0f7aaa3013431e3f24ec96b1b088b935cba832644b8e2ec7d28168f2486",
+      "source_date": null,
+      "provenance": "Original published case table from PMC5984416. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000009/records/Tab1.html"
+    },
+    {
+      "document_id": "90000009-Tab2",
+      "kind": "published_literature_comparison",
+      "path": "patients/90000009/records/Tab2.txt",
+      "sha256": "68047923d24035ddd265ecf92749bf54f31166757033f8426ab091d57bc22c4a",
+      "source_date": null,
+      "provenance": "Literature comparison from PMC5984416. Includes other patients; not patient-specific evidence. Excluded from the default Record-QA packet.",
+      "context_only": true,
+      "html_path": "patients/90000009/records/Tab2.html"
+    },
+    {
+      "document_id": "90000009-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000009/records/imaging_descriptions.txt",
+      "sha256": "243ac7e4c5442062cb1c6975c8cf185bde45b4f83e32832521aabbaccab93a49",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC5984416. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000009",
+    "name": "Kavita Sen",
+    "visit_date": "2026-11-18",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000009/prescriptions/prescription.png",
+    "pdf_path": "patients/90000009/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC5984416",
+    "medicine_reference": [
+      "Methylprednisolone",
+      "Prednisolone",
+      "Famotidine"
+    ],
+    "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Fatigue, jaundice and back pain, followed by worsening liver function.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "fatigue, overt jaundice, and back pain"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Previous cholecystectomy and uterine myoma. No medicines were being taken at the first visit.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "She was taking no medications."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "Liver biopsy supported probable autoimmune hepatitis. Later CT showed pancreatic-head swelling with elevated pancreatic enzymes.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "a percutaneous fine-needle aspiration biopsy of the liver was performed."
+      },
+      {
+        "section": "Previous medicines / treatment",
+        "rendered_text": "Methylprednisolone pulse therapy, followed by oral prednisolone and famotidine.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "oral prednisolone was started at 40"
+      },
+      {
+        "section": "Hospital course / uncertainty",
+        "rendered_text": "Pancreatitis developed after steroid treatment. A steroid association was suspected; prednisolone was tapered.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "Assuming that the development of acute pancreatitis was associated with administration of corticosteroids"
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Discharged on maintenance prednisolone, with no detected reactivation of hepatitis during taper monitoring.",
+        "document_id": "90000009-HISTORY",
+        "supporting_quote": "the patient was discharged from hospital with a maintenance dose of prednisolone"
+      }
+    ],
+    "pdf_sha256": "1bb3c1774df4845ea58d55e914b06bf6493b997e92dca69af15973acf49f83a9",
+    "image_sha256": "bfe630431b3890c9e4b95f08c0fd9677964560cb104aab2e786dbe0361c808e5"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [
+    "Tab1",
+    "Tab2"
+  ],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000009/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000009/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000009/model_inputs/manifest.json"
+}

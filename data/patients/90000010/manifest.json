@@ -1,0 +1,148 @@
+{
+  "patient_id": "90000010",
+  "name": "Imran Khan",
+  "age": 46,
+  "sex": "M",
+  "specialty": "Hematology / vitamin B12 deficiency",
+  "pmcid": "PMC6169071",
+  "figures": [
+    {
+      "document_id": "90000010-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000010/images/13256_2018_1815_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "493c98db263ef1ba0d3e2f2ae80dc5638942171ae8d3adab910b53059f60a1a6",
+      "caption": "Blood smear obtained a week after the beginning of the treatment showing marked anisopoikilocytosis with few teardrop cells (5%) and disappearance of schistocytes",
+      "same_published_patient": true,
+      "pmcid": "PMC6169071",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6169071.1/13256_2018_1815_Fig1_HTML.jpg?md5=3c8d2fc351e3f729aa2da53fcd8ea655",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Vitamin B12"
+  ],
+  "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+  "visit_date": "2026-11-20",
+  "source": {
+    "pmcid": "PMC6169071",
+    "doi": "10.1186/s13256-018-1815-8",
+    "title": "Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report",
+    "authors": [
+      "Jennifer Vanoli",
+      "Andrea Carrer",
+      "Roberto Martorana",
+      "Guido Grassi",
+      "Michele Bombelli"
+    ],
+    "citation": "Jennifer Vanoli, Andrea Carrer, Roberto Martorana, Guido Grassi, Michele Bombelli. Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report. https://doi.org/10.1186/s13256-018-1815-8",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169071/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s). 20182018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "2ac26deb763a6ce2e534e4363d7f9c6e22daa07bb6b986b2e7f18bf32cea5ce6",
+    "source_xml_path": "sources/PMC6169071/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000010",
+    "fictional_name": "Imran Khan",
+    "fictional_visit_date": "2026-11-20",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000010-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000010/records/case_history.txt",
+      "sha256": "918966d828ffa5c234a4bb61f525e005314be942d2bb6fb9526f28c3993911fc",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC6169071. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000010-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000010/records/imaging_descriptions.txt",
+      "sha256": "e4483f31582376e3649dfd0230be735263c4d68994b5b83162e2636f5fa0859a",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC6169071. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000010",
+    "name": "Imran Khan",
+    "visit_date": "2026-11-20",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000010/prescriptions/prescription.png",
+    "pdf_path": "patients/90000010/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC6169071",
+    "medicine_reference": [
+      "Vitamin B12"
+    ],
+    "medicine_scope": "Historical treatment or prior medicines as described in this source; not a new prescription or proof of current use.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Progressive fatigue, aches and finger paresthesia, with severe anemia found during assessment.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "progressive fatigue, arthromyalgia, upper finger paresthesia"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Previous cocaine and alcohol use; former smoker. No prior comorbidities or medication use were reported.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "he did not take any medication prior to hospital admission."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "Severe normocytic anemia, hemolysis and renal impairment. Vitamin B12 was extremely low.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "extremely low, barely detectable, plasma levels"
+      },
+      {
+        "section": "Previous treatment",
+        "rendered_text": "Hydration and blood transfusions were followed by intramuscular vitamin B12 treatment.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "we started intramuscular vitamin B12"
+      },
+      {
+        "section": "Further investigations",
+        "rendered_text": "Bone marrow aspiration and upper endoscopy were performed. Endoscopy showed gastric corpus atrophy.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "upper endoscopy showed moderate gastric corpus atrophy"
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Discharged after two weeks with normal renal function and improved blood counts; moderate anemia persisted.",
+        "document_id": "90000010-HISTORY",
+        "supporting_quote": "We discharged our asymptomatic patient 2 weeks after admission"
+      }
+    ],
+    "pdf_sha256": "01a9068011c66c2636d23e13b1030fb936d8ee8371dc316847d00af72270d8e2",
+    "image_sha256": "6708095cf13e585823300376e98c8b935a7e59d393bc02ca3b2bd2fd9fac9c8a"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [
+    {
+      "id": "MOESM1",
+      "path": "patients/90000010/supplemental/13256_2018_1815_MOESM1_ESM.pdf",
+      "caption": "Figure S1. Timeline of the diagnostic and therapeutic flow of the present case report. (PDF 101 kb)",
+      "available": true,
+      "sha256": "ed637026bde97d930630c4bbc34a8704a51930fc53911b5ee695e8979cb30603",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6169071.1/13256_2018_1815_MOESM1_ESM.pdf?md5=f9b6eb73d364763ca42e74ab8d54b6aa",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "review_bundle_pdf": "patients/90000010/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000010/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000010/model_inputs/manifest.json"
+}

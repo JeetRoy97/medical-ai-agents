@@ -1,0 +1,25 @@
+{
+  "pmcid": "PMC8434702",
+  "doi": "10.1186/s12872-021-02239-4",
+  "title": "Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report",
+  "authors": [
+    "Sung \nEun Lee",
+    "Seung-Hyun Yoon",
+    "Hyo Jung Kang",
+    "Jung \nHwan Ahn"
+  ],
+  "citation": "Sung \nEun Lee, Seung-Hyun Yoon, Hyo Jung Kang, Jung \nHwan Ahn. Takotsubo syndrome as an overlooked and elusive cause of a single episode of dyspnea in young women: a case report. https://doi.org/10.1186/s12872-021-02239-4",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8434702/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s) 2021https://creativecommons.org/licenses/by/4.0/Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "7b6201f18e21174bb7069e8053e6cca972449390ae974ebd9259356bb241b101",
+  "source_xml_path": "sources/PMC8434702/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000002",
+  "fictional_name": "Asha Rao",
+  "fictional_visit_date": "2026-11-04",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

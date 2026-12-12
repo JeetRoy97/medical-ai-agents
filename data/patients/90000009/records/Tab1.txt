@@ -1,0 +1,22 @@
+Table 1
+Laboratory data of the patient at the first visit
+
+Peripheral blood counts | Blood chemistry | Serological tests
+WBC 3700 (/μL) | TP 7.6 (g/dL) | HBs antigen (−)
+RBC 451 (104/μL) | Alb 4.1 (g/dL) | HCV antibody (−)
+Hb 13.7 (g/dL) | T-Bil 5.54 (mg/dL) | ANA ×20 (normal range < × 20)
+Ht 40.7 (%) | D-Bil 4.14 (mg/dL) | IgG 2010 (mg/dL)
+MCV 90 (fl) | AST 577 (U/L) | IgA 283 (mg/dL)
+MCH 30.4 (pg) | ALT 1055 (U/L) | IgM 215 (mg/dL)
+MCHC 33.7 (g/dL) | ALP 503 (U/L) | AMA-M2 1.6 (normal range < 7)
+Platelet 8.8 (104/μL) | LDH 338 (U/L) | IgM-HBc (−)
+CRP 0.17 (mg/dL) | γ-GTP 241 (U/L) | IgM-HA (−)
+ | Amylase 82 (U/L) | IgA-HE (−)
+ | BUN 10.8 (mg/dL) | 
+ | Creatinine 0.42 (mg/dL) | 
+ | Na 140 (mEq/L) | 
+ | K 4.1 (mEq/L) | 
+ | Cl 106 (mEq/L) | 
+ | Calcium 8.7 (mg/dL) | 
+
+Footnotes: Abbreviations: WBC white blood cell, RBC red blood cell, Hb hemoglobin, Ht hematocrit, MCV mean cell volume, MCH mean corpuscular hemoglobin, MCHC mean cell hemoglobin concentration, Alb serum albumin, T-Bil serum total bilirubin, D-Bil serum direct bilirubin, AST serum aspartate aminotransferase, ALT serum alanine aminotransferase, ALP serum alkaline phosphatase, LDH serum lactate dehydrogenase, γ-GTP serum γ-glutamyl transpeptidase, BUN blood urea nitrogen, HBs hepatitis B surface, HCV hepatitis C virus, ANA antinuclear antibody, IgG immunoglobulin G, IgA immunoglobulin a, IgM immunoglobulin M, AMA anti-mitochondrial antibody, HBc hepatitis B core, HA hepatitis a, HE hepatitis E

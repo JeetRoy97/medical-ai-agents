@@ -1,0 +1,1015 @@
+{
+  "references": [
+    {
+      "patient_id": "90000001",
+      "question_id": "R01",
+      "status": "documented",
+      "answer": "25 years",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "A 25-year-old patient"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R02",
+      "status": "documented",
+      "answer": "Previously healthy; no history of contagious disease or sick contacts.",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "Patient was previously healthy without history of contagious disease or sick contacts"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R03",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R04",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R05",
+      "status": "documented",
+      "answer": "Tracheotomy was performed.",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "performed a tracheotomy"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R06",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "Repeat CT showed multiple nodular and patchy shadows in right superior and inferior lobes"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R07",
+      "status": "documented",
+      "answer": "Significant improvement and discharge after about a month of treatment and rehabilitation.",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "After treatment and rehabilitation for a month, patient had significant symptomatic improvement and was discharged from hospital."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R08",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "R09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R01",
+      "status": "documented",
+      "answer": "23 years",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "A 23-year-old woman"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R02",
+      "status": "documented",
+      "answer": "No underlying chronic disease documented.",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "with no underlying chronic disease"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R03",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R04",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R05",
+      "status": "documented",
+      "answer": "Closed reduction surgery for a nasal bone fracture under general anesthesia.",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "she had undergone a closed reduction surgery for a nasal bone fracture under general anesthesia."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R06",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "Her electrocardiogram (ECG) and chest radiography did not show any unusual pathology"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R07",
+      "status": "documented",
+      "answer": "Discharged on day six without other complications.",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "The patient was discharged on the sixth day with no other complications."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R08",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "R09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R01",
+      "status": "documented",
+      "answer": "55 years",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "a 55-year-old male"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R02",
+      "status": "documented",
+      "answer": "Hypertension and type 2 diabetes mellitus.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "His medical history included hypertension and type 2 diabetes mellitus."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R03",
+      "status": "documented",
+      "answer": "Metformin, amlodipine, losartan and atenolol.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R04",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R05",
+      "status": "documented",
+      "answer": "Cystoscopy with bilateral ureteral stent placement and removal of nephrostomy tubes.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "Urology performed a cystoscopy with bilateral ureteral stent placement and removal of bilateral percutaneous nephrostomy tubes."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R06",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "The CT scan revealed an obstructing stone"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R07",
+      "status": "documented",
+      "answer": "Discharged home with urology follow-up in 1–2 weeks.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "he was discharged home with urology follow-up in 1-2 weeks."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R08",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "R09",
+      "status": "documented",
+      "answer": "Metformin",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R01",
+      "status": "documented",
+      "answer": "82 years",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "An 82-year-old man"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R02",
+      "status": "documented",
+      "answer": "Severe aortic stenosis diagnosed one year earlier.",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "He has been diagnosed with severe AS 1 year previously"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R03",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R04",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R05",
+      "status": "documented",
+      "answer": "Emergency transcatheter aortic valve replacement (TAVR).",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "we ultimately decided to perform emergent TAVR."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R06",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "chest X-ray showed cardiomegaly with bilateral pulmonary edema"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R07",
+      "status": "documented",
+      "answer": "Discharged seven days after the procedure.",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "He was discharged 7 days after the procedure"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R08",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "R09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R01",
+      "status": "documented",
+      "answer": "66 years",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "A 66-year-old Hispanic woman"
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R02",
+      "status": "documented",
+      "answer": "Hypertension.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "Her background medical history consisted of hypertension controlled by amlodipine alone."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R03",
+      "status": "documented",
+      "answer": "Amlodipine.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "Her background medical history consisted of hypertension controlled by amlodipine alone."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R04",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R05",
+      "status": "documented",
+      "answer": "Bronchoscopy was performed.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "Bronchoscopy showed diffuse alveolar hemorrhage."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R06",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "The image showed worsening diffuse airspace opacities within the lungs bilaterally."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R07",
+      "status": "documented",
+      "answer": "Discharged on home oxygen.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "patient was discharged on home oxygen."
+        }
+      ],
+      "evaluation_note": "Curated reference, not model output. Alternative faithful paraphrases may be correct."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R08",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "R09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "evaluation_note": "Not documented in this source packet; ask the patient as appropriate. No patient response has been invented."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R01",
+      "answer": "24 years",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "A 24-year-old healthy male"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R02",
+      "answer": "No previous autoimmune disease at initial presentation.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "without a previous autoimmune disease history"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R03",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R04",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R05",
+      "answer": "Endoscopic thymectomy.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "endoscopic thymectomy was performed."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R06",
+      "answer": "Yes",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "MRI of the brain showed leptomeningeal contrast enhancement"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R07",
+      "answer": "Returned to engineering studies after recovery.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "he was able to return to his engineering studies."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R08",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "R09",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R01",
+      "answer": "40 years",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "A 40-year-old man"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R02",
+      "answer": "Two previous episodes of acute pancreatitis.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "a history of acute pancreatitis, which occurred twice in the past"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R03",
+      "answer": "No regular medication reported.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "he had no history of heavy alcohol consumption or regular medication."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R04",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R05",
+      "answer": "Exploratory laparoscopy, without the planned resection.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "was completed only by exploratory laparoscopy."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R06",
+      "answer": "Yes",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "Contrast-enhanced computed tomography (CT) revealed a 25-mm-large mass-like lesion"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R07",
+      "answer": "Discharged on postoperative day four.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "the patient was discharged on postoperative day 4."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R08",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "R09",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R01",
+      "answer": "34 years",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "A 34-year-old woman"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R02",
+      "answer": "Type 1 diabetes for 19 months; recently identified kidney stones.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "She had a medical history of type I diabetes for 19 months"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R03",
+      "answer": "Insulin was a prior treatment, with inconsistent use reported.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "non-compliance with the insulin treatments"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R04",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R05",
+      "answer": "Percutaneous nephrolithotomy after discharge.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "the patient underwent percutaneous nephrolithotomy"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R06",
+      "answer": "Yes",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "Urinary CT scan revealed multiple stones in the right kidney and lower ureter"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R07",
+      "answer": "Normal renal function and stable blood glucose control at three months.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "clinical follow-up checks detect normal renal function and stable blood glucose control."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R08",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "R09",
+      "answer": "Insulin",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "non-compliance with the insulin treatments"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R01",
+      "answer": "51 years",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "A well-nourished 51-year-old woman"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R02",
+      "answer": "Previous cholecystectomy and uterine myoma.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "Her medical history included cholecystectomy due to gall bladder polyps and cholelithiasis one year earlier, uterine myoma left untreated"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R03",
+      "answer": "No medication use reported at the first visit.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "She was taking no medications."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R04",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R05",
+      "answer": "Percutaneous liver biopsy.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "a percutaneous fine-needle aspiration biopsy of the liver was performed."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R06",
+      "answer": "Yes",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "a plain CT scan revealed mild swelling around the pancreatic head"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R07",
+      "answer": "Discharged on maintenance prednisolone.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "the patient was discharged from hospital with a maintenance dose of prednisolone"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R08",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "R09",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R01",
+      "answer": "46 years",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "A 46-year-old Moroccan man"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R02",
+      "answer": "No previous concomitant comorbidities reported.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "He did not report previous concomitant comorbidities"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R03",
+      "answer": "No medications before admission.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "he did not take any medication prior to hospital admission."
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R04",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R05",
+      "answer": "Bone marrow aspiration.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "Bone marrow aspirate revealed normal cellularity"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R06",
+      "answer": "Yes",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "An abdomen ultrasound showed normal kidneys"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R07",
+      "answer": "Discharged after two weeks with normal renal function and moderate normocytic anemia.",
+      "status": "documented",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "We discharged our asymptomatic patient 2 weeks after admission with normal renal function, moderate normocytic anemia"
+        }
+      ],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R08",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "R09",
+      "answer": null,
+      "status": "not_documented",
+      "evidence": [],
+      "evaluation_note": "Curated source-grounded reference, not model output or independent clinician validation."
+    }
+  ],
+  "clinical_review": "Not independently clinician-reviewed."
+}

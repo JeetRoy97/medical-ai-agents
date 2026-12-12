@@ -1,0 +1,160 @@
+{
+  "patient_id": "90000008",
+  "assets": [
+    {
+      "asset_id": "90000008-OPD",
+      "kind": "authored_opd",
+      "image_path": "patients/90000008/prescriptions/prescription.png",
+      "pdf_path": "patients/90000008/prescriptions/prescription.pdf"
+    },
+    {
+      "asset_id": "90000008-HISTORY",
+      "kind": "published_case_history",
+      "text_path": "patients/90000008/records/case_history.txt",
+      "pdf_path": "patients/90000008/records/case_history.pdf"
+    },
+    {
+      "asset_id": "90000008-Fig1",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig1_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig1.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    },
+    {
+      "asset_id": "90000008-Fig2",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig2_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig2.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    },
+    {
+      "asset_id": "90000008-Fig3",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig3_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig3.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    },
+    {
+      "asset_id": "90000008-Fig4",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig4_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig4.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    },
+    {
+      "asset_id": "90000008-Fig5",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig5_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig5.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    },
+    {
+      "asset_id": "90000008-Fig6",
+      "kind": "published_figure",
+      "image_path": "patients/90000008/images/12894_2020_575_Fig6_HTML.jpg",
+      "pdf_path": "patients/90000008/figure_pdfs/Fig6.pdf",
+      "caption_document": "90000008-IMAGING-TEXT"
+    }
+  ],
+  "human_review_pdf": "patients/90000008/combined/patient_complete.pdf",
+  "multimodal_packet_pdf": "patients/90000008/combined/model_packet.pdf",
+  "pdf_page_map": [
+    {
+      "asset_id": "90000008-OPD",
+      "first_page": 1,
+      "last_page": 1
+    },
+    {
+      "asset_id": "90000008-HISTORY",
+      "first_page": 2,
+      "last_page": 2
+    },
+    {
+      "asset_id": "90000008-Fig1",
+      "first_page": 3,
+      "last_page": 3
+    },
+    {
+      "asset_id": "90000008-Fig2",
+      "first_page": 4,
+      "last_page": 4
+    },
+    {
+      "asset_id": "90000008-Fig3",
+      "first_page": 5,
+      "last_page": 5
+    },
+    {
+      "asset_id": "90000008-Fig4",
+      "first_page": 6,
+      "last_page": 6
+    },
+    {
+      "asset_id": "90000008-Fig5",
+      "first_page": 7,
+      "last_page": 7
+    },
+    {
+      "asset_id": "90000008-Fig6",
+      "first_page": 8,
+      "last_page": 8
+    }
+  ],
+  "pdf_page_images": [
+    {
+      "page": 1,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_01.png",
+      "sha256": "1bb10e1eb4e4e358f0636c901594f3e073c6d77e132e330b1b8354f34bc6233b",
+      "dpi": 144
+    },
+    {
+      "page": 2,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_02.png",
+      "sha256": "3a93bc30284749ebaf7e3cd8c08bf24b6ba898f2b6882615e69b32dfc68fe91a",
+      "dpi": 144
+    },
+    {
+      "page": 3,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_03.png",
+      "sha256": "d788887c1e28c612fea2b59120f57a3397ed0f34580b9169c071e9e870bc3aab",
+      "dpi": 144
+    },
+    {
+      "page": 4,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_04.png",
+      "sha256": "b395a452eee6b2e985a5a98aa4904f31617974503885300255f3d1dd63b1c6ac",
+      "dpi": 144
+    },
+    {
+      "page": 5,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_05.png",
+      "sha256": "73678e83ebc49062cdc19ff02740644567bd5cd3c3b10cd260fa013353fabc2d",
+      "dpi": 144
+    },
+    {
+      "page": 6,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_06.png",
+      "sha256": "78d9d35f60aea6126a6bbc0b0af991978087359fb81e1784a5dab1445274700a",
+      "dpi": 144
+    },
+    {
+      "page": 7,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_07.png",
+      "sha256": "2c441344acacad31137e895f08072cebde44656f21c460fca4417aa094a73645",
+      "dpi": 144
+    },
+    {
+      "page": 8,
+      "path": "patients/90000008/model_inputs/pdf_pages/page_08.png",
+      "sha256": "1cfd04a01c64ffe369beffaaa86d77b72a35e0ce4fc874b3305ba616b1509168",
+      "dpi": 144
+    }
+  ],
+  "rules": {
+    "image_only": "Send only the chosen figure or table image plus the question/options. Withhold captions, narrative, article title and expected answers.",
+    "text_only": "Use patient-specific text documents; do not send image files or evaluation references.",
+    "combined_pdf": "The PDF is a multimodal workflow input, not an image-only test. Narrative descriptions may reveal image findings.",
+    "model_adapter": "Current model.ask accepts one image path. Select a rendered PDF page per call, or explicitly extend the wrapper for multiple images; never silently ignore pages.",
+    "context_only": "Literature comparison table is retained for review but excluded from the controlled model packet."
+  }
+}

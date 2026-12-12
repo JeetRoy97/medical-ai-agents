@@ -1,0 +1,17 @@
+{
+  "patients": 10,
+  "figures": 30,
+  "table_page_images": 9,
+  "rendered_packet_pages": 61,
+  "complete_pdfs": 10,
+  "passed": true,
+  "table_questions": 12,
+  "intake_reference_rows": 90,
+  "original_figure_questions": 10,
+  "identity_questions": 10,
+  "real_model_inference_run": false,
+  "ground_truth_excluded_from_loader": true,
+  "literature_table_excluded_from_model_pdf": true,
+  "all_paths_are_package_relative": true,
+  "licenses_and_attribution_included": true
+}

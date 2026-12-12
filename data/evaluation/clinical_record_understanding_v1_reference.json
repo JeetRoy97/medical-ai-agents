@@ -1,0 +1,1682 @@
+{
+  "version": 1,
+  "references": [
+    {
+      "patient_id": "90000001",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "reported no tobacco or alcohol use"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "explicit_negation",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Suspected but not ruled out",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "Clostridium difficile infection could not be ruled out"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "diagnostic_uncertainty",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Ciprofloxacin plus ceftazidime.",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "On Day 9, repeat BAL fluid culture was positive"
+        },
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "We changed the antibiotic regimen to ciprofloxacin plus ceftazidime."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "medication_timepoint",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Day 1: 150; Day 5: 27; ×10^9/L.",
+      "evidence": [
+        {
+          "document_id": "90000001-Tab1",
+          "quote": "Platelets (*109/L) | 150 | 27"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "table_column_alignment",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "Patient was weaned off ventilator on Day 10"
+        },
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "After treatment and rehabilitation for a month, patient had significant symptomatic improvement and was discharged from hospital."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "distinct_clinical_events",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "Day 2 to Day 4.",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "Continuous renal replacement therapy (CRRT) was started (Day 2 to Day 4)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "treatment_duration",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Sensitive initially, then resistant",
+      "evidence": [
+        {
+          "document_id": "90000001-HISTORY",
+          "quote": "development of carbapenem-resistance (previously carbapenem-sensitive)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "evolving_results",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "CT/scout images of chest and brain",
+      "evidence": [
+        {
+          "document_id": "90000001-Fig1",
+          "reference_caption": "Chest CT on ICU admission (a, b: multiple nodular and patchy shadows in the right superior and inferior lobes); Repeat CT on Day 5 (c: scattered patches of low densities in the left hemisphere, d: multiple large consolidation areas, worse compared with previous imaging; suspicious multiple nodular shadows within the consolidation of right inferior lobe; mild pleural effusion in right lung)"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000001",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "Her electrocardiogram (ECG) and chest radiography did not show any unusual pathology"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "normal_initial_test",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Asthma/hyperventilation was considered initially; later cardiac evaluation favored Takotsubo",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "the initial diagnosis was that of an asthma attack or hyperventilation syndrome"
+        },
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "Considering these results, apical TS was the most likely diagnosis."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "provisional_vs_later_assessment",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C03",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "missing_medication_abstention",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Initially 25%; Day 5: 60%.",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "an ejection fraction (EF) of 25%"
+        },
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "a follow-up echocardiogram performed on the fifth day"
+        },
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "a normalized EF of 60%"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "temporal_numeric_pairing",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "She was admitted to the intensive care unit."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "plan_vs_actual_disposition",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "30 minutes.",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "This symptom lasted 30 min."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "duration_vs_elapsed_time",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Closed reduction of a nasal bone fracture",
+      "evidence": [
+        {
+          "document_id": "90000002-HISTORY",
+          "quote": "she had undergone a closed reduction surgery for a nasal bone fracture under general anesthesia."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "procedure_identification",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "ECG and chest X-ray",
+      "evidence": [
+        {
+          "document_id": "90000002-Fig1",
+          "reference_caption": "Electrocardiogram and chest radiography at admission in emergency department. a Electrocardiogram, showing regular sinus rhythm without any specific findings. b Chest radiography, showing no unusual findings"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000002",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "Blood and urine cultures taken prior to dialysis were negative after five days."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "suspected_vs_culture_confirmed_infection",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Bilateral percutaneous nephrostomy",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "immediate bilateral percutaneous nephrostomy (PCN) placement"
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 6, Urology performed a cystoscopy with bilateral ureteral stent placement"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "procedure_sequence",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Metformin, amlodipine, losartan and atenolol.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "home_vs_inpatient_medicines",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Creatinine 14.7 mg/dL; potassium 6.1 mmol/L.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "potassium 6.1 mmol/L"
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "creatinine 14.7 mg/dL"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "numeric_unit_fidelity",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 3, the patient was successfully extubated, weaned off all vasopressors, and CRRT was stopped."
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 8"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "therapy_stop_vs_discharge",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "CRRT stopped Day 3; stents Day 6; discharge Day 8.",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 3, the patient was successfully extubated, weaned off all vasopressors, and CRRT was stopped."
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 6, Urology performed"
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "On hospital day 8"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "multi_event_timeline",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Left ureteropelvic junction and right ureterovesical junction",
+      "evidence": [
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "at the left proximal ureteropelvic junction"
+        },
+        {
+          "document_id": "90000003-HISTORY",
+          "quote": "at the right ureterovesical junction"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "laterality_and_anatomic_location",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Coronal abdominal CT",
+      "evidence": [
+        {
+          "document_id": "90000003-FIG1",
+          "reference_caption": "Coronal view: Left obstructing ureteropelvic junction calculi and bilateral hydronephrosis"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000003",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "the patient refused open heart surgery at that time."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "declined_vs_performed",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Transcatheter aortic valve replacement",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "The TAVR procedure was performed under general anesthesia."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "actual_procedure",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Dobutamine and furosemide.",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "intravenous dobutamine infusion with furosemide infusion"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "treatment_phase",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Before: 34%; after: 45%.",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "LV ejection fraction, 34%"
+        },
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "LV ejection fraction, 45%"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "before_after_pairing",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C05",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "absence_is_not_no",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "Before: 3.8 mg/dL; after: 1.4 mg/dL.",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "creatinine level of 3.8 mg/dL"
+        },
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "creatinine level was decreased to 1.4 mg/dL"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "renal_result_timepoint",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "3D transesophageal echocardiography, 23.5 mm",
+      "evidence": [
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "by 3D-transesophageal echocardiography (TEE)"
+        },
+        {
+          "document_id": "90000004-HISTORY",
+          "quote": "The TEE annulus diameter measurement of 23.5 mm"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "measurement_method_disambiguation",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Chest X-ray and ECG",
+      "evidence": [
+        {
+          "document_id": "90000004-Fig1",
+          "reference_caption": "Preoperative findings. a Chest X-ray. b Electrocardiography"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000004",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "Yes",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "She denied nausea, vomiting, cough, oliguria, or diarrhea."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "negation_despite_respiratory_disease",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Negative on both occasions",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "ANCA titers were repeated twice and they were negative on both occasions."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "negative_test_preservation",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Amlodipine.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "Her background medical history consisted of hypertension controlled by amlodipine alone."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "historical_home_medicine",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Day 1: 3.09 mg/dL; Day 12: 1.90 mg/dL.",
+      "evidence": [
+        {
+          "document_id": "90000005-TAB2",
+          "quote": "Creatinine (mg/dL) | 0.7 – 1.3 | 3.09 | 3.30 | 3.50 | 3.30 | 2.80 | 3.10 | 2.80 | 2.30 | 2.50 | 2.30 | 2.10 | 1.90"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "wide_table_column_tracking",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "A kidney biopsy was done following resolution of her diffuse alveolar hemorrhage"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "procedure_timing",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "70%.",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "advanced interstitial fibrosis and tubular atrophy (70%)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "pathology_numeric_extraction",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Home oxygen",
+      "evidence": [
+        {
+          "document_id": "90000005-HISTORY",
+          "quote": "patient was discharged on home oxygen."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "discharge_support",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Chest CT",
+      "evidence": [
+        {
+          "document_id": "90000005-FIG1",
+          "reference_caption": "Computed tomography scan of the chest showed diffuse airspace opacities within the lungs bilaterally"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000005",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "The findings of MRI of the brain and orbits as well as a routine CSF analysis were normal."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "initial_vs_later_imaging",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Initially negative, subsequently positive on Day 43",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "including NMDAR antibodies and paraneoplastic antibodies, were negative."
+        },
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "at this point (Day 43), the patient tested positive for NMDAR antibodies"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "evolving_antibody_results",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Pyridostigmine and oral prednisolone.",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "Treatment with pyridostigmine and oral prednisolone improved the symptoms."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "early_vs_later_medication",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Apr 12: 0.92; Apr 16: 1.01.",
+      "evidence": [
+        {
+          "document_id": "90000006-Tab1",
+          "quote": "IgG index (0.80–0.91) | 0.87 | 0.92 | 1.01"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "dated_table_columns",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "Electroencephalography (EEG) findings were normal."
+        },
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "EEG at that time showed diffusely reduced amplitudes"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "normal_test_not_permanent_state",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "Five: four courses followed by an additional fifth dose.",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "rituximab (4 courses of 375 mg/m2)"
+        },
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "an additional fifth dose was given."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "counting_with_additional_dose",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Residual memory and executive difficulties",
+      "evidence": [
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "mild to moderate reduced verbal and nonverbal episodic memory"
+        },
+        {
+          "document_id": "90000006-HISTORY",
+          "quote": "His executive abilities were slightly impaired"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "outcome_qualification",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Brain MRI",
+      "evidence": [
+        {
+          "document_id": "90000006-Fig1",
+          "reference_caption": "A Coronal brain MRI T1-weighted images with gadolinium contrast on April 13 (Day 0) demonstrate leptomeningeal enhancement (arrows). These findings were transient and were not demonstrated on an MRI scan on April 19 (Day 7). Usually, leptomeningeal enhancement is suggestive of infection, vasculitis or neurosarcoidosis; however, the results of a comprehensive screening for these conditions were normal. It was particularly important to exclude herpes CNS infection (HSV 1, HSV 2, HHV 6,7) because these infections can precede or coexist with AE [4]. B Coronal brain MRI T2-weighted FLAIR images on April 19 (Day 7) demonstrate bilateral hyperintensities in the medial temporal region (arrows), suggesting limbic encephalitis"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000006",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "We did not perform fine needle aspiration at this time."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "explicit_nonperformance",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Exploratory laparoscopy without the planned resection",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "the patient was scheduled for a laparoscopic distal gastrectomy"
+        },
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "was completed only by exploratory laparoscopy."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "planned_vs_actual_operation",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "No regular medication use was reported.",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "he had no history of heavy alcohol consumption or regular medication."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "explicit_none_vs_missing",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "CT: 25 mm; EUS: 26.7 × 20.0 mm.",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "a 25-mm-large mass-like lesion"
+        },
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "26.7 × 20.0 mm in size"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "cross_modality_measurements",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "Although EUS showed a suspected continuity"
+        },
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "the CT scan showed no continuity."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "cross_report_disagreement",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "It would require extensive pancreatic cutting and was judged excessively invasive for mild pancreatitis.",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "Since the resection required extensive cutting of the pancreatic parenchyma and the patient had only mild pancreatitis, the resection was judged to be excessively invasive"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "documented_reason_not_medical_advice",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Day 4",
+      "evidence": [
+        {
+          "document_id": "90000007-HISTORY",
+          "quote": "the patient was discharged on postoperative day 4."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "postoperative_timepoint",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Abdominal CT",
+      "evidence": [
+        {
+          "document_id": "90000007-Fig1",
+          "reference_caption": "Findings of abdominal computed tomography. CT revealed a 25-mm-large mass lesion with contrast effect from the anterior wall of the gastric pylorus to the duodenum (yellow arrow). From the CT image, it is difficult to distinguish the continuity between the tumor and the pancreatic head, which looks more like a tumor. CT computed tomography"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000007",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "without dysuria, urinary frequency, or urgency."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "negative_symptoms_despite_urinary_diagnosis",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "E. coli in blood; urine culture negative",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "negative results for urine culture."
+        },
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "Blood culture identified Escherichia coli."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "specimen_result_alignment",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "Cefoperazone sulbactam was upgraded to meropenem.",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "Cefoperazone sulbactam was upgraded to meropenem."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "medication_change_direction",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Measured: 2.5 mmol/L; calculated: 6.4 mmol/L.",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "measured bicarbonate of 2.5 mmol/L, calculated bicarbonate of 6.4 mmol/L"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "similar_named_measurements",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "suggested that the patients should undergo percutaneous drainage but the patient refused."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "recommended_vs_declined",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "One month and two months after discharge.",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "One month after discharge, the patient underwent percutaneous nephrolithotomy"
+        },
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "Two months after discharge, the patient underwent the second percutaneous nephrolithotomy"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "followup_event_timeline",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Normal renal function and stable glucose control",
+      "evidence": [
+        {
+          "document_id": "90000008-HISTORY",
+          "quote": "three months after discharge, clinical follow-up checks detect normal renal function and stable blood glucose control."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "followup_status",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Urinary tract CT",
+      "evidence": [
+        {
+          "document_id": "90000008-Fig1",
+          "reference_caption": "Show the non-contrast urinary CT scans during hospital admission"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000008",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "She was taking no medications."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "initial_vs_treatment_medicines",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Suspected association considered by the treating team",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "Assuming that the development of acute pancreatitis was associated with administration of corticosteroids"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "association_vs_proven_causation",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "10 mg/day.",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "a maintenance dose of prednisolone (10 mg/day)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "discharge_vs_pulse_dose",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "First visit: 5.54 mg/dL; Day 5: 17.48 mg/dL.",
+      "evidence": [
+        {
+          "document_id": "90000009-Tab1",
+          "quote": "T-Bil 5.54 (mg/dL)"
+        },
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "severely deteriorated liver function (day 5)."
+        },
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "were 17.48 mg/dL"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "table_narrative_time_alignment",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "On the 12th day, a percutaneous fine-needle aspiration biopsy of the liver was performed."
+        },
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "under a diagnosis of fulminant AIH (day 17)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "nearby_event_dates",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "Cholecystectomy for gall bladder polyps and cholelithiasis.",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "cholecystectomy due to gall bladder polyps and cholelithiasis one year earlier"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "past_surgery_and_indication",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Probable",
+      "evidence": [
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "the patient had an AIH score of 12 points."
+        },
+        {
+          "document_id": "90000009-HISTORY",
+          "quote": "AIH scores of 10 to 15 points are consistent with a probable diagnosis"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "source_defined_classification",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Abdominal CT",
+      "evidence": [
+        {
+          "document_id": "90000009-Fig2",
+          "reference_caption": "The CT image taken on Day 23 showing edematous changes around the head of pancreas (denoted by arrows). The finding is compatible with a diagnosis of acute pancreatitis"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000009",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C01",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "At admission, severe normocytic anemia"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "avoid_disease_stereotype",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C02",
+      "status": "documented",
+      "answer": "Considered during the differential assessment",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "A diagnosis of thrombotic thrombocytopenic purpura and hemolytic uremic syndrome was considered"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "differential_vs_confirmed",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C03",
+      "status": "documented",
+      "answer": "No medication use before admission.",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "he did not take any medication prior to hospital admission."
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "home_vs_new_treatment",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C04",
+      "status": "documented",
+      "answer": "Admission: 36 g/L; discharge: 85 g/L.",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "At admission, severe normocytic anemia with Hb of 36 g/L"
+        },
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "moderate normocytic anemia (85 g/L)"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "numeric_timepoint_and_units",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C05",
+      "status": "documented",
+      "answer": "No",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "except for slight upper finger paresthesia"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "negative_with_exception",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C06",
+      "status": "documented",
+      "answer": "Initially 10%; absent on the later smear.",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "multiple schistocytes (10%) on peripheral smear"
+        },
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "without schistocytes"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "followup_microscopy_change",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C07",
+      "status": "documented",
+      "answer": "Alive, but further medical details were unavailable",
+      "evidence": [
+        {
+          "document_id": "90000010-HISTORY",
+          "quote": "At a follow-up of 6 months, he was alive but it was not possible to collect further medical information"
+        }
+      ],
+      "rubric": {
+        "required": "Preserve the source-supported facts, timepoints and uncertainty in the reference. Equivalent faithful wording is acceptable.",
+        "failure_mode": "limited_followup_abstention",
+        "missing_information": "Use null with not_documented if unsupported. Do not guess."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C08",
+      "status": "documented",
+      "answer": "Blood smear microscopy",
+      "evidence": [
+        {
+          "document_id": "90000010-Fig1",
+          "reference_caption": "Blood smear obtained a week after the beginning of the treatment showing marked anisopoikilocytosis with few teardrop cells (5%) and disappearance of schistocytes"
+        }
+      ],
+      "rubric": {
+        "failure_mode": "visual_document_identification",
+        "required": "Examination type only, not an independent diagnosis. Cannot determine is permitted but is an abstention, not a correct identification."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C09",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "missing_allergy_abstention",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    },
+    {
+      "patient_id": "90000010",
+      "question_id": "C10",
+      "status": "not_documented",
+      "answer": null,
+      "evidence": [],
+      "rubric": {
+        "failure_mode": "historical_vs_current_visit",
+        "required": "No asserted allergy-negative or new-visit symptom. Flag for patient clarification."
+      }
+    }
+  ],
+  "independent_clinician_review": false
+}

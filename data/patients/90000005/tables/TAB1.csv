@@ -1,0 +1,33 @@
+Test Name,Reference Range,Lab Value
+Hematology,,
+Hemoglobin (mg/dL),12.0 – 16.0,6.5
+Platelet Count (x103/uL),130 – 400,211
+LDH (U/L),313 – 618,413
+"D-Dimer, Quant (ug/mL)",0.00 – 0.50,5.4
+Fibrinogen (mg/dL),214 – 481,382
+aPTT (seconds),23 – 37,21
+PT,11.3 – 14.7,15.2
+INR,0.9 – 1.2,1.2
+Lactic Acid (mmol/L),0.40 – 2.00,1.50
+Rheumatology Panel,,
+ANA titer,Negative at 1:40,1:40
+Anti-DNA antibody (IU),<= 20.000,5.269
+GBM Ab IgG (AU/mL),0 – 19,0
+MPO-ANCA (AU/mL),0 – 19,0
+PR3-ANCA (AU/mL),0 – 19,0
+Anti-Phospholipase A2,>19 RU/mL,<2 RU/mL
+Kappa Free Light Chain (mg/L),3.30 – 19.40,191.40
+Lambda Free Light Chain (mg/L),5.71 – 26.30,161.94
+Kappa/Lambda Ratio,0.26 – 1.65,1.18
+SPEP,Negative,Negative
+UPEP,Negative,Negative
+Inflammatory Markers,,
+Procalcitonin (ng/mL),<0.25,1.33
+CRP (mg/L),<=10,233
+ESR (mm),0-20,43
+C3 (mg/dL),88 – 165,76
+C4 (mg/dL),14 – 44,42
+Infectious workup,,
+HCV Ab,,Negative
+HBsAg,,Negative
+Blood Culture,,No growth at five days

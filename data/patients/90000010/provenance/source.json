@@ -1,0 +1,26 @@
+{
+  "pmcid": "PMC6169071",
+  "doi": "10.1186/s13256-018-1815-8",
+  "title": "Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report",
+  "authors": [
+    "Jennifer Vanoli",
+    "Andrea Carrer",
+    "Roberto Martorana",
+    "Guido Grassi",
+    "Michele Bombelli"
+  ],
+  "citation": "Jennifer Vanoli, Andrea Carrer, Roberto Martorana, Guido Grassi, Michele Bombelli. Vitamin B12 deficiency-induced pseudothrombotic microangiopathy without macrocytosis presenting with acute renal failure: a case report. https://doi.org/10.1186/s13256-018-1815-8",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169071/",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_statement": "© The Author(s). 20182018https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+  "retrieved_on": "2026-12-10",
+  "source_xml_sha256": "2ac26deb763a6ce2e534e4363d7f9c6e22daa07bb6b986b2e7f18bf32cea5ce6",
+  "source_xml_path": "sources/PMC6169071/article.xml",
+  "is_retracted": false,
+  "fictional_hospital_id": "90000010",
+  "fictional_name": "Imran Khan",
+  "fictional_visit_date": "2026-11-20",
+  "original_patient_name": null,
+  "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+  "license_note": null
+}

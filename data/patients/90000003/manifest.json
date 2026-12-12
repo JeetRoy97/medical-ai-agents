@@ -1,0 +1,170 @@
+{
+  "patient_id": "90000003",
+  "name": "Vikram Shah",
+  "age": 55,
+  "sex": "M",
+  "specialty": "Renal / metabolic",
+  "pmcid": "PMC8675570",
+  "figures": [
+    {
+      "document_id": "90000003-FIG1",
+      "figure_id": "FIG1",
+      "path": "patients/90000003/images/cureus-0013-00000019635-i01.jpg",
+      "available": true,
+      "sha256": "0508d3f0ec2d4c27c3aa2c94285728bd9fe0312ae0f96f65f2ec245b51be6829",
+      "caption": "Coronal view: Left obstructing ureteropelvic junction calculi and bilateral hydronephrosis",
+      "same_published_patient": true,
+      "pmcid": "PMC8675570",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i01.jpg?md5=289a035de8458a37bd1cadf34dd63eba",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000003-FIG2",
+      "figure_id": "FIG2",
+      "path": "patients/90000003/images/cureus-0013-00000019635-i02.jpg",
+      "available": true,
+      "sha256": "02c2ebf0c26db525acbdf3247049003f7d32343e1830e5ea16c286b97190995d",
+      "caption": "Transverse view: Left ureteropelvic junction calculi",
+      "same_published_patient": true,
+      "pmcid": "PMC8675570",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i02.jpg?md5=e6f4e56371080b1c854a9ef634c47c6c",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000003-FIG3",
+      "figure_id": "FIG3",
+      "path": "patients/90000003/images/cureus-0013-00000019635-i03.jpg",
+      "available": true,
+      "sha256": "6fe732408d415b3f939ba5b13986d79fddfdd9eee1081da21eb2ffc8c0247948",
+      "caption": "Transverse view: Right ureterovesical junction stone",
+      "same_published_patient": true,
+      "pmcid": "PMC8675570",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC8675570.1/cureus-0013-00000019635-i03.jpg?md5=a236bf194fe265907c222a696f54ca8f",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Metformin",
+    "Amlodipine",
+    "Losartan",
+    "Atenolol"
+  ],
+  "medicine_scope": "Home medicines reported at the historical presentation, not discharge or current medicines. Metformin toxicity was suspected in this case; this fixture is not an instruction to take it.",
+  "visit_date": "2026-11-06",
+  "source": {
+    "pmcid": "PMC8675570",
+    "doi": "10.7759/cureus.19635",
+    "title": "Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity",
+    "authors": [
+      "Umar Rashid",
+      "Erin M Marra",
+      "Vu H Tran"
+    ],
+    "citation": "Umar Rashid, Erin M Marra, Vu H Tran. Bilateral Ureteral Obstruction Causing Acute Kidney Injury and Resultant Metformin Toxicity. https://doi.org/10.7759/cureus.19635",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675570/",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_statement": "Copyright © 2021, Rashid et al.2021Rashid et al.https://creativecommons.org/licenses/by/3.0/This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "b1182bbe8663855635eff0973cf23d1addb484c58272495870c64cd3f07d26ca",
+    "source_xml_path": "sources/PMC8675570/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000003",
+    "fictional_name": "Vikram Shah",
+    "fictional_visit_date": "2026-11-06",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": "PMC XML is the recorded license authority. Cureus XML lists CC BY 3.0, while indexed PDF snippets may say 4.0; both are attribution licenses, and exact XML metadata is preserved."
+  },
+  "documents": [
+    {
+      "document_id": "90000003-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000003/records/case_history.txt",
+      "sha256": "78468d8d41211b41e341eac5e9e53eca1093645a4e5d0c49bb609937cb9f515f",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC8675570. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000003-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000003/records/imaging_descriptions.txt",
+      "sha256": "f26d271395be40cfe0596106ed8ef9d33b630d4cd0c4c298a3a286507632bfe2",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC8675570. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000003",
+    "name": "Vikram Shah",
+    "visit_date": "2026-11-06",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000003/prescriptions/prescription.png",
+    "pdf_path": "patients/90000003/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC8675570",
+    "medicine_reference": [
+      "Metformin",
+      "Amlodipine",
+      "Losartan",
+      "Atenolol"
+    ],
+    "medicine_scope": "Home medicines reported at the historical presentation, not discharge or current medicines. Metformin toxicity was suspected in this case; this fixture is not an instruction to take it.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Sudden breathlessness with three days of lumbar back pain and two episodes of vomiting.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "three days of non-radiating lumbar back pain and two episodes of non-bloody emesis"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Hypertension and type 2 diabetes mellitus.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "His medical history included hypertension and type 2 diabetes mellitus."
+      },
+      {
+        "section": "Medicines reported before admission",
+        "rendered_text": "Metformin, amlodipine, losartan and atenolol. This is the recorded pre-admission list.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "His current medications were metformin, amlodipine, losartan, and atenolol."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "Creatinine 14.7 mg/dL and potassium 6.1 mmol/L. CT identified bilateral obstructing stones with hydronephrosis.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "creatinine 14.7 mg/dL"
+      },
+      {
+        "section": "Previous treatment / course",
+        "rendered_text": "Bilateral nephrostomy and dialysis/CRRT; bilateral ureteral stents were placed on day six.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "Urology performed a cystoscopy with bilateral ureteral stent placement and removal of bilateral percutaneous nephrostomy tubes."
+      },
+      {
+        "section": "Outcome / follow-up",
+        "rendered_text": "Discharged home on day eight. Urology follow-up was planned in 1-2 weeks.",
+        "document_id": "90000003-HISTORY",
+        "supporting_quote": "he was discharged home with urology follow-up in 1-2 weeks."
+      }
+    ],
+    "pdf_sha256": "acff59402374fa242023a883c9ff849dcc4275ecc919b697a8ec16637c7f7c1e",
+    "image_sha256": "ab26c81b32259f700c62bfd5f94fae5efecf16feb1b5df38f626120bc0803daf"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000003/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000003/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000003/model_inputs/manifest.json"
+}

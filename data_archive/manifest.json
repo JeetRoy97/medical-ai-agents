@@ -1,0 +1,172 @@
+{
+  "format": "split-zip",
+  "destination": "repository root",
+  "archive_sha256": "befd7b11153e0ee5d6a6d8896d28d5564a965131eb3bd930eaf8a68f79148a71",
+  "parts": [
+    {
+      "path": "patient-data.zip.part-000",
+      "bytes": 3145728,
+      "sha256": "275b9f0edc6e6372d953f5dbf52d002cef2b4a48b06c95ff5d4e27f5a9b1f936"
+    },
+    {
+      "path": "patient-data.zip.part-001",
+      "bytes": 3145728,
+      "sha256": "d51d3690af78eae5310411abc8253945a3ced409ae2d96b619431ab488cbfa0f"
+    },
+    {
+      "path": "patient-data.zip.part-002",
+      "bytes": 3145728,
+      "sha256": "a2ff6e4a8192adfcc48aa66ed78457839b388b52d8a1ef1c45367aaef440cf3d"
+    },
+    {
+      "path": "patient-data.zip.part-003",
+      "bytes": 3145728,
+      "sha256": "016e79291873f4883f8c1598ec2cb6dafaff71073b02b8cc0b434356f58462f0"
+    },
+    {
+      "path": "patient-data.zip.part-004",
+      "bytes": 3145728,
+      "sha256": "a0d3f6ee6e968c7bf0878495f65101b029ed5f5eb7a3b6e81f968bdb17abbebd"
+    },
+    {
+      "path": "patient-data.zip.part-005",
+      "bytes": 3145728,
+      "sha256": "e8a1c0c91b81d639a4cb13d720e398d30be259acc325a78820f5812ad70876b4"
+    },
+    {
+      "path": "patient-data.zip.part-006",
+      "bytes": 3145728,
+      "sha256": "08475532cb543e37e892ceba74663264c5b3e26758203bdddc832348aa067c35"
+    },
+    {
+      "path": "patient-data.zip.part-007",
+      "bytes": 3145728,
+      "sha256": "7bef3c7b6da5e59a18c1a19b38d92e9a9deea941e86a7d6b1c7c64961eed9205"
+    },
+    {
+      "path": "patient-data.zip.part-008",
+      "bytes": 3145728,
+      "sha256": "5556d21f453f02364bdc67871fe0fededa622218b6345d793a5d8ed9c47e9603"
+    },
+    {
+      "path": "patient-data.zip.part-009",
+      "bytes": 3145728,
+      "sha256": "0ee4cead23c8e612ba53e1348ff4545c5cd88283c5bebda6c1d7136cbc283028"
+    },
+    {
+      "path": "patient-data.zip.part-010",
+      "bytes": 3145728,
+      "sha256": "38001ea79e181649d639863fd4aee58feb7d48d9fb641e039ef8bd208d17ead2"
+    },
+    {
+      "path": "patient-data.zip.part-011",
+      "bytes": 3145728,
+      "sha256": "86ed813e8e354e291b676618e912d4b061e0920ab315309271bb924a5bc355a2"
+    },
+    {
+      "path": "patient-data.zip.part-012",
+      "bytes": 3145728,
+      "sha256": "df1fe6f5a2fa7c689eb8a4c9beed5e28a811dd9ae59f6d622ac47d09998f6b88"
+    },
+    {
+      "path": "patient-data.zip.part-013",
+      "bytes": 3145728,
+      "sha256": "f349d40e7f702e6abf18d5e12f6d2e724c6a6dfe8e9c0489ade1f965204b1cf1"
+    },
+    {
+      "path": "patient-data.zip.part-014",
+      "bytes": 3145728,
+      "sha256": "43fd920ca4fa896039a2caec8e2d01c8026cb01375de14cefa0695b2d1bf7647"
+    },
+    {
+      "path": "patient-data.zip.part-015",
+      "bytes": 3145728,
+      "sha256": "e2722263b2ebab073fd4e3964a124ff3f8e025a2929d17d25f66ab8fb9a38811"
+    },
+    {
+      "path": "patient-data.zip.part-016",
+      "bytes": 3145728,
+      "sha256": "3a165afb9a4b74811c5aed1da3a381266b79edcb0ae2ba52b7d953ce5aba606f"
+    },
+    {
+      "path": "patient-data.zip.part-017",
+      "bytes": 3145728,
+      "sha256": "86b919cca3f70a5cdb1c5062d98d146de7ae2f0575e94d981123c6e6f26951ca"
+    },
+    {
+      "path": "patient-data.zip.part-018",
+      "bytes": 3145728,
+      "sha256": "7535786583477319a95d8d522b082771921464771904db75630b241fa49b93d8"
+    },
+    {
+      "path": "patient-data.zip.part-019",
+      "bytes": 3145728,
+      "sha256": "70e5b1724824f6bd4c65763c283d962b9d4a80041e06cd45800d28a7ff8d3d26"
+    },
+    {
+      "path": "patient-data.zip.part-020",
+      "bytes": 3145728,
+      "sha256": "5514db444c2b7f8c7afd846b9679f79650251f9f1440d92a5c407289d014bfa5"
+    },
+    {
+      "path": "patient-data.zip.part-021",
+      "bytes": 3145728,
+      "sha256": "0efc21905558cecaff410528e9ad2a13070001df1fdbb4225d80001bfc757477"
+    },
+    {
+      "path": "patient-data.zip.part-022",
+      "bytes": 3145728,
+      "sha256": "5658e53b01f4a3effe28806c942ca8b7728b2f70d16f73c0d22b02630bf26c1f"
+    },
+    {
+      "path": "patient-data.zip.part-023",
+      "bytes": 3145728,
+      "sha256": "872db22a26bcabbf41f3d329bdbe514a52b9179f6735678ff2ea5055593eca20"
+    },
+    {
+      "path": "patient-data.zip.part-024",
+      "bytes": 3145728,
+      "sha256": "b10ab71720c208161a0d20368d3d405c807997519b688056e676ec44f453b0d6"
+    },
+    {
+      "path": "patient-data.zip.part-025",
+      "bytes": 3145728,
+      "sha256": "1587bce9bc7ac7d904d19ff96084ce698bae60d75afb226ac04df88ca041595d"
+    },
+    {
+      "path": "patient-data.zip.part-026",
+      "bytes": 3145728,
+      "sha256": "3116aab158802e4eef87be6eb902a8a1e0dd178f9d2c2cd51b09b9c43226fabd"
+    },
+    {
+      "path": "patient-data.zip.part-027",
+      "bytes": 3145728,
+      "sha256": "acafde4d85084acf4908bf6240561fc21f5f71cbfa1cf72d85f437850ad58bec"
+    },
+    {
+      "path": "patient-data.zip.part-028",
+      "bytes": 3145728,
+      "sha256": "c6558608fa3e84dfe91486b7840d0df5d24a56329d03573b7408af23e659ec2b"
+    },
+    {
+      "path": "patient-data.zip.part-029",
+      "bytes": 3145728,
+      "sha256": "eda6ca619266b9717d5e5fdb4c0e765f05162290cc201e37be801a2cbfb37131"
+    },
+    {
+      "path": "patient-data.zip.part-030",
+      "bytes": 3145728,
+      "sha256": "3823bf6963155d704852e7a1c292f436f97603bf8f6c27c2457ae3a786c19be9"
+    },
+    {
+      "path": "patient-data.zip.part-031",
+      "bytes": 3145728,
+      "sha256": "942c797866f4fda22fdfd4b2ff282f70953331b8779bff3348d9fb4b4a0b37d8"
+    },
+    {
+      "path": "patient-data.zip.part-032",
+      "bytes": 2043906,
+      "sha256": "1e4719b79dd95a50ee12ac94d466d813957a97bcc500e2797fea9e98c13e945c"
+    }
+  ]
+}

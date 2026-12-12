@@ -1,0 +1,173 @@
+{
+  "patient_id": "90000001",
+  "name": "Arun Mehta",
+  "age": 25,
+  "sex": "M",
+  "specialty": "Respiratory / infection",
+  "pmcid": "PMC6368713",
+  "figures": [
+    {
+      "document_id": "90000001-Fig1",
+      "figure_id": "Fig1",
+      "path": "patients/90000001/images/12879_2019_3765_Fig1_HTML.jpg",
+      "available": true,
+      "sha256": "afaf0a9e15cfbcf4608071cdfe6f0ac9e8a6054e8bdcb3fb8970ff79f0b5d937",
+      "caption": "Chest CT on ICU admission (a, b: multiple nodular and patchy shadows in the right superior and inferior lobes); Repeat CT on Day 5 (c: scattered patches of low densities in the left hemisphere, d: multiple large consolidation areas, worse compared with previous imaging; suspicious multiple nodular shadows within the consolidation of right inferior lobe; mild pleural effusion in right lung)",
+      "same_published_patient": true,
+      "pmcid": "PMC6368713",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6368713.1/12879_2019_3765_Fig1_HTML.jpg?md5=c18d4a3ea536f9ff56adc1d962d00f7f",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    },
+    {
+      "document_id": "90000001-Fig2",
+      "figure_id": "Fig2",
+      "path": "patients/90000001/images/12879_2019_3765_Fig2_HTML.jpg",
+      "available": true,
+      "sha256": "85eb77a5a9f62d0abcd8ca2746ec1ac76a9d1db210f31c589e2485a5921b3972",
+      "caption": "Microscopic exam of biopsy (a, × 400): hemorrhagic necrosis mixed with inflammatory exudates; chest CT before discharge (b):structural lung damage with remaining cavities",
+      "same_published_patient": true,
+      "pmcid": "PMC6368713",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_asset_url": "s3://pmc-oa-opendata/PMC6368713.1/12879_2019_3765_Fig2_HTML.jpg?md5=89873dd5ac70f4db411f203088bb9edb",
+      "credit_line_review": "No separate third-party credit or exclusion found in selected figure XML; article CC BY license applies.",
+      "image_report_linkage": "Original figure and caption from this same case; not a separate hospital radiology report."
+    }
+  ],
+  "medicine_reference": [
+    "Ciprofloxacin",
+    "Ceftazidime"
+  ],
+  "medicine_scope": "Later inpatient antibiotic regimen in the published case; not a new prescription.",
+  "visit_date": "2026-11-02",
+  "source": {
+    "pmcid": "PMC6368713",
+    "doi": "10.1186/s12879-019-3765-1",
+    "title": "A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review",
+    "authors": [
+      "Tao Wang",
+      "Yijun Hou",
+      "Ruilan Wang"
+    ],
+    "citation": "Tao Wang, Yijun Hou, Ruilan Wang. A case report of community-acquired Pseudomonas aeruginosa pneumonia complicated with MODS in a previously healthy patient and related literature review. https://doi.org/10.1186/s12879-019-3765-1",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368713/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_statement": "© The Author(s). 2019https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+    "retrieved_on": "2026-12-10",
+    "source_xml_sha256": "0437155d2dc01481c259c0b4476bca3a684a774bfc3c16283aa0deb8eaf52e5c",
+    "source_xml_path": "sources/PMC6368713/article.xml",
+    "is_retracted": false,
+    "fictional_hospital_id": "90000001",
+    "fictional_name": "Arun Mehta",
+    "fictional_visit_date": "2026-11-02",
+    "original_patient_name": null,
+    "adaptation": "Extracted the full case-presentation section and its tables. Removed nested figure/table objects from paragraph rendering, preserving them separately. No clinical facts or source dates rewritten. Fictional OPD wrapper is authored separately.",
+    "license_note": null
+  },
+  "documents": [
+    {
+      "document_id": "90000001-HISTORY",
+      "kind": "published_case_history",
+      "path": "patients/90000001/records/case_history.txt",
+      "sha256": "a16ecd4e95bd2e6fca75280e61064043435271c9495b60b84a09db6238500ad2",
+      "source_date": null,
+      "provenance": "Full case-presentation narrative from PMC6368713. Published historical episode; not a new symptom report or original EHR discharge summary."
+    },
+    {
+      "document_id": "90000001-Tab1",
+      "kind": "published_test_table",
+      "path": "patients/90000001/records/Tab1.txt",
+      "sha256": "fd7c5cb85a9a98063d709b0d826ed0daa531b7e85a7304f8d513621511063f29",
+      "source_date": null,
+      "provenance": "Original published case table from PMC6368713. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000001/records/Tab1.html"
+    },
+    {
+      "document_id": "90000001-Tab2",
+      "kind": "published_test_table",
+      "path": "patients/90000001/records/Tab2.txt",
+      "sha256": "f5ce48098574108b31690223a3d4c2f72847aa0c48abdd5805f63ccfc4e8d1ef",
+      "source_date": null,
+      "provenance": "Original published case table from PMC6368713. Row/cell order preserved; see source XML for merged-cell semantics.",
+      "html_path": "patients/90000001/records/Tab2.html"
+    },
+    {
+      "document_id": "90000001-IMAGING-TEXT",
+      "kind": "published_figure_captions",
+      "path": "patients/90000001/records/imaging_descriptions.txt",
+      "sha256": "4986a63230af06a541feafbc5630ff7a5b9e88d7010fd941f9c5d88a1a5cc55d",
+      "source_date": null,
+      "provenance": "Original figure captions from PMC6368713. Text evidence, not an independent model reading of pixels or an original radiology report."
+    }
+  ],
+  "prescription": {
+    "patient_id": "90000001",
+    "name": "Arun Mehta",
+    "visit_date": "2026-11-02",
+    "identity_is_fictional": true,
+    "date_is_fictional": true,
+    "image_path": "patients/90000001/prescriptions/prescription.png",
+    "pdf_path": "patients/90000001/prescriptions/prescription.pdf",
+    "source_pmcid": "PMC6368713",
+    "medicine_reference": [
+      "Ciprofloxacin",
+      "Ceftazidime"
+    ],
+    "medicine_scope": "Later inpatient antibiotic regimen in the published case; not a new prescription.",
+    "dose_and_frequency": "Left blank where not transcribed; no dosing instructions invented.",
+    "origin": "Authored OPD visit fixture with fictional identity/date and source-grounded historical details; not an original prescription or new treatment order.",
+    "layout": "Full OPD previous-visit record with source-grounded clinical context.",
+    "rendered_sections": [
+      {
+        "section": "Presenting complaint",
+        "rendered_text": "Chest tightness and shortness of breath for two days; worsening dyspnea over six hours.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "2-day history of chest tightness and shortness of breath"
+      },
+      {
+        "section": "Relevant history",
+        "rendered_text": "Previously healthy. No tobacco or alcohol use reported.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "Patient was previously healthy without history of contagious disease or sick contacts, and reported no tobacco or alcohol use."
+      },
+      {
+        "section": "Investigations",
+        "rendered_text": "CT: right-sided pulmonary opacities. BAL culture grew P. aeruginosa.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "the result of BAL fluid culture indicated growth of P. aeruginosa"
+      },
+      {
+        "section": "Medicines in the previous record",
+        "rendered_text": "Later inpatient antibiotic regimen: ciprofloxacin plus ceftazidime.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "We changed the antibiotic regimen to ciprofloxacin plus ceftazidime."
+      },
+      {
+        "section": "Previous treatment / course",
+        "rendered_text": "Intubation, tracheotomy and temporary CRRT were described. Ventilator support ended on day 10.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "Patient was weaned off ventilator on Day 10"
+      },
+      {
+        "section": "Outcome",
+        "rendered_text": "Significant symptomatic improvement and discharge after about one month of treatment and rehabilitation.",
+        "document_id": "90000001-HISTORY",
+        "supporting_quote": "After treatment and rehabilitation for a month, patient had significant symptomatic improvement and was discharged from hospital."
+      }
+    ],
+    "pdf_sha256": "8ae1c010d44b2d9ca9ecf22b633ff4ec72150edf1f693c8b462d9e750db95cf5",
+    "image_sha256": "4a85309b5029fd261d3f3f795813468e3c6ffde7e95fa5a3daf67f6739f45b47"
+  },
+  "chronology": "Relative days/events as published. Fictional OPD wrapper date is not a date of the original case.",
+  "scope": "One published case per fictional hospital patient. No unrelated MIMIC rows or unrelated images merged. The narrative is a historical record for the next fictional OPD visit.",
+  "tables": [
+    "Tab1",
+    "Tab2"
+  ],
+  "complete": true,
+  "supplements": [],
+  "review_bundle_pdf": "patients/90000001/records/case_bundle.pdf",
+  "learner_complete_pdf": "patients/90000001/combined/patient_complete.pdf",
+  "model_input_manifest": "patients/90000001/model_inputs/manifest.json"
+}
