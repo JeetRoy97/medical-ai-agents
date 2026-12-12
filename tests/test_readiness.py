@@ -16,13 +16,13 @@ class ReadinessTests(unittest.TestCase):
     def test_download_or_qwen_alone_cannot_mark_medgemma_ready(self):
         base = {'gpu': {'available': True}, 'data': {'status':'PASS'},
                 'graph': {'status':'PASS'},
-                'hf': {'MedGemma 1.5 4B': {'status':'PASS'}},
+                'hf': {'MedGemma 2 E4B': {'status':'PASS'}},
                 'inference': {'model':'Qwen3-VL 4B',
                               'text': {'status':'PASS'}, 'image': {'status':'PASS'}}}
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp)/'report.json'
             self.assertFalse(save_report(path, base, 'offline-test')['ready_for_medgemma'])
-            base['inference']['model'] = 'MedGemma 1.5 4B'
+            base['inference']['model'] = 'MedGemma 2 E4B'
             self.assertTrue(save_report(path, base, 'offline-test')['ready_for_medgemma'])
             base['inference'].pop('image')
             self.assertFalse(save_report(path, base, 'offline-test')['ready_for_medgemma'])

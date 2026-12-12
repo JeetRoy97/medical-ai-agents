@@ -11,7 +11,7 @@ We will build that workflow in small, editable steps. The model provides extract
 [![Open setup notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/00_check_your_setup.ipynb)
 
 1. Create a [Hugging Face account](https://huggingface.co/join) and verify your email.
-2. Open [MedGemma 1.5 4B](https://huggingface.co/google/medgemma-1.5-4b-it), sign in, and complete its access terms. Use this same account for your token.
+2. Open [MedGemma 2 E4B](https://huggingface.co/google/medgemma-2-E4B-it), sign in, and complete its access terms. Use this same account for your token.
 3. Create a private **Read** token in [HF token settings](https://huggingface.co/settings/tokens). Never put the token in notebook code, GitHub or a chat message.
 4. Open the setup notebook above. Choose **File → Save a copy in Drive**.
 5. Select **Runtime → Change runtime type → T4 GPU → Save → Connect**. The GPU-check cell must show an actual GPU; free allocation is not guaranteed.
@@ -39,10 +39,10 @@ A successful download of `config.json` verifies model access, **not** successful
 
 | Notebook choice | Hugging Face model | Access |
 |---|---|---|
-| MedGemma 1.5 4B | `google/medgemma-1.5-4b-it` | Accept HAI-DEF access terms on HF first |
+| MedGemma 2 E4B | `google/medgemma-2-E4B-it` | Accept HAI-DEF access terms on HF first |
 | Qwen3-VL 4B | `Qwen/Qwen3-VL-4B-Instruct` | Public model; optional comparison |
 
-Change `MODEL_CHOICE` in the notebook to switch. Both use the same small helper interface and NF4 4-bit loading. Load **one model at a time** on a T4; different agents later reuse the loaded model. Weights come from Hugging Face and are not bundled here. A full download can be several GB even when runtime weights are quantized. Resolved model revisions and installed package versions are recorded in each readiness report. Package versions are in `requirements-colab.txt`; keep the runtime's existing CUDA-enabled PyTorch.
+Change `MODEL_CHOICE` in the notebook to switch. Both use the same small helper interface and NF4 4-bit loading. MedGemma 2 uses Gemma 4 with Transformers 5.15.0, thinking disabled for setup, and prefix-aware final-answer parsing. E4B means effective 4B, with approximately 8B total parameters including per-layer embeddings; memory use differs from MedGemma 1.5 4B. A real Colab T4 load and inference run remains required. See the [official model card](https://huggingface.co/google/medgemma-2-E4B-it#how-to-use). Load **one model at a time** on a T4; different agents later reuse the loaded model. Weights come from Hugging Face and are not bundled here. A full download can be several GB even when runtime weights are quantized. Resolved model revisions and installed package versions are recorded in each readiness report. Package versions are in `requirements-colab.txt`; keep the runtime's existing CUDA-enabled PyTorch.
 
 ## The ten-patient dataset
 

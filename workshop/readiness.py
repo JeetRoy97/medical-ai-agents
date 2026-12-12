@@ -8,7 +8,7 @@ import os
 import platform
 
 MODELS = {
-    'MedGemma 1.5 4B': 'google/medgemma-1.5-4b-it',
+    'MedGemma 2 E4B': 'google/medgemma-2-E4B-it',
     'Qwen3-VL 4B': 'Qwen/Qwen3-VL-4B-Instruct',
 }
 
@@ -120,13 +120,22 @@ def check_graph():
             'scope': 'Dependency check only: these two nodes do not call an LLM.'}
 
 
+def decode_answer(processor, ids, prefix, is_medgemma=False):
+    if not is_medgemma:
+        return processor.tokenizer.decode(ids, skip_special_tokens=True).strip()
+    # Gemma 4 uses response channels. Parse the final content using its template prefix.
+    raw = processor.decode(ids, skip_special_tokens=False)
+    content = processor.parse_response(raw, prefix=prefix).get('content', '')
+    if isinstance(content, list):
+        content = ''.join(item.get('text', '') for item in content if isinstance(item, dict))
+    return content.strip()
+
+
 class SmokeModel:
     """Same interface for both models. One GPU and one image per check."""
     def __init__(self, choice, revision):
         import torch
-        from transformers import (AutoProcessor, BitsAndBytesConfig,
-                                  Gemma3ForConditionalGeneration,
-                                  Qwen3VLForConditionalGeneration)
+        from transformers import AutoProcessor, AutoModelForMultimodalLM, BitsAndBytesConfig
         if not torch.cuda.is_available():
             raise RuntimeError('No CUDA GPU. Select a GPU runtime, connect, then rerun the GPU check.')
         self.model = None
@@ -144,8 +153,7 @@ class SmokeModel:
         quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
                                   bnb_4bit_use_double_quant=True,
                                   bnb_4bit_compute_dtype=torch.float16)
-        cls = Gemma3ForConditionalGeneration if choice.startswith('MedGemma') else Qwen3VLForConditionalGeneration
-        self.model = cls.from_pretrained(self.model_id, **access, quantization_config=quant,
+        self.model = AutoModelForMultimodalLM.from_pretrained(self.model_id, **access, quantization_config=quant,
                                         dtype=torch.float16, device_map={'': 0},
                                         attn_implementation='sdpa').eval()
 
@@ -157,8 +165,10 @@ class SmokeModel:
                 content.append({'type': 'image', 'image': picture.convert('RGB')})
         content.append({'type': 'text', 'text': prompt})
         messages = [{'role': 'user', 'content': content}]
+        template_options = {'enable_thinking': False} if self.choice.startswith('MedGemma') else {}
         inputs = self.processor.apply_chat_template(messages, tokenize=True,
-                    add_generation_prompt=True, return_dict=True, return_tensors='pt')
+                    add_generation_prompt=True, return_dict=True, return_tensors='pt',
+                    **template_options)
         inputs = inputs.to('cuda:0')
         for key, value in inputs.items():
             if self.torch.is_floating_point(value):
@@ -167,7 +177,8 @@ class SmokeModel:
             output = self.model.generate(**inputs, max_new_tokens=64, do_sample=False,
                                          pad_token_id=self.processor.tokenizer.eos_token_id)
         ids = output[0, inputs['input_ids'].shape[-1]:]
-        text = self.processor.tokenizer.decode(ids, skip_special_tokens=True).strip()
+        text = decode_answer(self.processor, ids, inputs['input_ids'],
+                             is_medgemma=self.choice.startswith('MedGemma'))
         if not text:
             raise RuntimeError('Generation completed but returned no visible text.')
         return {'output': text, 'generated_tokens': len(ids),
@@ -190,10 +201,10 @@ def save_report(path, checks, repo_commit):
     complete = (checks.get('gpu', {}).get('available') is True
                 and checks.get('data', {}).get('status') == 'PASS'
                 and checks.get('graph', {}).get('status') == 'PASS'
-                and checks.get('hf', {}).get('MedGemma 1.5 4B', {}).get('status') == 'PASS'
+                and checks.get('hf', {}).get('MedGemma 2 E4B', {}).get('status') == 'PASS'
                 and all(checks.get('inference', {}).get(k, {}).get('status') == 'PASS'
                         for k in ['text', 'image'])
-                and checks.get('inference', {}).get('model') == 'MedGemma 1.5 4B')
+                and checks.get('inference', {}).get('model') == 'MedGemma 2 E4B')
     report = {'ready_for_medgemma': complete, 'python': platform.python_version(),
               'repo_commit': repo_commit, 'versions': versions, 'checks': checks,
               'interpretation': 'Execution readiness only; not an evaluation of clinical correctness.'}
