@@ -22,6 +22,10 @@ Always open the latest version from this page; saved notebook copies do not upda
 
 [![Open Main Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb)
 
+### 02 — Hospital intake on Kaggle
+
+[Download the Kaggle notebook](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) and follow the [Kaggle setup steps](#kaggle-setup). This is an alternative to notebook 01.
+
 ## Before the workshop: run the Starter Notebook
 
 1. Create a [Hugging Face account](https://huggingface.co/join) and verify your email.
@@ -45,7 +49,7 @@ Always open the latest version from this page; saved notebook copies do not upda
 | Ten-patient dataset and reference answers | Included, with source attribution and checksums |
 | 4-bit MedGemma/Qwen text and image checks | Implemented; an actual Colab T4 end-to-end run remains to be completed |
 | 01 — Main: Build a Healthcare Agent System | [Open in Colab](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb) |
-| Kaggle execution | Portable paths and Secrets support included; end-to-end validation pending |
+| 02 — Kaggle | Dual-T4 MedGemma and single-GPU Qwen paths included. Live GPU validation pending. |
 
 A successful download of `config.json` verifies model access, **not** successful inference. A completed image call verifies the input/output path, **not** a correct extracted patient ID. The report records these separately. It reports MedGemma readiness only after MedGemma itself has completed the required calls.
 
@@ -81,6 +85,7 @@ The current shared cohort comes from **ten openly licensed PubMed Central case r
 | `data_checksums.json` | Release file sizes and SHA-256 checksums |
 | `notebooks/00_check_your_setup.ipynb` | 00 — Starter: Check Your Setup |
 | `notebooks/01_hospital_intake_medgemma.ipynb` | Main workshop notebook |
+| `notebooks/02_hospital_intake_kaggle.ipynb` | Kaggle edition of the main workshop |
 | `data/config/` | Hospital questionnaires, disease reference and department routing |
 | `workshop/readiness.py` | Setup checks and interchangeable model wrapper |
 
@@ -92,9 +97,13 @@ git clone https://github.com/JeetRoy97/medical-ai-agents.git
 
 Keep the folder structure intact. The notebook fetches the data automatically and unpacks the checksummed archive parts in `data_archive/` into `data/`; a separate Drive mount is not required. For a downloaded repository ZIP, run `python workshop/unpack_data.py` to restore all images/PDFs before using the standalone data helpers.
 
-## Kaggle backup for the starter notebook
+## Kaggle setup
 
-Download the `.ipynb` and import it into a [Kaggle notebook](https://www.kaggle.com/code). Enable Internet and a GPU; complete any verification Kaggle requests. Add `HF_TOKEN` in the notebook's Secrets and authorize its use. Run the same cells. Cloud paths and the Secrets reader adapt to Kaggle, but an organizer-tested Kaggle run is still pending. No Kaggle API token is needed for this browser-based workflow.
+1. Import [02_hospital_intake_kaggle.ipynb](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) into a private [Kaggle notebook](https://www.kaggle.com/code). Enable Internet and choose GPU T4 ×2 if available.
+2. Attach a read token named `HF_TOKEN` in Kaggle Secrets. Accept the MedGemma terms on the same account.
+3. Run all cells for MedGemma and case 90000008, or pause at the model and case dropdowns before running the next cells. The notebook downloads the workshop data and settings.
+4. Check for language on CUDA 0 and vision on CUDA 1 in Section 1. With one GPU the notebook reduces the MedGemma image budget. Qwen uses one GPU.
+5. Review the text output, extracted ID and peak memory in Section 6 before starting the interactive intake. Check the ID against the prescription. Keep the session private and clear outputs before sharing.
 
 ## On the workshop day
 
