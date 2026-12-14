@@ -1,0 +1,1157 @@
+{
+  "schema_version": "2.1",
+  "name": "Patient History Questionnaire",
+  "language": "English",
+  "purpose": "Record-supported intake and history review; not diagnosis, triage, or prescribing.",
+  "question_count": 20,
+  "sources": [
+    {
+      "id": "horizon",
+      "title": "Horizon Health Care: Adult Health History (2025)",
+      "url": "https://www.horizonhealthcare.org/wp-content/uploads/2025/05/New-Patient-Adult-Health-History-English-2025.pdf",
+      "topics": [
+        "medications",
+        "allergies",
+        "medical conditions",
+        "surgery",
+        "family history"
+      ]
+    },
+    {
+      "id": "rutgers",
+      "title": "Rutgers Cancer Institute: New Patient Health History",
+      "url": "https://cinj.org/sites/cinj/files/documents/NewPatientHealthHistory_revJan16.pdf",
+      "topics": [
+        "hospitalization",
+        "symptoms",
+        "social history",
+        "mobility",
+        "support"
+      ]
+    },
+    {
+      "id": "joint_commission",
+      "title": "Joint Commission: Keep a Record of Your Medical History and Current Medications",
+      "url": "https://www.jointcommission.org/en/knowledge-library/for-patients/takecharge/keep-a-record-of-your-medical-history-and-current-medications",
+      "topics": [
+        "dated visits",
+        "tests",
+        "hospital stays",
+        "surgeries",
+        "medications"
+      ]
+    },
+    {
+      "id": "local_workflow",
+      "title": "Local reception and record-review workflow",
+      "url": null,
+      "topics": [
+        "ICU history",
+        "documented encounter counts",
+        "existing/new patient routing"
+      ]
+    },
+    {
+      "id": "ucf_hpi",
+      "title": "University of Central Florida: Comprehensive Adult History and Physical Guide",
+      "url": "https://med.ucf.edu/media/2017/09/COP-2-Preceptor-Manual-2017-18.pdf",
+      "topics": [
+        "chief complaint",
+        "present illness",
+        "symptom characterization",
+        "allergy reactions"
+      ]
+    }
+  ],
+  "answer_policy": {
+    "absence_of_evidence": "For record-search fields, display No when no matching entry was found, retaining a records-only scope and no asserted clinical negative. Use Ask patient for unresolved current or allergy information.",
+    "current_fields": "Questions refer to available record information rather than today/now. Historical facts can fill answers when clearly attributed to their record context/date; current ongoing use must not be inferred.",
+    "conflicts": "Retain conflicting evidence and ask for review.",
+    "evidence": "Every record-derived answer needs a source ID and supporting excerpt.",
+    "visits": "The legacy visit-count fields now count unique dates mentioned in records and report their maximum. They do not establish actual encounter counts.",
+    "composite_records": "List composite/mismatched teaching attachments in coverage but do not use them as patient facts.",
+    "conditional_questions": "Fill allergy and procedure details only when supported; mark Not applicable after an explicit No, and do not convert unknown to No.",
+    "possible_diseases": "Clinician-review options only, based on clearly identified current or historical symptom context. Always leave the selected answer null; suggestions are not diagnoses.",
+    "display": "Show each answer once in a green box. No means no matching record entry for record-search fields; unanswered clinical confirmation stays Ask patient. Missing clinical values are not changed to a confirmed negative.",
+    "medications": "List all available recorded medication details and linked dates. Generic document dates remain record dates, not automatically prescribing dates. Preserve dated regimens and unknown dates without inventing them."
+  },
+  "questions": [
+    {
+      "id": "documented_visit_count",
+      "question": "How many distinct dates are mentioned in the patient records?",
+      "type": "integer",
+      "section": "Visits",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "local_workflow"
+      ],
+      "extraction_rule": "Record-date count: the number of distinct complete dates mentioned in the available patient documents. Include: Collect the dates and their source context. The application deduplicates dates and counts them; this field is a record-date count, not a verified count of visits.",
+      "missing_action": "record_search_empty",
+      "empty_display": "No",
+      "max_answer_chars": 1200,
+      "record_only": true,
+      "definition": "Record-date count: the number of distinct complete dates mentioned in the available patient documents.",
+      "details_to_extract": "Collect the dates and their source context. The application deduplicates dates and counts them; this field is a record-date count, not a verified count of visits."
+    },
+    {
+      "id": "last_documented_visit",
+      "question": "What is the latest date mentioned in the patient records?",
+      "type": "short_answer",
+      "section": "Visits",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "joint_commission"
+      ],
+      "extraction_rule": "Latest record date: the most recent complete date mentioned in the patient documents. Include: Collect dated descriptions and visible image-header dates. The application chooses the latest date.",
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "definition": "Latest record date: the most recent complete date mentioned in the patient documents.",
+      "details_to_extract": "Collect dated descriptions and visible image-header dates. The application chooses the latest date."
+    },
+    {
+      "id": "ever_hospitalized",
+      "question": "Is a previous hospital admission documented?",
+      "type": "yes_no",
+      "section": "Hospital and ICU history",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "rutgers"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "missing_action": "record_search_empty",
+      "empty_display": "No",
+      "max_answer_chars": 1200,
+      "record_only": true,
+      "extraction_rule": "Hospital admission history: whether the records describe a previous inpatient hospital stay. Include: Admission dates, reasons and relevant hospital-course details where available. Answer Yes or No when supported; leave an absent history empty.",
+      "definition": "Hospital admission history: whether the records describe a previous inpatient hospital stay.",
+      "details_to_extract": "Admission dates, reasons and relevant hospital-course details where available. Answer Yes or No when supported; leave an absent history empty."
+    },
+    {
+      "id": "prior_icu",
+      "question": "Is a previous ICU admission documented?",
+      "type": "yes_no",
+      "section": "Hospital and ICU history",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "local_workflow"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "extraction_rule": "ICU history: whether the patient received care in an intensive care unit. Include: ICU or intensive-care admissions, dates and descriptions. General hospitalization is a separate field.",
+      "missing_action": "record_search_empty",
+      "empty_display": "No",
+      "max_answer_chars": 1200,
+      "record_only": true,
+      "definition": "ICU history: whether the patient received care in an intensive care unit.",
+      "details_to_extract": "ICU or intensive-care admissions, dates and descriptions. General hospitalization is a separate field."
+    },
+    {
+      "id": "icu_reason",
+      "question": "What reason was documented for ICU care?",
+      "type": "short_answer",
+      "section": "Hospital and ICU history",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "local_workflow"
+      ],
+      "merge_policy": "combine_distinct_documented_items",
+      "conditional_on": {
+        "question_id": "prior_icu",
+        "equals": "Yes"
+      },
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "extraction_rule": "Reason for ICU care: the illness, event or support need that led to intensive care. Include: The recorded reason, relevant dates, ventilation or other support and the subsequent course.",
+      "definition": "Reason for ICU care: the illness, event or support need that led to intensive care.",
+      "details_to_extract": "The recorded reason, relevant dates, ventilation or other support and the subsequent course."
+    },
+    {
+      "id": "procedure_status",
+      "question": "Do the available records mention any medical or surgical procedure?",
+      "type": "yes_no",
+      "section": "Hospital and ICU history",
+      "scope": "historical",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "missing_action": "record_search_empty",
+      "empty_display": "No",
+      "max_answer_chars": 1200,
+      "record_only": true,
+      "extraction_rule": "Procedure history: whether a medical or surgical procedure is described in the records. Include: Procedures, operations and interventions, using the available record evidence.",
+      "definition": "Procedure history: whether a medical or surgical procedure is described in the records.",
+      "details_to_extract": "Procedures, operations and interventions, using the available record evidence."
+    },
+    {
+      "id": "procedure_details",
+      "question": "If yes, which procedures were performed, when, and why?",
+      "type": "short_answer",
+      "section": "Hospital and ICU history",
+      "scope": "historical",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "conditional_on": {
+        "question_id": "procedure_status",
+        "equals": "Yes"
+      },
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "extraction_rule": "Procedure details: a description of the procedures the patient underwent. Include: Procedure name, indication, date, relevant findings, complications and outcome, as available.",
+      "definition": "Procedure details: a description of the procedures the patient underwent.",
+      "details_to_extract": "Procedure name, indication, date, relevant findings, complications and outcome, as available."
+    },
+    {
+      "id": "condition_history",
+      "question": "What are the key illnesses or diagnosed diseases in the records?",
+      "type": "short_answer",
+      "section": "Conditions",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "horizon"
+      ],
+      "extraction_rule": "Illness and diagnosis history: the major diseases and conditions described in the records. Include: Recorded diagnoses, relevant dates, recurrent episodes and relevant comorbid conditions.",
+      "merge_policy": "combine_distinct_documented_items",
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "definition": "Illness and diagnosis history: the major diseases and conditions described in the records.",
+      "details_to_extract": "Recorded diagnoses, relevant dates, recurrent episodes and relevant comorbid conditions."
+    },
+    {
+      "id": "allergy_status",
+      "question": "Does the patient have any documented or reported allergies?",
+      "type": "yes_no",
+      "section": "Allergies",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "horizon"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "missing_action": "record_search_empty",
+      "max_answer_chars": 1200,
+      "record_only": true,
+      "empty_display": "No",
+      "extraction_rule": "Allergy status: whether an allergy or hypersensitivity reaction is recorded. Include: A named allergy or an explicit negative allergy statement. An empty allergy section is missing information.",
+      "definition": "Allergy status: whether an allergy or hypersensitivity reaction is recorded.",
+      "details_to_extract": "A named allergy or an explicit negative allergy statement. An empty allergy section is missing information."
+    },
+    {
+      "id": "allergy_details",
+      "question": "If yes, which allergies and reactions are documented or reported?",
+      "type": "short_answer",
+      "section": "Allergies",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "historical",
+      "source_ids": [
+        "horizon"
+      ],
+      "merge_policy": "combine_distinct_documented_items",
+      "conditional_on": {
+        "question_id": "allergy_status",
+        "equals": "Yes"
+      },
+      "extraction_rule": "Allergy details: the substance causing a recorded allergic reaction and the reaction itself. Include: Drug, food or other allergen, reaction, severity, date and other available details.",
+      "missing_action": "record_search_empty",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "empty_display": "Not present in documents",
+      "definition": "Allergy details: the substance causing a recorded allergic reaction and the reaction itself.",
+      "details_to_extract": "Drug, food or other allergen, reaction, severity, date and other available details."
+    },
+    {
+      "id": "historical_medications",
+      "question": "Which medicines are listed, with their prescription or record dates?",
+      "type": "short_answer",
+      "section": "Medicines",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "horizon"
+      ],
+      "extraction_rule": "Medication history: medicines, vitamins and supplements listed in the available documents. Include: Names, prescription or record dates, strengths, doses, routes, frequencies, duration, start/stop dates and instructions wherever stated. Keep different dated regimens clear.",
+      "merge_policy": "combine_distinct_documented_items",
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 24000,
+      "record_only": true,
+      "definition": "Medication history: medicines, vitamins and supplements listed in the available documents.",
+      "details_to_extract": "Names, prescription or record dates, strengths, doses, routes, frequencies, duration, start/stop dates and instructions wherever stated. Keep different dated regimens clear."
+    },
+    {
+      "id": "current_medications",
+      "question": "What doses, routes, frequencies, durations and instructions are recorded for those medicines, with dates?",
+      "type": "short_answer",
+      "section": "Medicines",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "horizon"
+      ],
+      "missing_action": "record_search_empty",
+      "extraction_rule": "Recorded medication regimen: the detailed administration instructions appearing in prescriptions or clinical notes. Include: Medicine name, linked date, strength, dose, route, frequency, duration and instructions. Explain the recorded regimen in full; the source date provides its historical context.",
+      "max_answer_chars": 24000,
+      "merge_policy": "combine_distinct_documented_items",
+      "record_only": true,
+      "empty_display": "Not present in documents",
+      "definition": "Recorded medication regimen: the detailed administration instructions appearing in prescriptions or clinical notes.",
+      "details_to_extract": "Medicine name, linked date, strength, dose, route, frequency, duration and instructions. Explain the recorded regimen in full; the source date provides its historical context."
+    },
+    {
+      "id": "current_visit_reason",
+      "question": "What are the chief complaints?",
+      "type": "short_answer",
+      "section": "Current visit",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "rutgers"
+      ],
+      "missing_action": "record_search_empty",
+      "extraction_rule": "Chief complaints: the main symptoms or problems that brought the patient to medical care. Include: Presenting complaints from opening narratives, referral notes, admission history and prescriptions, with their dates and stated duration. A Chief Complaint heading is not needed.",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "empty_display": "Not present in documents",
+      "definition": "Chief complaints: the main symptoms or problems that brought the patient to medical care.",
+      "details_to_extract": "Presenting complaints from opening narratives, referral notes, admission history and prescriptions, with their dates and stated duration. A Chief Complaint heading is not needed."
+    },
+    {
+      "id": "present_illness",
+      "question": "When did the illness start, what treatment was given, and when did it end?",
+      "type": "short_answer",
+      "section": "Current visit",
+      "scope": "records",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "missing_action": "record_search_empty",
+      "extraction_rule": "Illness and treatment timeline: the sequence from symptom onset through investigations, treatment and outcome. Include: Describe each event with Start, End, illness/symptom, treatment and outcome. Use all available linked dates and relative times; an unknown endpoint can be labelled unknown while retaining the rest of the event.",
+      "max_answer_chars": 16000,
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "empty_display": "Not present in documents",
+      "definition": "Illness and treatment timeline: the sequence from symptom onset through investigations, treatment and outcome.",
+      "details_to_extract": "Describe each event with Start, End, illness/symptom, treatment and outcome. Use all available linked dates and relative times; an unknown endpoint can be labelled unknown while retaining the rest of the event."
+    },
+    {
+      "id": "history_description",
+      "question": "What is the patient’s medical history?",
+      "type": "short_answer",
+      "section": "History description",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "local_workflow"
+      ],
+      "extraction_rule": "Medical history narrative: an overall description of the patient’s previous health and clinical course. Include: Past illnesses, admissions, procedures, relevant treatments, recurrent episodes and outcomes. Connect the available facts into a detailed, readable history with dates where available.",
+      "merge_policy": "combine_distinct_documented_items",
+      "missing_action": "record_search_empty",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "empty_display": "Not present in documents",
+      "definition": "Medical history narrative: an overall description of the patient’s previous health and clinical course.",
+      "details_to_extract": "Past illnesses, admissions, procedures, relevant treatments, recurrent episodes and outcomes. Connect the available facts into a detailed, readable history with dates where available."
+    },
+    {
+      "id": "documented_present_illness",
+      "question": "What did the examination and tests show?",
+      "type": "short_answer",
+      "section": "Recorded encounter",
+      "scope": "records",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "extraction_rule": "Examination and investigation findings: what clinicians observed and what the tests or imaging reported. Include: Examination findings, laboratory values with units, imaging descriptions, investigations and dates. Review narrative text, tables, captions and readable images.",
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "definition": "Examination and investigation findings: what clinicians observed and what the tests or imaging reported.",
+      "details_to_extract": "Examination findings, laboratory values with units, imaging descriptions, investigations and dates. Review narrative text, tables, captions and readable images."
+    },
+    {
+      "id": "current_symptoms",
+      "question": "What symptoms were recorded, and when did each first appear?",
+      "type": "short_answer",
+      "section": "Current visit",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "rutgers"
+      ],
+      "missing_action": "record_search_empty",
+      "extraction_rule": "Recorded symptoms and first appearance: the symptoms described by the records and their earliest stated onset. Include: For each symptom describe its first appearance, first recorded date, duration and context where available. Preserve relative onset expressions; onset and first documentation are different pieces of information.",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "empty_display": "Not present in documents",
+      "definition": "Recorded symptoms and first appearance: the symptoms described by the records and their earliest stated onset.",
+      "details_to_extract": "For each symptom describe its first appearance, first recorded date, duration and context where available. Preserve relative onset expressions; onset and first documentation are different pieces of information."
+    },
+    {
+      "id": "documented_symptoms",
+      "question": "How severe were the symptoms, and what made them better or worse?",
+      "type": "short_answer",
+      "section": "Recorded encounter",
+      "scope": "records",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "missing_action": "record_search_empty",
+      "empty_display": "Not present in documents",
+      "max_answer_chars": 12000,
+      "extraction_rule": "Symptom characteristics: the nature and severity of symptoms and factors associated with them. Include: Severity, frequency, associated features, triggers, aggravating factors, relieving factors and the relevant dates or illness stage.",
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "definition": "Symptom characteristics: the nature and severity of symptoms and factors associated with them.",
+      "details_to_extract": "Severity, frequency, associated features, triggers, aggravating factors, relieving factors and the relevant dates or illness stage."
+    },
+    {
+      "id": "symptom_duration",
+      "question": "When did symptoms begin, and how long did they last?",
+      "type": "short_answer",
+      "section": "Current visit",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "rutgers"
+      ],
+      "missing_action": "record_search_empty",
+      "extraction_rule": "Symptom onset and duration: when each symptom began, how long it lasted and when it ended. Include: For each symptom give Start, End and Duration where available. Include exact relative expressions such as three days before presentation; retain partial information when an endpoint is unknown.",
+      "max_answer_chars": 12000,
+      "record_only": true,
+      "merge_policy": "combine_distinct_documented_items",
+      "empty_display": "Not present in documents",
+      "definition": "Symptom onset and duration: when each symptom began, how long it lasted and when it ended.",
+      "details_to_extract": "For each symptom give Start, End and Duration where available. Include exact relative expressions such as three days before presentation; retain partial information when an endpoint is unknown."
+    },
+    {
+      "id": "condition_status",
+      "question": "Was the patient getting better, worse, staying the same, or recovered?",
+      "type": "single_choice",
+      "section": "Current visit",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "scope": "records",
+      "source_ids": [
+        "local_workflow"
+      ],
+      "options": [
+        "Stable",
+        "Improving",
+        "Worsening",
+        "Resolved",
+        "Insufficient information to determine"
+      ],
+      "extraction_rule": "Condition at the latest recorded assessment: whether the patient was stable, improving, worsening or recovered. Include: Stable means unchanged; Improving means getting better; Worsening means getting worse; Resolved means recovered or the relevant illness ended. Use the recorded course and outcome to choose a supported status.",
+      "missing_action": "record_search_empty",
+      "max_answer_chars": 1200,
+      "empty_display": "No",
+      "option_definitions": {
+        "Stable": "The record explicitly describes no material deterioration or a stable condition.",
+        "Improving": "The record explicitly describes reduced symptoms or improved findings.",
+        "Worsening": "The record explicitly describes deteriorating symptoms or findings.",
+        "Resolved": "The record explicitly states that the relevant illness or symptoms have ended.",
+        "Insufficient information to determine": "No supported status can be established, or statements conflict."
+      },
+      "record_only": true,
+      "definition": "Condition at the latest recorded assessment: whether the patient was stable, improving, worsening or recovered.",
+      "details_to_extract": "Stable means unchanged; Improving means getting better; Worsening means getting worse; Resolved means recovered or the relevant illness ended. Use the recorded course and outcome to choose a supported status."
+    },
+    {
+      "id": "possible_diseases",
+      "question": "Which disease or condition should be considered for clinician review?",
+      "type": "single_choice",
+      "section": "Clinician review",
+      "scope": "review_only",
+      "applies_to": [
+        "existing",
+        "new"
+      ],
+      "source_ids": [
+        "ucf_hpi"
+      ],
+      "extraction_rule": "Disease-review suggestion: a tentative disease or condition that may explain the documented clinical picture. Include: Compare the records with the disease definitions and typical symptoms in disease_reference.json. Distinguish a recorded diagnosis from a possible explanation; use Insufficient information to determine when the evidence does not distinguish a reasonable choice.",
+      "auto_answer": false,
+      "options": [
+        "Coronary artery disease",
+        "Myocardial infarction",
+        "Heart failure",
+        "Atrial fibrillation",
+        "Hypertension",
+        "Cardiomyopathy",
+        "Valvular heart disease",
+        "Infective endocarditis",
+        "Asthma",
+        "Chronic obstructive pulmonary disease (COPD)",
+        "Pneumonia",
+        "Pulmonary tuberculosis",
+        "Pulmonary embolism",
+        "Interstitial lung disease",
+        "Bronchiectasis",
+        "Obstructive sleep apnea",
+        "Ischemic stroke",
+        "Hemorrhagic stroke",
+        "Epilepsy",
+        "Migraine",
+        "Parkinson disease",
+        "Alzheimer disease",
+        "Multiple sclerosis",
+        "Peripheral neuropathy",
+        "Gastroesophageal reflux disease (GERD)",
+        "Peptic ulcer disease",
+        "Crohn disease",
+        "Ulcerative colitis",
+        "Irritable bowel syndrome (IBS)",
+        "Celiac disease",
+        "Acute pancreatitis",
+        "Chronic pancreatitis",
+        "Hepatitis B",
+        "Hepatitis C",
+        "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
+        "Alcohol-associated liver disease",
+        "Liver cirrhosis",
+        "Autoimmune hepatitis",
+        "Primary biliary cholangitis",
+        "Primary sclerosing cholangitis",
+        "Acute kidney injury",
+        "Chronic kidney disease",
+        "Diabetic kidney disease",
+        "Glomerulonephritis",
+        "Nephrotic syndrome",
+        "Polycystic kidney disease",
+        "IgA nephropathy",
+        "Lupus nephritis",
+        "Type 1 diabetes mellitus",
+        "Type 2 diabetes mellitus",
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Cushing syndrome",
+        "Addison disease",
+        "Primary hyperparathyroidism",
+        "Osteoporosis",
+        "Dengue",
+        "Malaria",
+        "Typhoid fever",
+        "HIV infection",
+        "Influenza",
+        "COVID-19",
+        "Bacterial meningitis",
+        "Sepsis",
+        "Iron deficiency anemia",
+        "Vitamin B12 deficiency anemia",
+        "Folate deficiency anemia",
+        "Sickle cell disease",
+        "Thalassemia",
+        "Hemophilia",
+        "Immune thrombocytopenia",
+        "Aplastic anemia",
+        "Breast cancer",
+        "Lung cancer",
+        "Colorectal cancer",
+        "Prostate cancer",
+        "Cervical cancer",
+        "Leukemia",
+        "Lymphoma",
+        "Multiple myeloma",
+        "Rheumatoid arthritis",
+        "Systemic lupus erythematosus",
+        "Gout",
+        "Ankylosing spondylitis",
+        "Psoriatic arthritis",
+        "Sjogren syndrome",
+        "Systemic sclerosis",
+        "Polymyalgia rheumatica",
+        "Atopic dermatitis",
+        "Psoriasis",
+        "Acne vulgaris",
+        "Cellulitis",
+        "Dermatophytosis (ringworm)",
+        "Vitiligo",
+        "Scabies",
+        "Herpes zoster",
+        "Osteoarthritis",
+        "Bone fracture",
+        "Osteomyelitis",
+        "Septic arthritis",
+        "Lumbar disc herniation",
+        "Rotator cuff tear",
+        "Carpal tunnel syndrome",
+        "Scoliosis",
+        "Acute otitis media",
+        "Otitis externa",
+        "Chronic rhinosinusitis",
+        "Tonsillitis",
+        "Benign paroxysmal positional vertigo",
+        "Meniere disease",
+        "Otosclerosis",
+        "Vocal cord nodules",
+        "Cataract",
+        "Glaucoma",
+        "Diabetic retinopathy",
+        "Age-related macular degeneration",
+        "Retinal detachment",
+        "Conjunctivitis",
+        "Keratitis",
+        "Uveitis",
+        "Urinary tract infection",
+        "Pyelonephritis",
+        "Kidney stone disease",
+        "Benign prostatic hyperplasia",
+        "Prostatitis",
+        "Bladder cancer",
+        "Urethral stricture",
+        "Testicular torsion",
+        "Polycystic ovary syndrome (PCOS)",
+        "Endometriosis",
+        "Uterine fibroids",
+        "Pelvic inflammatory disease",
+        "Ovarian cyst",
+        "Ectopic pregnancy",
+        "Preeclampsia",
+        "Gestational diabetes",
+        "Bronchiolitis",
+        "Croup",
+        "Measles",
+        "Pertussis",
+        "Hand, foot and mouth disease",
+        "Kawasaki disease",
+        "Congenital heart disease",
+        "Neonatal jaundice",
+        "Major depressive disorder",
+        "Generalized anxiety disorder",
+        "Bipolar disorder",
+        "Schizophrenia",
+        "Obsessive-compulsive disorder",
+        "Post-traumatic stress disorder",
+        "Panic disorder",
+        "Alcohol use disorder",
+        "Allergic rhinitis",
+        "Food allergy",
+        "Drug allergy",
+        "Anaphylaxis",
+        "Chronic spontaneous urticaria",
+        "Hereditary angioedema",
+        "Common variable immunodeficiency",
+        "Allergic contact dermatitis",
+        "Acute appendicitis",
+        "Acute cholecystitis",
+        "Gallstone disease",
+        "Inguinal hernia",
+        "Intestinal obstruction",
+        "Diverticulitis",
+        "Anal fissure",
+        "Hemorrhoidal disease",
+        "Other / clinician assessment",
+        "Insufficient information to determine"
+      ],
+      "options_policy": "Compare record evidence with disease_reference.json definitions and typical symptoms. Fill a tentative disease suggestion only with supported evidence; otherwise select Insufficient information to determine. Allow manual clinician correction.",
+      "missing_action": "record_search_empty",
+      "max_answer_chars": 1200,
+      "department_options": {
+        "Cardiology": [
+          "Coronary artery disease",
+          "Myocardial infarction",
+          "Heart failure",
+          "Atrial fibrillation",
+          "Hypertension",
+          "Cardiomyopathy",
+          "Valvular heart disease",
+          "Infective endocarditis"
+        ],
+        "Pulmonology": [
+          "Asthma",
+          "Chronic obstructive pulmonary disease (COPD)",
+          "Pneumonia",
+          "Pulmonary tuberculosis",
+          "Pulmonary embolism",
+          "Interstitial lung disease",
+          "Bronchiectasis",
+          "Obstructive sleep apnea"
+        ],
+        "Neurology": [
+          "Ischemic stroke",
+          "Hemorrhagic stroke",
+          "Epilepsy",
+          "Migraine",
+          "Parkinson disease",
+          "Alzheimer disease",
+          "Multiple sclerosis",
+          "Peripheral neuropathy"
+        ],
+        "Gastroenterology": [
+          "Gastroesophageal reflux disease (GERD)",
+          "Peptic ulcer disease",
+          "Crohn disease",
+          "Ulcerative colitis",
+          "Irritable bowel syndrome (IBS)",
+          "Celiac disease",
+          "Acute pancreatitis",
+          "Chronic pancreatitis"
+        ],
+        "Hepatology": [
+          "Hepatitis B",
+          "Hepatitis C",
+          "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
+          "Alcohol-associated liver disease",
+          "Liver cirrhosis",
+          "Autoimmune hepatitis",
+          "Primary biliary cholangitis",
+          "Primary sclerosing cholangitis"
+        ],
+        "Nephrology": [
+          "Acute kidney injury",
+          "Chronic kidney disease",
+          "Diabetic kidney disease",
+          "Glomerulonephritis",
+          "Nephrotic syndrome",
+          "Polycystic kidney disease",
+          "IgA nephropathy",
+          "Lupus nephritis"
+        ],
+        "Endocrinology": [
+          "Type 1 diabetes mellitus",
+          "Type 2 diabetes mellitus",
+          "Hypothyroidism",
+          "Hyperthyroidism",
+          "Cushing syndrome",
+          "Addison disease",
+          "Primary hyperparathyroidism",
+          "Osteoporosis"
+        ],
+        "Infectious diseases": [
+          "Dengue",
+          "Malaria",
+          "Typhoid fever",
+          "HIV infection",
+          "Influenza",
+          "COVID-19",
+          "Bacterial meningitis",
+          "Sepsis"
+        ],
+        "Hematology": [
+          "Iron deficiency anemia",
+          "Vitamin B12 deficiency anemia",
+          "Folate deficiency anemia",
+          "Sickle cell disease",
+          "Thalassemia",
+          "Hemophilia",
+          "Immune thrombocytopenia",
+          "Aplastic anemia"
+        ],
+        "Oncology": [
+          "Breast cancer",
+          "Lung cancer",
+          "Colorectal cancer",
+          "Prostate cancer",
+          "Cervical cancer",
+          "Leukemia",
+          "Lymphoma",
+          "Multiple myeloma"
+        ],
+        "Rheumatology": [
+          "Rheumatoid arthritis",
+          "Systemic lupus erythematosus",
+          "Gout",
+          "Ankylosing spondylitis",
+          "Psoriatic arthritis",
+          "Sjogren syndrome",
+          "Systemic sclerosis",
+          "Polymyalgia rheumatica"
+        ],
+        "Dermatology": [
+          "Atopic dermatitis",
+          "Psoriasis",
+          "Acne vulgaris",
+          "Cellulitis",
+          "Dermatophytosis (ringworm)",
+          "Vitiligo",
+          "Scabies",
+          "Herpes zoster"
+        ],
+        "Orthopedics": [
+          "Osteoarthritis",
+          "Bone fracture",
+          "Osteomyelitis",
+          "Septic arthritis",
+          "Lumbar disc herniation",
+          "Rotator cuff tear",
+          "Carpal tunnel syndrome",
+          "Scoliosis"
+        ],
+        "Ear, nose and throat (ENT)": [
+          "Acute otitis media",
+          "Otitis externa",
+          "Chronic rhinosinusitis",
+          "Tonsillitis",
+          "Benign paroxysmal positional vertigo",
+          "Meniere disease",
+          "Otosclerosis",
+          "Vocal cord nodules"
+        ],
+        "Ophthalmology": [
+          "Cataract",
+          "Glaucoma",
+          "Diabetic retinopathy",
+          "Age-related macular degeneration",
+          "Retinal detachment",
+          "Conjunctivitis",
+          "Keratitis",
+          "Uveitis"
+        ],
+        "Urology": [
+          "Urinary tract infection",
+          "Pyelonephritis",
+          "Kidney stone disease",
+          "Benign prostatic hyperplasia",
+          "Prostatitis",
+          "Bladder cancer",
+          "Urethral stricture",
+          "Testicular torsion"
+        ],
+        "Obstetrics and gynecology": [
+          "Polycystic ovary syndrome (PCOS)",
+          "Endometriosis",
+          "Uterine fibroids",
+          "Pelvic inflammatory disease",
+          "Ovarian cyst",
+          "Ectopic pregnancy",
+          "Preeclampsia",
+          "Gestational diabetes"
+        ],
+        "Pediatrics": [
+          "Bronchiolitis",
+          "Croup",
+          "Measles",
+          "Pertussis",
+          "Hand, foot and mouth disease",
+          "Kawasaki disease",
+          "Congenital heart disease",
+          "Neonatal jaundice"
+        ],
+        "Psychiatry": [
+          "Major depressive disorder",
+          "Generalized anxiety disorder",
+          "Bipolar disorder",
+          "Schizophrenia",
+          "Obsessive-compulsive disorder",
+          "Post-traumatic stress disorder",
+          "Panic disorder",
+          "Alcohol use disorder"
+        ],
+        "Allergy and clinical immunology": [
+          "Allergic rhinitis",
+          "Food allergy",
+          "Drug allergy",
+          "Anaphylaxis",
+          "Chronic spontaneous urticaria",
+          "Hereditary angioedema",
+          "Common variable immunodeficiency",
+          "Allergic contact dermatitis"
+        ],
+        "General surgery": [
+          "Acute appendicitis",
+          "Acute cholecystitis",
+          "Gallstone disease",
+          "Inguinal hernia",
+          "Intestinal obstruction",
+          "Diverticulitis",
+          "Anal fissure",
+          "Hemorrhoidal disease"
+        ]
+      },
+      "catalog_version": "major-diseases-v2",
+      "record_only": true,
+      "empty_display": "No",
+      "definition": "Disease-review suggestion: a tentative disease or condition that may explain the documented clinical picture.",
+      "details_to_extract": "Compare the records with the disease definitions and typical symptoms in disease_reference.json. Distinguish a recorded diagnosis from a possible explanation; use Insufficient information to determine when the evidence does not distinguish a reasonable choice."
+    }
+  ],
+  "answer_template": {
+    "patient_id": null,
+    "patient_type": null,
+    "answers": [
+      {
+        "question_id": "documented_visit_count",
+        "question": "How many distinct dates are mentioned in the patient records?",
+        "type": "integer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "last_documented_visit",
+        "question": "What is the latest date mentioned in the patient records?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "ever_hospitalized",
+        "question": "Is a previous hospital admission documented?",
+        "type": "yes_no",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "prior_icu",
+        "question": "Is a previous ICU admission documented?",
+        "type": "yes_no",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "icu_reason",
+        "question": "What reason was documented for ICU care?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "procedure_status",
+        "question": "Do the available records mention any medical or surgical procedure?",
+        "type": "yes_no",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "procedure_details",
+        "question": "If yes, which procedures were performed, when, and why?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "condition_history",
+        "question": "What are the key illnesses or diagnosed diseases in the records?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "allergy_status",
+        "question": "Does the patient have any documented or reported allergies?",
+        "type": "yes_no",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "allergy_details",
+        "question": "If yes, which allergies and reactions are documented or reported?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "historical_medications",
+        "question": "Which medicines are listed, with their prescription or record dates?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "current_medications",
+        "question": "What doses, routes, frequencies, durations and instructions are recorded for those medicines, with dates?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "current_visit_reason",
+        "question": "What are the chief complaints?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "present_illness",
+        "question": "When did the illness start, what treatment was given, and when did it end?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "history_description",
+        "question": "What is the patient’s medical history?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "documented_present_illness",
+        "question": "What did the examination and tests show?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "current_symptoms",
+        "question": "What symptoms were recorded, and when did each first appear?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "documented_symptoms",
+        "question": "How severe were the symptoms, and what made them better or worse?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "symptom_duration",
+        "question": "When did symptoms begin, and how long did they last?",
+        "type": "short_answer",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "condition_status",
+        "question": "Was the patient getting better, worse, staying the same, or recovered?",
+        "type": "single_choice",
+        "answer": null,
+        "status": "not_documented",
+        "evidence": []
+      },
+      {
+        "question_id": "possible_diseases",
+        "question": "Which disease or condition should be considered for clinician review?",
+        "type": "single_choice",
+        "answer": null,
+        "status": "not_answered",
+        "evidence": []
+      }
+    ]
+  },
+  "selection_note": "21 record-only questions. No patient questionnaire prompts or manual response controls. Display No for empty record searches, while preserving missing-versus-explicit-negative provenance.",
+  "disease_catalog_metadata": {
+    "version": "major-diseases-v1",
+    "department_count": 21,
+    "disease_count": 168,
+    "purpose": "Representative major diseases and conditions for a clinician-review menu; not an exhaustive specialty list, prevalence ranking, or diagnostic algorithm. Department grouping is an application organization choice.",
+    "sources": [
+      {
+        "title": "NHS Conditions A to Z",
+        "url": "https://www.nhs.uk/conditions/"
+      },
+      {
+        "title": "NIDDK Health Information",
+        "url": "https://www.niddk.nih.gov/health-information"
+      }
+    ],
+    "reviewed_on": "2026-12-10"
+  },
+  "disease_reference_file": "disease_reference.json",
+  "completion_mode": "records_only",
+  "missing_information_policy": "Open-ended fields display Not present in documents when no relevant information is found. Empty yes/no and other closed fields display No. Internal missing values remain empty with records_search_empty provenance; conflicts and extraction failures remain distinct."
+}

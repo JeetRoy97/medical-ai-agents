@@ -1,0 +1,435 @@
+{
+  "departments": {
+    "General Medicine": {
+      "what_it_handles": "Initial assessment of common or unexplained symptoms in adults, such as fever, body aches, chills, fatigue, generalized weakness, or feeling unwell. Also manages common medical conditions and follow-up for patients with multiple medical conditions.",
+      "diseases": [
+        "Viral upper respiratory infection",
+        "Influenza",
+        "Acute gastroenteritis",
+        "Iron deficiency anemia",
+        "Hypertension",
+        "Type 2 diabetes mellitus"
+      ],
+      "organs_and_body_systems": [
+        "Multiple organs and body systems"
+      ]
+    },
+    "Cardiology": {
+      "what_it_handles": "Heart and circulation conditions, including rhythm problems, heart failure and valve disease.",
+      "diseases": [
+        "Coronary artery disease",
+        "Myocardial infarction",
+        "Heart failure",
+        "Atrial fibrillation",
+        "Hypertension",
+        "Cardiomyopathy",
+        "Valvular heart disease",
+        "Infective endocarditis"
+      ],
+      "organs_and_body_systems": [
+        "heart",
+        "heart valves",
+        "coronary arteries"
+      ]
+    },
+    "Pulmonology": {
+      "what_it_handles": "Lung and breathing conditions, including chronic airway disease and sleep-related breathing disorders.",
+      "diseases": [
+        "Asthma",
+        "Chronic obstructive pulmonary disease (COPD)",
+        "Pneumonia",
+        "Pulmonary tuberculosis",
+        "Pulmonary embolism",
+        "Interstitial lung disease",
+        "Bronchiectasis",
+        "Obstructive sleep apnea"
+      ],
+      "organs_and_body_systems": [
+        "lungs",
+        "bronchi",
+        "airways",
+        "pleura"
+      ]
+    },
+    "Neurology": {
+      "what_it_handles": "Disorders of movement, sensation, memory, seizures and other nervous system functions.",
+      "diseases": [
+        "Ischemic stroke",
+        "Hemorrhagic stroke",
+        "Epilepsy",
+        "Migraine",
+        "Parkinson disease",
+        "Alzheimer disease",
+        "Multiple sclerosis",
+        "Peripheral neuropathy"
+      ],
+      "organs_and_body_systems": [
+        "brain",
+        "spinal cord",
+        "peripheral nerves"
+      ]
+    },
+    "Gastroenterology": {
+      "what_it_handles": "Digestive conditions involving swallowing, reflux, bowel function and the pancreas.",
+      "diseases": [
+        "Gastroesophageal reflux disease (GERD)",
+        "Peptic ulcer disease",
+        "Crohn disease",
+        "Ulcerative colitis",
+        "Irritable bowel syndrome (IBS)",
+        "Celiac disease",
+        "Acute pancreatitis",
+        "Chronic pancreatitis"
+      ],
+      "organs_and_body_systems": [
+        "esophagus",
+        "stomach",
+        "small intestine",
+        "colon",
+        "rectum",
+        "pancreas"
+      ]
+    },
+    "Hepatology": {
+      "what_it_handles": "Liver and bile duct conditions, including hepatitis, fatty liver and cirrhosis.",
+      "diseases": [
+        "Hepatitis B",
+        "Hepatitis C",
+        "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
+        "Alcohol-associated liver disease",
+        "Liver cirrhosis",
+        "Autoimmune hepatitis",
+        "Primary biliary cholangitis",
+        "Primary sclerosing cholangitis"
+      ],
+      "organs_and_body_systems": [
+        "liver",
+        "bile ducts"
+      ]
+    },
+    "Nephrology": {
+      "what_it_handles": "Kidney function disorders, including kidney injury, chronic disease and protein loss in urine.",
+      "diseases": [
+        "Acute kidney injury",
+        "Chronic kidney disease",
+        "Diabetic kidney disease",
+        "Glomerulonephritis",
+        "Nephrotic syndrome",
+        "Polycystic kidney disease",
+        "IgA nephropathy",
+        "Lupus nephritis"
+      ],
+      "organs_and_body_systems": [
+        "kidneys",
+        "glomeruli"
+      ]
+    },
+    "Endocrinology": {
+      "what_it_handles": "Hormone and metabolic disorders, including diabetes, thyroid disease and metabolic bone disease.",
+      "diseases": [
+        "Type 1 diabetes mellitus",
+        "Type 2 diabetes mellitus",
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Cushing syndrome",
+        "Addison disease",
+        "Primary hyperparathyroidism",
+        "Osteoporosis"
+      ],
+      "organs_and_body_systems": [
+        "endocrine pancreas",
+        "thyroid",
+        "parathyroid glands",
+        "adrenal glands",
+        "bone"
+      ]
+    },
+    "Infectious diseases": {
+      "what_it_handles": "Evaluation and management of infections, including complex infections and travel-related illness.",
+      "diseases": [
+        "Dengue",
+        "Malaria",
+        "Typhoid fever",
+        "HIV infection",
+        "Influenza",
+        "COVID-19",
+        "Bacterial meningitis",
+        "Sepsis"
+      ],
+      "organs_and_body_systems": [
+        "immune system",
+        "multiple organs, depending on the infection"
+      ]
+    },
+    "Hematology": {
+      "what_it_handles": "Blood and bone marrow conditions, including anemia, bleeding disorders and blood cell abnormalities.",
+      "diseases": [
+        "Iron deficiency anemia",
+        "Vitamin B12 deficiency anemia",
+        "Folate deficiency anemia",
+        "Sickle cell disease",
+        "Thalassemia",
+        "Hemophilia",
+        "Immune thrombocytopenia",
+        "Aplastic anemia"
+      ],
+      "organs_and_body_systems": [
+        "blood",
+        "bone marrow",
+        "spleen"
+      ]
+    },
+    "Oncology": {
+      "what_it_handles": "Evaluation and treatment of cancers and their effects across different organs.",
+      "diseases": [
+        "Breast cancer",
+        "Lung cancer",
+        "Colorectal cancer",
+        "Prostate cancer",
+        "Cervical cancer",
+        "Leukemia",
+        "Lymphoma",
+        "Multiple myeloma"
+      ],
+      "organs_and_body_systems": [
+        "multiple organs, depending on the cancer",
+        "lymphatic system",
+        "blood and bone marrow"
+      ]
+    },
+    "Rheumatology": {
+      "what_it_handles": "Inflammatory joint disease and systemic autoimmune disorders.",
+      "diseases": [
+        "Rheumatoid arthritis",
+        "Systemic lupus erythematosus",
+        "Gout",
+        "Ankylosing spondylitis",
+        "Psoriatic arthritis",
+        "Sjogren syndrome",
+        "Systemic sclerosis",
+        "Polymyalgia rheumatica"
+      ],
+      "organs_and_body_systems": [
+        "joints",
+        "connective tissue",
+        "muscles",
+        "immune system"
+      ]
+    },
+    "Dermatology": {
+      "what_it_handles": "Skin, hair and nail conditions, including rashes, acne and skin infections.",
+      "diseases": [
+        "Atopic dermatitis",
+        "Psoriasis",
+        "Acne vulgaris",
+        "Cellulitis",
+        "Dermatophytosis (ringworm)",
+        "Vitiligo",
+        "Scabies",
+        "Herpes zoster"
+      ],
+      "organs_and_body_systems": [
+        "skin",
+        "hair",
+        "nails"
+      ]
+    },
+    "Orthopedics": {
+      "what_it_handles": "Bone and joint injuries, wear-related joint problems, and disorders of tendons and ligaments.",
+      "diseases": [
+        "Osteoarthritis",
+        "Bone fracture",
+        "Osteomyelitis",
+        "Septic arthritis",
+        "Lumbar disc herniation",
+        "Rotator cuff tear",
+        "Carpal tunnel syndrome",
+        "Scoliosis"
+      ],
+      "organs_and_body_systems": [
+        "bones",
+        "joints",
+        "tendons",
+        "ligaments",
+        "spine"
+      ]
+    },
+    "Ear, nose and throat (ENT)": {
+      "what_it_handles": "Hearing, nasal, sinus, throat and voice conditions.",
+      "diseases": [
+        "Acute otitis media",
+        "Otitis externa",
+        "Chronic rhinosinusitis",
+        "Tonsillitis",
+        "Benign paroxysmal positional vertigo",
+        "Meniere disease",
+        "Otosclerosis",
+        "Vocal cord nodules"
+      ],
+      "organs_and_body_systems": [
+        "ears",
+        "nose",
+        "sinuses",
+        "throat",
+        "larynx"
+      ]
+    },
+    "Ophthalmology": {
+      "what_it_handles": "Vision and eye disorders, including conditions of the lens, retina and optic nerve.",
+      "diseases": [
+        "Cataract",
+        "Glaucoma",
+        "Diabetic retinopathy",
+        "Age-related macular degeneration",
+        "Retinal detachment",
+        "Conjunctivitis",
+        "Keratitis",
+        "Uveitis"
+      ],
+      "organs_and_body_systems": [
+        "eyes",
+        "cornea",
+        "lens",
+        "retina",
+        "optic nerve"
+      ]
+    },
+    "Urology": {
+      "what_it_handles": "Urinary tract and male reproductive conditions, including stones, difficulty passing urine and prostate problems.",
+      "diseases": [
+        "Urinary tract infection",
+        "Pyelonephritis",
+        "Kidney stone disease",
+        "Benign prostatic hyperplasia",
+        "Prostatitis",
+        "Bladder cancer",
+        "Urethral stricture",
+        "Testicular torsion"
+      ],
+      "organs_and_body_systems": [
+        "kidneys",
+        "ureters",
+        "bladder",
+        "urethra",
+        "prostate",
+        "testes"
+      ]
+    },
+    "Obstetrics and gynecology": {
+      "what_it_handles": "Pregnancy care and conditions involving menstruation, fertility and the female reproductive system.",
+      "diseases": [
+        "Polycystic ovary syndrome (PCOS)",
+        "Endometriosis",
+        "Uterine fibroids",
+        "Pelvic inflammatory disease",
+        "Ovarian cyst",
+        "Ectopic pregnancy",
+        "Preeclampsia",
+        "Gestational diabetes"
+      ],
+      "organs_and_body_systems": [
+        "uterus",
+        "ovaries",
+        "fallopian tubes",
+        "cervix",
+        "vagina",
+        "placenta"
+      ]
+    },
+    "Pediatrics": {
+      "what_it_handles": "General health, development and illnesses of infants, children and adolescents.",
+      "diseases": [
+        "Bronchiolitis",
+        "Croup",
+        "Measles",
+        "Pertussis",
+        "Hand, foot and mouth disease",
+        "Kawasaki disease",
+        "Congenital heart disease",
+        "Neonatal jaundice"
+      ],
+      "organs_and_body_systems": [
+        "multiple organs and body systems"
+      ]
+    },
+    "Psychiatry": {
+      "what_it_handles": "Mental health conditions affecting mood, anxiety, behavior, thought and substance use.",
+      "diseases": [
+        "Major depressive disorder",
+        "Generalized anxiety disorder",
+        "Bipolar disorder",
+        "Schizophrenia",
+        "Obsessive-compulsive disorder",
+        "Post-traumatic stress disorder",
+        "Panic disorder",
+        "Alcohol use disorder"
+      ],
+      "organs_and_body_systems": [
+        "brain and mental health"
+      ]
+    },
+    "Allergy and clinical immunology": {
+      "what_it_handles": "Allergic and immune conditions affecting breathing, skin and other body systems.",
+      "diseases": [
+        "Allergic rhinitis",
+        "Food allergy",
+        "Drug allergy",
+        "Anaphylaxis",
+        "Chronic spontaneous urticaria",
+        "Hereditary angioedema",
+        "Common variable immunodeficiency",
+        "Allergic contact dermatitis"
+      ],
+      "organs_and_body_systems": [
+        "immune system",
+        "airways",
+        "skin"
+      ]
+    },
+    "General surgery": {
+      "what_it_handles": "Surgical evaluation of abdominal conditions, hernias and selected anorectal problems.",
+      "diseases": [
+        "Acute appendicitis",
+        "Acute cholecystitis",
+        "Gallstone disease",
+        "Inguinal hernia",
+        "Intestinal obstruction",
+        "Diverticulitis",
+        "Anal fissure",
+        "Hemorrhoidal disease"
+      ],
+      "organs_and_body_systems": [
+        "abdominal wall",
+        "appendix",
+        "gallbladder",
+        "intestines",
+        "rectum",
+        "anus"
+      ]
+    }
+  },
+  "urgent_review_phrases": [
+    "chest pain",
+    "chest pressure",
+    "chest tightness",
+    "shortness of breath",
+    "difficulty breathing",
+    "cannot breathe",
+    "can t breathe",
+    "gasping",
+    "choking",
+    "face drooping",
+    "one sided weakness",
+    "slurred speech",
+    "sudden vision loss",
+    "severe bleeding",
+    "heavy bleeding",
+    "unconscious",
+    "severe abdominal pain",
+    "suicidal",
+    "suicide",
+    "throat swelling",
+    "vomiting blood",
+    "coughing up blood"
+  ]
+}

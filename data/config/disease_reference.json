@@ -1,0 +1,1936 @@
+{
+  "version": "disease-reference-v1",
+  "review_status": "Authored concise reference summaries; not individually clinician validated.",
+  "sources": [
+    {
+      "title": "NHS Conditions A to Z",
+      "url": "https://www.nhs.uk/conditions/"
+    },
+    {
+      "title": "NHS Symptoms A to Z",
+      "url": "https://www.nhs.uk/symptoms/"
+    },
+    {
+      "title": "NIDDK Health Information",
+      "url": "https://www.niddk.nih.gov/health-information"
+    }
+  ],
+  "usage": "Definitions and typical symptoms guide tentative record-based review only. Similar symptoms across diseases require an insufficient-information result rather than a forced diagnosis.",
+  "diseases": [
+    {
+      "name": "Coronary artery disease",
+      "department": "Cardiology",
+      "definition": "Reduced coronary blood flow from atherosclerotic plaque.",
+      "typical_symptoms": [
+        "Exertional chest pressure",
+        "breathlessness",
+        "sometimes no symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Myocardial infarction",
+      "department": "Cardiology",
+      "definition": "Heart muscle injury from prolonged loss of coronary blood supply.",
+      "typical_symptoms": [
+        "Chest pressure",
+        "sweating",
+        "nausea",
+        "breathlessness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Heart failure",
+      "department": "Cardiology",
+      "definition": "Impaired cardiac filling or pumping with inadequate circulatory function.",
+      "typical_symptoms": [
+        "Breathlessness",
+        "orthopnea",
+        "leg swelling",
+        "fatigue"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Atrial fibrillation",
+      "department": "Cardiology",
+      "definition": "An irregular atrial rhythm that can impair circulation.",
+      "typical_symptoms": [
+        "Palpitations",
+        "fatigue",
+        "breathlessness",
+        "sometimes no symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hypertension",
+      "department": "Cardiology",
+      "definition": "Persistently elevated systemic arterial blood pressure.",
+      "typical_symptoms": [
+        "Usually asymptomatic",
+        "symptoms alone cannot establish it"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Cardiomyopathy",
+      "department": "Cardiology",
+      "definition": "Disease of heart muscle affecting its structure or function.",
+      "typical_symptoms": [
+        "Breathlessness",
+        "fatigue",
+        "edema",
+        "palpitations"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Valvular heart disease",
+      "department": "Cardiology",
+      "definition": "Structural or functional abnormality of a heart valve.",
+      "typical_symptoms": [
+        "Exertional breathlessness",
+        "chest discomfort",
+        "syncope",
+        "edema"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Infective endocarditis",
+      "department": "Cardiology",
+      "definition": "Infection of the endocardial surface, often a heart valve.",
+      "typical_symptoms": [
+        "Fever",
+        "fatigue",
+        "embolic features",
+        "new or changing murmur"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Asthma",
+      "department": "Pulmonology",
+      "definition": "Variable airway inflammation and narrowing.",
+      "typical_symptoms": [
+        "Episodic wheezing",
+        "cough",
+        "chest tightness",
+        "breathlessness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Chronic obstructive pulmonary disease (COPD)",
+      "department": "Pulmonology",
+      "definition": "Persistent airflow obstruction, often related to inhaled exposures.",
+      "typical_symptoms": [
+        "Chronic cough",
+        "sputum",
+        "progressive exertional breathlessness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pneumonia",
+      "department": "Pulmonology",
+      "definition": "Infection of lung tissue.",
+      "typical_symptoms": [
+        "Cough",
+        "fever",
+        "breathlessness",
+        "pleuritic chest pain"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pulmonary tuberculosis",
+      "department": "Pulmonology",
+      "definition": "Lung infection caused by Mycobacterium tuberculosis.",
+      "typical_symptoms": [
+        "Persistent cough",
+        "weight loss",
+        "night sweats",
+        "hemoptysis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pulmonary embolism",
+      "department": "Pulmonology",
+      "definition": "Obstruction of pulmonary arteries, usually by a blood clot.",
+      "typical_symptoms": [
+        "Sudden breathlessness",
+        "pleuritic chest pain",
+        "tachycardia",
+        "syncope"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Interstitial lung disease",
+      "department": "Pulmonology",
+      "definition": "A group of disorders affecting lung interstitium, sometimes with fibrosis.",
+      "typical_symptoms": [
+        "Progressive exertional breathlessness",
+        "dry cough"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bronchiectasis",
+      "department": "Pulmonology",
+      "definition": "Permanent abnormal widening of bronchi with impaired mucus clearance.",
+      "typical_symptoms": [
+        "Persistent productive cough",
+        "recurrent chest infections",
+        "hemoptysis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Obstructive sleep apnea",
+      "department": "Pulmonology",
+      "definition": "Repeated upper-airway obstruction during sleep.",
+      "typical_symptoms": [
+        "Loud snoring",
+        "witnessed breathing pauses",
+        "daytime sleepiness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Ischemic stroke",
+      "department": "Neurology",
+      "definition": "Acute brain injury from interrupted arterial blood supply.",
+      "typical_symptoms": [
+        "Sudden unilateral weakness",
+        "facial droop",
+        "speech or visual disturbance"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hemorrhagic stroke",
+      "department": "Neurology",
+      "definition": "Brain injury from intracranial bleeding.",
+      "typical_symptoms": [
+        "Sudden focal deficits",
+        "severe headache",
+        "reduced consciousness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Epilepsy",
+      "department": "Neurology",
+      "definition": "An enduring predisposition to recurrent unprovoked seizures.",
+      "typical_symptoms": [
+        "Recurrent seizures",
+        "altered awareness",
+        "stereotyped episodes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Migraine",
+      "department": "Neurology",
+      "definition": "A recurrent neurological headache disorder, sometimes with aura.",
+      "typical_symptoms": [
+        "Episodic headache",
+        "nausea",
+        "light or sound sensitivity"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Parkinson disease",
+      "department": "Neurology",
+      "definition": "A progressive neurodegenerative movement disorder.",
+      "typical_symptoms": [
+        "Bradykinesia",
+        "rigidity",
+        "resting tremor",
+        "gait impairment"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Alzheimer disease",
+      "department": "Neurology",
+      "definition": "A progressive neurodegenerative disorder affecting cognition.",
+      "typical_symptoms": [
+        "Progressive memory loss",
+        "disorientation",
+        "impaired daily functioning"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Multiple sclerosis",
+      "department": "Neurology",
+      "definition": "An immune-mediated demyelinating disease of the central nervous system.",
+      "typical_symptoms": [
+        "Visual disturbance",
+        "sensory changes",
+        "weakness",
+        "relapsing neurological deficits"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Peripheral neuropathy",
+      "department": "Neurology",
+      "definition": "Damage to peripheral nerves.",
+      "typical_symptoms": [
+        "Distal numbness",
+        "tingling",
+        "burning pain",
+        "weakness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Gastroesophageal reflux disease (GERD)",
+      "department": "Gastroenterology",
+      "definition": "Troublesome reflux of gastric contents into the esophagus.",
+      "typical_symptoms": [
+        "Heartburn",
+        "regurgitation",
+        "sometimes cough"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Peptic ulcer disease",
+      "department": "Gastroenterology",
+      "definition": "Ulceration in the stomach or proximal duodenum.",
+      "typical_symptoms": [
+        "Epigastric pain",
+        "nausea",
+        "gastrointestinal bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Crohn disease",
+      "department": "Gastroenterology",
+      "definition": "Chronic inflammatory bowel disease that can affect any gastrointestinal segment.",
+      "typical_symptoms": [
+        "Diarrhea",
+        "abdominal pain",
+        "weight loss",
+        "perianal disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Ulcerative colitis",
+      "department": "Gastroenterology",
+      "definition": "Chronic inflammation of the colonic mucosa.",
+      "typical_symptoms": [
+        "Bloody diarrhea",
+        "urgency",
+        "abdominal cramping"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Irritable bowel syndrome (IBS)",
+      "department": "Gastroenterology",
+      "definition": "A disorder of gut-brain interaction with abdominal pain and altered bowel habits.",
+      "typical_symptoms": [
+        "Recurrent abdominal pain",
+        "constipation or diarrhea",
+        "bloating"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Celiac disease",
+      "department": "Gastroenterology",
+      "definition": "Immune-mediated small-bowel injury triggered by gluten.",
+      "typical_symptoms": [
+        "Diarrhea",
+        "bloating",
+        "weight loss",
+        "iron deficiency"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acute pancreatitis",
+      "department": "Gastroenterology",
+      "definition": "Acute inflammation of the pancreas.",
+      "typical_symptoms": [
+        "Severe epigastric pain radiating to the back",
+        "vomiting"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Chronic pancreatitis",
+      "department": "Gastroenterology",
+      "definition": "Chronic pancreatic inflammation with irreversible structural damage.",
+      "typical_symptoms": [
+        "Recurrent abdominal pain",
+        "steatorrhea",
+        "weight loss",
+        "diabetes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hepatitis B",
+      "department": "Hepatology",
+      "definition": "Liver infection caused by hepatitis B virus.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "fatigue",
+        "nausea",
+        "jaundice"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hepatitis C",
+      "department": "Hepatology",
+      "definition": "Liver infection caused by hepatitis C virus.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "fatigue",
+        "later signs of liver disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
+      "department": "Hepatology",
+      "definition": "Hepatic steatosis associated with cardiometabolic risk factors.",
+      "typical_symptoms": [
+        "Usually asymptomatic",
+        "sometimes fatigue or right upper abdominal discomfort"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Alcohol-associated liver disease",
+      "department": "Hepatology",
+      "definition": "Liver injury associated with alcohol exposure.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "jaundice",
+        "abdominal swelling in advanced disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Liver cirrhosis",
+      "department": "Hepatology",
+      "definition": "Advanced hepatic fibrosis with architectural distortion.",
+      "typical_symptoms": [
+        "Fatigue",
+        "jaundice",
+        "ascites",
+        "edema",
+        "confusion"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Autoimmune hepatitis",
+      "department": "Hepatology",
+      "definition": "Immune-mediated inflammation of the liver.",
+      "typical_symptoms": [
+        "Fatigue",
+        "abdominal discomfort",
+        "jaundice",
+        "sometimes asymptomatic"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Primary biliary cholangitis",
+      "department": "Hepatology",
+      "definition": "Autoimmune injury to small intrahepatic bile ducts.",
+      "typical_symptoms": [
+        "Itching",
+        "fatigue",
+        "later jaundice"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Primary sclerosing cholangitis",
+      "department": "Hepatology",
+      "definition": "Chronic inflammatory narrowing and fibrosis of bile ducts.",
+      "typical_symptoms": [
+        "Itching",
+        "fatigue",
+        "jaundice",
+        "recurrent cholangitis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acute kidney injury",
+      "department": "Nephrology",
+      "definition": "An abrupt decline in kidney function.",
+      "typical_symptoms": [
+        "Often detected by tests",
+        "reduced urine output",
+        "edema",
+        "nausea"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Chronic kidney disease",
+      "department": "Nephrology",
+      "definition": "Persistent abnormalities of kidney structure or function.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "fatigue",
+        "edema",
+        "pruritus in advanced disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Diabetic kidney disease",
+      "department": "Nephrology",
+      "definition": "Kidney damage attributable to diabetes.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "albuminuria",
+        "edema in advanced disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Glomerulonephritis",
+      "department": "Nephrology",
+      "definition": "Inflammatory injury involving renal glomeruli.",
+      "typical_symptoms": [
+        "Hematuria",
+        "proteinuria",
+        "edema",
+        "hypertension"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Nephrotic syndrome",
+      "department": "Nephrology",
+      "definition": "Heavy urinary protein loss with hypoalbuminemia and edema.",
+      "typical_symptoms": [
+        "Generalized edema",
+        "foamy urine"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Polycystic kidney disease",
+      "department": "Nephrology",
+      "definition": "An inherited disorder with multiple renal cysts.",
+      "typical_symptoms": [
+        "Hypertension",
+        "flank pain",
+        "hematuria",
+        "sometimes asymptomatic"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "IgA nephropathy",
+      "department": "Nephrology",
+      "definition": "Glomerular disease with IgA deposition.",
+      "typical_symptoms": [
+        "Hematuria",
+        "proteinuria",
+        "sometimes hypertension"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Lupus nephritis",
+      "department": "Nephrology",
+      "definition": "Kidney inflammation caused by systemic lupus erythematosus.",
+      "typical_symptoms": [
+        "Proteinuria",
+        "hematuria",
+        "edema",
+        "hypertension"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Type 1 diabetes mellitus",
+      "department": "Endocrinology",
+      "definition": "Autoimmune pancreatic beta-cell loss producing insulin deficiency.",
+      "typical_symptoms": [
+        "Polyuria",
+        "thirst",
+        "weight loss",
+        "fatigue",
+        "possible ketoacidosis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "department": "Endocrinology",
+      "definition": "Hyperglycemia caused by insulin resistance and progressive beta-cell dysfunction.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "polyuria",
+        "thirst",
+        "blurred vision",
+        "recurrent infections"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hypothyroidism",
+      "department": "Endocrinology",
+      "definition": "Insufficient thyroid hormone production.",
+      "typical_symptoms": [
+        "Fatigue",
+        "cold intolerance",
+        "constipation",
+        "weight gain"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hyperthyroidism",
+      "department": "Endocrinology",
+      "definition": "Excess production of thyroid hormone.",
+      "typical_symptoms": [
+        "Weight loss",
+        "heat intolerance",
+        "palpitations",
+        "tremor"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Cushing syndrome",
+      "department": "Endocrinology",
+      "definition": "Clinical effects of sustained glucocorticoid excess.",
+      "typical_symptoms": [
+        "Central weight gain",
+        "easy bruising",
+        "purple striae",
+        "proximal weakness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Addison disease",
+      "department": "Endocrinology",
+      "definition": "Primary adrenal insufficiency.",
+      "typical_symptoms": [
+        "Fatigue",
+        "weight loss",
+        "hypotension",
+        "hyperpigmentation"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Primary hyperparathyroidism",
+      "department": "Endocrinology",
+      "definition": "Excess parathyroid hormone secretion from parathyroid disease.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "kidney stones",
+        "bone pain",
+        "constipation"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Osteoporosis",
+      "department": "Endocrinology",
+      "definition": "Reduced bone strength predisposing to fragility fractures.",
+      "typical_symptoms": [
+        "Usually asymptomatic until fracture",
+        "height loss or back pain after vertebral fracture"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Dengue",
+      "department": "Infectious diseases",
+      "definition": "Mosquito-borne infection caused by dengue virus.",
+      "typical_symptoms": [
+        "Fever",
+        "myalgia",
+        "retro-orbital pain",
+        "rash",
+        "possible bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Malaria",
+      "department": "Infectious diseases",
+      "definition": "Parasitic infection caused by Plasmodium species.",
+      "typical_symptoms": [
+        "Fever",
+        "chills",
+        "sweating",
+        "headache",
+        "anemia"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Typhoid fever",
+      "department": "Infectious diseases",
+      "definition": "Systemic infection caused by Salmonella Typhi.",
+      "typical_symptoms": [
+        "Prolonged fever",
+        "abdominal discomfort",
+        "diarrhea or constipation"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "HIV infection",
+      "department": "Infectious diseases",
+      "definition": "Infection with human immunodeficiency virus affecting immune function.",
+      "typical_symptoms": [
+        "May be asymptomatic",
+        "acute febrile illness",
+        "later recurrent infections or weight loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Influenza",
+      "department": "Infectious diseases",
+      "definition": "An acute respiratory infection caused by influenza viruses.",
+      "typical_symptoms": [
+        "Abrupt fever",
+        "myalgia",
+        "cough",
+        "fatigue"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "COVID-19",
+      "department": "Infectious diseases",
+      "definition": "Infection caused by SARS-CoV-2.",
+      "typical_symptoms": [
+        "Fever",
+        "cough",
+        "sore throat",
+        "fatigue",
+        "possible breathlessness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bacterial meningitis",
+      "department": "Infectious diseases",
+      "definition": "Bacterial infection of the meninges.",
+      "typical_symptoms": [
+        "Fever",
+        "headache",
+        "neck stiffness",
+        "altered mental status"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Sepsis",
+      "department": "Infectious diseases",
+      "definition": "Life-threatening organ dysfunction caused by a dysregulated response to infection.",
+      "typical_symptoms": [
+        "Suspected infection with organ dysfunction",
+        "altered mentation",
+        "tachypnea",
+        "hypotension"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Iron deficiency anemia",
+      "department": "Hematology",
+      "definition": "Reduced hemoglobin due to inadequate available iron.",
+      "typical_symptoms": [
+        "Fatigue",
+        "pallor",
+        "exertional breathlessness",
+        "pica"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Vitamin B12 deficiency anemia",
+      "department": "Hematology",
+      "definition": "Anemia caused by inadequate vitamin B12.",
+      "typical_symptoms": [
+        "Fatigue",
+        "pallor",
+        "glossitis",
+        "possible numbness or gait disturbance"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Folate deficiency anemia",
+      "department": "Hematology",
+      "definition": "Anemia caused by inadequate folate.",
+      "typical_symptoms": [
+        "Fatigue",
+        "pallor",
+        "glossitis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Sickle cell disease",
+      "department": "Hematology",
+      "definition": "An inherited hemoglobin disorder causing hemolysis and vaso-occlusion.",
+      "typical_symptoms": [
+        "Pain crises",
+        "anemia",
+        "jaundice",
+        "recurrent infections"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Thalassemia",
+      "department": "Hematology",
+      "definition": "Inherited impairment of globin-chain production.",
+      "typical_symptoms": [
+        "Anemia",
+        "pallor",
+        "fatigue",
+        "possible splenomegaly"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hemophilia",
+      "department": "Hematology",
+      "definition": "An inherited coagulation-factor deficiency.",
+      "typical_symptoms": [
+        "Prolonged bleeding",
+        "hemarthroses",
+        "deep tissue bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Immune thrombocytopenia",
+      "department": "Hematology",
+      "definition": "Immune-mediated platelet destruction with thrombocytopenia.",
+      "typical_symptoms": [
+        "Petechiae",
+        "easy bruising",
+        "mucosal bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Aplastic anemia",
+      "department": "Hematology",
+      "definition": "Bone marrow failure with reduced production of blood cells.",
+      "typical_symptoms": [
+        "Fatigue",
+        "recurrent infections",
+        "bruising or bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Breast cancer",
+      "department": "Oncology",
+      "definition": "Malignancy originating in breast tissue.",
+      "typical_symptoms": [
+        "Breast lump",
+        "nipple or skin changes",
+        "sometimes screen-detected"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Lung cancer",
+      "department": "Oncology",
+      "definition": "Malignancy originating in lung tissue.",
+      "typical_symptoms": [
+        "Persistent cough",
+        "hemoptysis",
+        "weight loss",
+        "chest pain"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Colorectal cancer",
+      "department": "Oncology",
+      "definition": "Malignancy originating in the colon or rectum.",
+      "typical_symptoms": [
+        "Altered bowel habit",
+        "rectal bleeding",
+        "anemia",
+        "weight loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Prostate cancer",
+      "department": "Oncology",
+      "definition": "Malignancy originating in the prostate.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "urinary symptoms or bone pain in advanced disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Cervical cancer",
+      "department": "Oncology",
+      "definition": "Malignancy originating in the uterine cervix.",
+      "typical_symptoms": [
+        "Postcoital or abnormal vaginal bleeding",
+        "abnormal discharge"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Leukemia",
+      "department": "Oncology",
+      "definition": "Malignant proliferation of hematopoietic cells.",
+      "typical_symptoms": [
+        "Fatigue",
+        "infections",
+        "bruising",
+        "bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Lymphoma",
+      "department": "Oncology",
+      "definition": "Malignancy of lymphoid cells.",
+      "typical_symptoms": [
+        "Persistent lymphadenopathy",
+        "fever",
+        "night sweats",
+        "weight loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Multiple myeloma",
+      "department": "Oncology",
+      "definition": "A plasma-cell malignancy involving the bone marrow.",
+      "typical_symptoms": [
+        "Bone pain",
+        "anemia",
+        "renal impairment",
+        "recurrent infections"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Rheumatoid arthritis",
+      "department": "Rheumatology",
+      "definition": "Chronic autoimmune inflammatory polyarthritis.",
+      "typical_symptoms": [
+        "Symmetric joint swelling",
+        "prolonged morning stiffness",
+        "fatigue"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Systemic lupus erythematosus",
+      "department": "Rheumatology",
+      "definition": "A multisystem autoimmune connective-tissue disease.",
+      "typical_symptoms": [
+        "Arthralgia",
+        "photosensitive rash",
+        "oral ulcers",
+        "variable organ involvement"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Gout",
+      "department": "Rheumatology",
+      "definition": "Inflammatory arthritis caused by monosodium urate crystals.",
+      "typical_symptoms": [
+        "Acute painful red swollen joint",
+        "recurrent attacks"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Ankylosing spondylitis",
+      "department": "Rheumatology",
+      "definition": "Inflammatory axial arthritis with sacroiliac involvement.",
+      "typical_symptoms": [
+        "Inflammatory back pain",
+        "morning stiffness",
+        "reduced spinal mobility"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Psoriatic arthritis",
+      "department": "Rheumatology",
+      "definition": "Inflammatory arthritis associated with psoriasis.",
+      "typical_symptoms": [
+        "Joint swelling",
+        "dactylitis",
+        "enthesitis",
+        "nail changes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Sjogren syndrome",
+      "department": "Rheumatology",
+      "definition": "Autoimmune disease affecting exocrine glands and sometimes other organs.",
+      "typical_symptoms": [
+        "Dry eyes",
+        "dry mouth",
+        "fatigue",
+        "arthralgia"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Systemic sclerosis",
+      "department": "Rheumatology",
+      "definition": "Autoimmune disease with vascular dysfunction and tissue fibrosis.",
+      "typical_symptoms": [
+        "Raynaud phenomenon",
+        "skin thickening",
+        "reflux",
+        "possible dyspnea"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Polymyalgia rheumatica",
+      "department": "Rheumatology",
+      "definition": "Inflammatory disorder causing proximal pain and stiffness in older adults.",
+      "typical_symptoms": [
+        "Bilateral shoulder or hip girdle pain",
+        "morning stiffness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Atopic dermatitis",
+      "department": "Dermatology",
+      "definition": "Chronic relapsing inflammatory skin disease.",
+      "typical_symptoms": [
+        "Itchy dry eczematous skin",
+        "recurrent flares"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Psoriasis",
+      "department": "Dermatology",
+      "definition": "Immune-mediated inflammatory skin disease.",
+      "typical_symptoms": [
+        "Well-demarcated scaly plaques",
+        "possible nail involvement"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acne vulgaris",
+      "department": "Dermatology",
+      "definition": "Inflammation and obstruction of pilosebaceous units.",
+      "typical_symptoms": [
+        "Comedones",
+        "papules",
+        "pustules",
+        "sometimes nodules"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Cellulitis",
+      "department": "Dermatology",
+      "definition": "Bacterial infection of the dermis and subcutaneous tissue.",
+      "typical_symptoms": [
+        "Localized warmth",
+        "redness",
+        "tenderness",
+        "swelling",
+        "possible fever"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Dermatophytosis (ringworm)",
+      "department": "Dermatology",
+      "definition": "Superficial fungal infection of keratinized tissue.",
+      "typical_symptoms": [
+        "Scaly itchy skin lesions",
+        "sometimes an annular border"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Vitiligo",
+      "department": "Dermatology",
+      "definition": "Loss of melanocytes causing depigmented skin patches.",
+      "typical_symptoms": [
+        "Well-demarcated white patches",
+        "usually no pain"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Scabies",
+      "department": "Dermatology",
+      "definition": "Infestation with the mite Sarcoptes scabiei.",
+      "typical_symptoms": [
+        "Intense nocturnal itching",
+        "burrows",
+        "affected close contacts"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Herpes zoster",
+      "department": "Dermatology",
+      "definition": "Reactivation of varicella-zoster virus.",
+      "typical_symptoms": [
+        "Painful unilateral dermatomal vesicular rash"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Osteoarthritis",
+      "department": "Orthopedics",
+      "definition": "Degenerative disease of synovial joints.",
+      "typical_symptoms": [
+        "Activity-related joint pain",
+        "brief stiffness",
+        "reduced movement"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bone fracture",
+      "department": "Orthopedics",
+      "definition": "A break in bone continuity.",
+      "typical_symptoms": [
+        "Pain after injury",
+        "swelling",
+        "deformity",
+        "impaired function"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Osteomyelitis",
+      "department": "Orthopedics",
+      "definition": "Infection of bone.",
+      "typical_symptoms": [
+        "Localized bone pain",
+        "fever",
+        "swelling",
+        "sometimes a draining sinus"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Septic arthritis",
+      "department": "Orthopedics",
+      "definition": "Infection within a joint.",
+      "typical_symptoms": [
+        "Acute painful swollen joint",
+        "limited movement",
+        "possible fever"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Lumbar disc herniation",
+      "department": "Orthopedics",
+      "definition": "Displacement of lumbar disc material that may compress a nerve root.",
+      "typical_symptoms": [
+        "Back pain",
+        "radiating leg pain",
+        "sensory changes",
+        "weakness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Rotator cuff tear",
+      "department": "Orthopedics",
+      "definition": "A partial or complete tear of shoulder rotator cuff tendons.",
+      "typical_symptoms": [
+        "Shoulder pain",
+        "weakness",
+        "difficulty lifting the arm"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Carpal tunnel syndrome",
+      "department": "Orthopedics",
+      "definition": "Compression of the median nerve at the wrist.",
+      "typical_symptoms": [
+        "Thumb and radial finger tingling",
+        "nocturnal numbness",
+        "hand weakness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Scoliosis",
+      "department": "Orthopedics",
+      "definition": "Abnormal lateral spinal curvature with rotation.",
+      "typical_symptoms": [
+        "Uneven shoulders or waist",
+        "sometimes back discomfort"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acute otitis media",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Acute infection and inflammation of the middle ear.",
+      "typical_symptoms": [
+        "Ear pain",
+        "fever",
+        "reduced hearing"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Otitis externa",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Inflammation or infection of the external ear canal.",
+      "typical_symptoms": [
+        "Ear pain",
+        "itch",
+        "discharge",
+        "tragal tenderness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Chronic rhinosinusitis",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Persistent inflammation of nasal and sinus mucosa.",
+      "typical_symptoms": [
+        "Nasal blockage",
+        "discharge",
+        "reduced smell",
+        "facial pressure"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Tonsillitis",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Inflammation of the tonsils, usually infectious.",
+      "typical_symptoms": [
+        "Sore throat",
+        "painful swallowing",
+        "fever",
+        "enlarged tonsils"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Benign paroxysmal positional vertigo",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Brief positional vertigo caused by displaced inner-ear otoconia.",
+      "typical_symptoms": [
+        "Short episodes of spinning triggered by head position"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Meniere disease",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "An inner-ear disorder with recurrent vestibular and auditory symptoms.",
+      "typical_symptoms": [
+        "Episodic vertigo",
+        "fluctuating hearing loss",
+        "tinnitus",
+        "ear fullness"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Otosclerosis",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Abnormal bone remodeling around the stapes.",
+      "typical_symptoms": [
+        "Progressive conductive hearing loss",
+        "possible tinnitus"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Vocal cord nodules",
+      "department": "Ear, nose and throat (ENT)",
+      "definition": "Benign vocal-fold lesions associated with vocal strain.",
+      "typical_symptoms": [
+        "Persistent hoarseness",
+        "vocal fatigue"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Cataract",
+      "department": "Ophthalmology",
+      "definition": "Clouding of the lens of the eye.",
+      "typical_symptoms": [
+        "Progressive blurred vision",
+        "glare",
+        "reduced night vision"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Glaucoma",
+      "department": "Ophthalmology",
+      "definition": "A group of optic neuropathies causing progressive visual loss.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "peripheral field loss",
+        "acute angle closure may cause painful red eye"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Diabetic retinopathy",
+      "department": "Ophthalmology",
+      "definition": "Retinal microvascular damage caused by diabetes.",
+      "typical_symptoms": [
+        "Often asymptomatic early",
+        "blurred vision",
+        "floaters",
+        "vision loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Age-related macular degeneration",
+      "department": "Ophthalmology",
+      "definition": "Degeneration of the macula affecting central vision.",
+      "typical_symptoms": [
+        "Central visual distortion",
+        "difficulty reading",
+        "central vision loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Retinal detachment",
+      "department": "Ophthalmology",
+      "definition": "Separation of the neurosensory retina from underlying tissue.",
+      "typical_symptoms": [
+        "Flashes",
+        "new floaters",
+        "curtain-like visual loss"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Conjunctivitis",
+      "department": "Ophthalmology",
+      "definition": "Inflammation of the conjunctiva.",
+      "typical_symptoms": [
+        "Red eye",
+        "irritation",
+        "discharge"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Keratitis",
+      "department": "Ophthalmology",
+      "definition": "Inflammation of the cornea, sometimes infectious.",
+      "typical_symptoms": [
+        "Eye pain",
+        "photophobia",
+        "redness",
+        "reduced vision"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Uveitis",
+      "department": "Ophthalmology",
+      "definition": "Inflammation of the uveal tract.",
+      "typical_symptoms": [
+        "Eye pain",
+        "photophobia",
+        "redness",
+        "blurred vision"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Urinary tract infection",
+      "department": "Urology",
+      "definition": "Infection involving the urinary tract.",
+      "typical_symptoms": [
+        "Dysuria",
+        "frequency",
+        "urgency",
+        "suprapubic discomfort"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pyelonephritis",
+      "department": "Urology",
+      "definition": "Infection of the kidney and renal pelvis.",
+      "typical_symptoms": [
+        "Fever",
+        "flank pain",
+        "nausea",
+        "urinary symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Kidney stone disease",
+      "department": "Urology",
+      "definition": "Formation or passage of calculi in the urinary tract.",
+      "typical_symptoms": [
+        "Colicky flank pain",
+        "hematuria",
+        "nausea"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "department": "Urology",
+      "definition": "Nonmalignant enlargement of the prostate.",
+      "typical_symptoms": [
+        "Weak stream",
+        "hesitancy",
+        "incomplete emptying",
+        "nocturia"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Prostatitis",
+      "department": "Urology",
+      "definition": "Inflammation of the prostate, sometimes infectious.",
+      "typical_symptoms": [
+        "Pelvic pain",
+        "urinary symptoms",
+        "fever in acute bacterial disease"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bladder cancer",
+      "department": "Urology",
+      "definition": "Malignancy originating in the urinary bladder.",
+      "typical_symptoms": [
+        "Painless visible hematuria",
+        "sometimes irritative urinary symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Urethral stricture",
+      "department": "Urology",
+      "definition": "Narrowing of the urethra due to scar tissue.",
+      "typical_symptoms": [
+        "Weak urinary stream",
+        "straining",
+        "incomplete emptying"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Testicular torsion",
+      "department": "Urology",
+      "definition": "Twisting of the spermatic cord compromising testicular blood flow.",
+      "typical_symptoms": [
+        "Sudden severe unilateral scrotal pain",
+        "nausea",
+        "swelling"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Polycystic ovary syndrome (PCOS)",
+      "department": "Obstetrics and gynecology",
+      "definition": "A syndrome involving ovulatory dysfunction and hyperandrogenism.",
+      "typical_symptoms": [
+        "Irregular menstruation",
+        "hirsutism",
+        "acne",
+        "infertility"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Endometriosis",
+      "department": "Obstetrics and gynecology",
+      "definition": "Endometrial-like tissue outside the uterine cavity.",
+      "typical_symptoms": [
+        "Cyclical pelvic pain",
+        "dysmenorrhea",
+        "dyspareunia",
+        "infertility"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Uterine fibroids",
+      "department": "Obstetrics and gynecology",
+      "definition": "Benign smooth-muscle tumors of the uterus.",
+      "typical_symptoms": [
+        "Heavy menstrual bleeding",
+        "pelvic pressure",
+        "sometimes asymptomatic"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pelvic inflammatory disease",
+      "department": "Obstetrics and gynecology",
+      "definition": "Infection and inflammation of the upper female genital tract.",
+      "typical_symptoms": [
+        "Lower abdominal pain",
+        "abnormal discharge",
+        "dyspareunia",
+        "fever"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Ovarian cyst",
+      "department": "Obstetrics and gynecology",
+      "definition": "A fluid-containing lesion arising in or on an ovary.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "pelvic pain",
+        "acute pain with rupture or torsion"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Ectopic pregnancy",
+      "department": "Obstetrics and gynecology",
+      "definition": "Implantation of pregnancy outside the uterine cavity.",
+      "typical_symptoms": [
+        "Amenorrhea",
+        "pelvic pain",
+        "vaginal bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Preeclampsia",
+      "department": "Obstetrics and gynecology",
+      "definition": "A pregnancy-associated hypertensive disorder with proteinuria or organ dysfunction.",
+      "typical_symptoms": [
+        "Often detected by screening",
+        "headache",
+        "visual symptoms",
+        "upper abdominal pain"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Gestational diabetes",
+      "department": "Obstetrics and gynecology",
+      "definition": "Diabetes diagnosed during pregnancy that was not clearly preexisting.",
+      "typical_symptoms": [
+        "Usually asymptomatic",
+        "detected by glucose testing"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bronchiolitis",
+      "department": "Pediatrics",
+      "definition": "An acute small-airway infection, usually viral, in infants.",
+      "typical_symptoms": [
+        "Coryza",
+        "cough",
+        "wheeze",
+        "feeding difficulty",
+        "increased breathing effort"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Croup",
+      "department": "Pediatrics",
+      "definition": "Upper-airway inflammation causing laryngeal narrowing.",
+      "typical_symptoms": [
+        "Barking cough",
+        "hoarseness",
+        "inspiratory stridor"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Measles",
+      "department": "Pediatrics",
+      "definition": "A highly contagious infection caused by measles virus.",
+      "typical_symptoms": [
+        "Fever",
+        "cough",
+        "coryza",
+        "conjunctivitis",
+        "spreading rash"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Pertussis",
+      "department": "Pediatrics",
+      "definition": "Respiratory infection caused by Bordetella pertussis.",
+      "typical_symptoms": [
+        "Paroxysmal cough",
+        "post-tussive vomiting",
+        "apnea in infants"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hand, foot and mouth disease",
+      "department": "Pediatrics",
+      "definition": "A viral illness commonly caused by enteroviruses.",
+      "typical_symptoms": [
+        "Oral ulcers",
+        "hand and foot rash",
+        "fever"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Kawasaki disease",
+      "department": "Pediatrics",
+      "definition": "Acute childhood systemic vasculitis.",
+      "typical_symptoms": [
+        "Persistent fever",
+        "conjunctival redness",
+        "oral changes",
+        "rash",
+        "extremity changes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Congenital heart disease",
+      "department": "Pediatrics",
+      "definition": "Structural cardiac abnormalities present from birth.",
+      "typical_symptoms": [
+        "Variable",
+        "murmur",
+        "cyanosis",
+        "poor feeding",
+        "growth difficulty"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Neonatal jaundice",
+      "department": "Pediatrics",
+      "definition": "Elevated bilirubin causing jaundice in a newborn.",
+      "typical_symptoms": [
+        "Yellow skin or sclerae",
+        "sometimes poor feeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Major depressive disorder",
+      "department": "Psychiatry",
+      "definition": "A depressive syndrome with persistent low mood or loss of interest.",
+      "typical_symptoms": [
+        "Low mood",
+        "anhedonia",
+        "sleep or appetite changes",
+        "impaired functioning"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Generalized anxiety disorder",
+      "department": "Psychiatry",
+      "definition": "Persistent excessive worry across multiple domains.",
+      "typical_symptoms": [
+        "Difficult-to-control worry",
+        "restlessness",
+        "muscle tension",
+        "poor sleep"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Bipolar disorder",
+      "department": "Psychiatry",
+      "definition": "A mood disorder involving manic or hypomanic episodes, often with depression.",
+      "typical_symptoms": [
+        "Elevated or irritable mood",
+        "increased activity",
+        "reduced sleep",
+        "depressive episodes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Schizophrenia",
+      "department": "Psychiatry",
+      "definition": "A psychotic disorder affecting perception, thought and functioning.",
+      "typical_symptoms": [
+        "Delusions",
+        "hallucinations",
+        "disorganized thinking",
+        "negative symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Obsessive-compulsive disorder",
+      "department": "Psychiatry",
+      "definition": "A disorder characterized by obsessions, compulsions or both.",
+      "typical_symptoms": [
+        "Intrusive unwanted thoughts",
+        "repetitive rituals",
+        "distress"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Post-traumatic stress disorder",
+      "department": "Psychiatry",
+      "definition": "A trauma-related disorder with persistent characteristic symptoms.",
+      "typical_symptoms": [
+        "Intrusive memories",
+        "avoidance",
+        "hyperarousal",
+        "negative mood changes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Panic disorder",
+      "department": "Psychiatry",
+      "definition": "Recurrent unexpected panic attacks with ongoing concern or avoidance.",
+      "typical_symptoms": [
+        "Episodes of intense fear",
+        "palpitations",
+        "breathlessness",
+        "fear of recurrence"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Alcohol use disorder",
+      "department": "Psychiatry",
+      "definition": "A problematic pattern of alcohol use causing impairment or distress.",
+      "typical_symptoms": [
+        "Loss of control",
+        "craving",
+        "continued use despite harm",
+        "withdrawal"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Allergic rhinitis",
+      "department": "Allergy and clinical immunology",
+      "definition": "IgE-mediated inflammation of nasal mucosa after allergen exposure.",
+      "typical_symptoms": [
+        "Sneezing",
+        "nasal itching",
+        "watery rhinorrhea",
+        "congestion"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Food allergy",
+      "department": "Allergy and clinical immunology",
+      "definition": "An immune-mediated adverse reaction to food.",
+      "typical_symptoms": [
+        "Exposure-linked urticaria",
+        "swelling",
+        "gastrointestinal or respiratory symptoms"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Drug allergy",
+      "department": "Allergy and clinical immunology",
+      "definition": "An immune-mediated hypersensitivity reaction to a medication.",
+      "typical_symptoms": [
+        "Exposure-linked rash",
+        "urticaria",
+        "swelling",
+        "possible systemic reaction"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Anaphylaxis",
+      "department": "Allergy and clinical immunology",
+      "definition": "An acute systemic hypersensitivity reaction that may threaten airway or circulation.",
+      "typical_symptoms": [
+        "Rapid airway symptoms",
+        "wheeze",
+        "hypotension",
+        "often skin or mucosal changes"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Chronic spontaneous urticaria",
+      "department": "Allergy and clinical immunology",
+      "definition": "Recurrent spontaneous wheals or angioedema for more than six weeks.",
+      "typical_symptoms": [
+        "Itchy transient wheals",
+        "sometimes angioedema"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hereditary angioedema",
+      "department": "Allergy and clinical immunology",
+      "definition": "An inherited disorder causing recurrent bradykinin-mediated swelling.",
+      "typical_symptoms": [
+        "Recurrent swelling without hives",
+        "abdominal attacks",
+        "possible laryngeal swelling"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Common variable immunodeficiency",
+      "department": "Allergy and clinical immunology",
+      "definition": "A primary antibody deficiency with low immunoglobulin levels.",
+      "typical_symptoms": [
+        "Recurrent respiratory infections",
+        "sometimes chronic diarrhea or autoimmunity"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Allergic contact dermatitis",
+      "department": "Allergy and clinical immunology",
+      "definition": "Delayed hypersensitivity inflammation after skin contact with an allergen.",
+      "typical_symptoms": [
+        "Exposure-linked itchy eczematous rash"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acute appendicitis",
+      "department": "General surgery",
+      "definition": "Acute inflammation of the appendix.",
+      "typical_symptoms": [
+        "Migrating periumbilical to right lower abdominal pain",
+        "nausea",
+        "fever"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Acute cholecystitis",
+      "department": "General surgery",
+      "definition": "Acute gallbladder inflammation, commonly associated with gallstones.",
+      "typical_symptoms": [
+        "Persistent right upper abdominal pain",
+        "fever",
+        "nausea"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Gallstone disease",
+      "department": "General surgery",
+      "definition": "Gallstones in the gallbladder or biliary tract.",
+      "typical_symptoms": [
+        "Often asymptomatic",
+        "episodic right upper abdominal pain after meals"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Inguinal hernia",
+      "department": "General surgery",
+      "definition": "Protrusion of abdominal contents through the inguinal canal.",
+      "typical_symptoms": [
+        "Groin bulge",
+        "discomfort with straining",
+        "sometimes painless"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Intestinal obstruction",
+      "department": "General surgery",
+      "definition": "Mechanical or functional interruption of intestinal passage.",
+      "typical_symptoms": [
+        "Colicky abdominal pain",
+        "vomiting",
+        "distension",
+        "failure to pass stool or gas"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Diverticulitis",
+      "department": "General surgery",
+      "definition": "Inflammation of colonic diverticula.",
+      "typical_symptoms": [
+        "Usually left lower abdominal pain",
+        "fever",
+        "altered bowel habits"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Anal fissure",
+      "department": "General surgery",
+      "definition": "A tear in the anal lining.",
+      "typical_symptoms": [
+        "Sharp pain during defecation",
+        "small-volume bright red bleeding"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    },
+    {
+      "name": "Hemorrhoidal disease",
+      "department": "General surgery",
+      "definition": "Symptomatic enlargement or displacement of anal vascular cushions.",
+      "typical_symptoms": [
+        "Bright red rectal bleeding",
+        "prolapse",
+        "itching",
+        "pain with thrombosis"
+      ],
+      "interpretation": "Non-specific reference features; not diagnostic criteria. Confirm with history, examination and relevant tests."
+    }
+  ]
+}

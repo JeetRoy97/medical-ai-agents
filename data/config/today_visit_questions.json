@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "source": "patient_reported_today",
+  "questions": [
+    {
+      "id": "reason_for_visit",
+      "question": "Why are you visiting the hospital today?",
+      "type": "short_answer",
+      "placeholder": "Describe the reason for today’s visit."
+    },
+    {
+      "id": "chief_complaint",
+      "question": "What is your main complaint or concern today?",
+      "type": "short_answer",
+      "placeholder": "Describe your main complaint, or write No new complaint for a scheduled follow-up."
+    },
+    {
+      "id": "is_follow_up",
+      "question": "Is today’s visit a follow-up?",
+      "type": "yes_no"
+    },
+    {
+      "id": "current_symptoms",
+      "question": "What symptoms are you having today?",
+      "type": "short_answer",
+      "placeholder": "Describe your symptoms, or write No current symptoms."
+    }
+  ]
+}
