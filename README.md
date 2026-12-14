@@ -20,7 +20,7 @@ Always open the latest version from this page; saved notebook copies do not upda
 
 **During the workshop.** Follow the hospital story, build the agents, edit prompts and tools, inspect results, and add your own extension.
 
-**Coming soon.** The Main Notebook's Open in Colab link will appear here when it is ready.
+[![Open Main Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb)
 
 ## Before the workshop: run the Starter Notebook
 
@@ -44,7 +44,7 @@ Always open the latest version from this page; saved notebook copies do not upda
 | 00 — Starter: Check Your Setup | Included; offline structure, data and helper checks validated |
 | Ten-patient dataset and reference answers | Included, with source attribution and checksums |
 | 4-bit MedGemma/Qwen text and image checks | Implemented; an actual Colab T4 end-to-end run remains to be completed |
-| 01 — Main: Build a Healthcare Agent System | Coming soon; launch link will be added above |
+| 01 — Main: Build a Healthcare Agent System | [Open in Colab](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb) |
 | Kaggle execution | Portable paths and Secrets support included; end-to-end validation pending |
 
 A successful download of `config.json` verifies model access, **not** successful inference. A completed image call verifies the input/output path, **not** a correct extracted patient ID. The report records these separately. It reports MedGemma readiness only after MedGemma itself has completed the required calls.
@@ -80,6 +80,8 @@ The current shared cohort comes from **ten openly licensed PubMed Central case r
 | `data_archive/` | Compressed complete patient dataset; automatically unpacked by setup |
 | `data_checksums.json` | Release file sizes and SHA-256 checksums |
 | `notebooks/00_check_your_setup.ipynb` | 00 — Starter: Check Your Setup |
+| `notebooks/01_hospital_intake_medgemma.ipynb` | Main workshop notebook |
+| `data/config/` | Hospital questionnaires, disease reference and department routing |
 | `workshop/readiness.py` | Setup checks and interchangeable model wrapper |
 
 Download all files using [the repository ZIP](https://github.com/JeetRoy97/medical-ai-agents/archive/refs/heads/main.zip), or clone:
@@ -90,13 +92,13 @@ git clone https://github.com/JeetRoy97/medical-ai-agents.git
 
 Keep the folder structure intact. The notebook fetches the data automatically and unpacks the checksummed archive parts in `data_archive/` into `data/`; a separate Drive mount is not required. For a downloaded repository ZIP, run `python workshop/unpack_data.py` to restore all images/PDFs before using the standalone data helpers.
 
-## Kaggle backup
+## Kaggle backup for the starter notebook
 
 Download the `.ipynb` and import it into a [Kaggle notebook](https://www.kaggle.com/code). Enable Internet and a GPU; complete any verification Kaggle requests. Add `HF_TOKEN` in the notebook's Secrets and authorize its use. Run the same cells. Cloud paths and the Secrets reader adapt to Kaggle, but an organizer-tested Kaggle run is still pending. No Kaggle API token is needed for this browser-based workflow.
 
 ## On the workshop day
 
-Open a **fresh copy of 01 — Main: Build a Healthcare Agent System from this README once it is available**, then run its repository setup cell to get matching helpers and data. An old Drive copy does not automatically receive updated notebook cells. Save your prompt changes and download your report before ending the runtime. Meeting time and support details will be shared by the organizer.
+Open a fresh copy of the [main notebook](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb). Select a T4 GPU, enable access to `HF_TOKEN` and choose MedGemma or Qwen in Section 1. Run all cells to load the workshop data and settings automatically. Saved Drive copies do not receive updates.
 
 ## Troubleshooting
 
