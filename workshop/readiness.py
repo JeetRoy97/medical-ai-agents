@@ -150,6 +150,11 @@ class SmokeModel:
             self.processor.image_processor.max_pixels = 512*512
             if isinstance(getattr(self.processor.image_processor, 'size', None), dict):
                 self.processor.image_processor.size['longest_edge'] = 512*512
+        else:
+            # Match the intake notebook's MedGemma image budget on a T4.
+            self.processor.image_processor.max_soft_tokens = 280
+            self.processor.image_processor.image_seq_length = 280
+            self.processor.image_seq_length = 280
         quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
                                   bnb_4bit_use_double_quant=True,
                                   bnb_4bit_compute_dtype=torch.float16)
