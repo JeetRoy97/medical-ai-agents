@@ -1,14 +1,16 @@
 # Medical AI Agents Workshop
 
-**15 December 2026 · Python notebooks · Google Colab · MedGemma and Qwen**
+**15 December 2026 · Ashoka University · MedGemma and Qwen**
 
-A patient arrives at a hospital's General Medicine OPD. If they have visited before, an intake assistant reads the patient ID from an old prescription, retrieves the matching records, answers a structured intake questionnaire from the available evidence, and asks the patient for missing information and today's symptoms. A quality check reviews the evidence before a brief handover is prepared for a doctor.
+[**Open in Google Colab**](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb)　•　[**View the Kaggle notebook**](notebooks/02_hospital_intake_kaggle.ipynb)　•　[**Download for Kaggle**](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb)　•　[Kaggle setup](#kaggle-setup)
 
-We will build that workflow in small, editable steps. The model provides extraction and language capabilities; tools perform exact lookups and checks; LangGraph connects the components and controls which step runs next.
+Choose one platform. Both workshop notebooks follow the same hospital visit, from reading a prescription and confirming the patient ID to reviewing eight history questions and preparing a summary for the doctor. Appointments are simulated.
+
+For the follow-up demo, run the cells in order, then open **Section 6 → Try the demo**. Choose **Yes**, verify the sample prescription for **90000008** and select **Follow-up visit**. Watch the draft answers appear, wait for validation, then choose **Review / edit answers → Submit form**. Enter the chief complaint to complete the visit.
 
 ## Choose your notebook
 
-Always open the latest version from this page; saved notebook copies do not update automatically.
+Open a fresh copy from this page. Saved copies do not update automatically.
 
 ### 00 — Starter: Check Your Setup
 
@@ -18,13 +20,13 @@ Always open the latest version from this page; saved notebook copies do not upda
 
 ### 01 — Main: Build a Healthcare Agent System
 
-**During the workshop.** Follow the hospital story, build the agents, edit prompts and tools, inspect results, and add your own extension.
+**During the workshop.** Run the guided exercises and compare prompt outputs, inspect tools and trace the LangGraph workflow.
 
 [![Open Main Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb)
 
 ### 02 — Hospital intake on Kaggle
 
-[Download the Kaggle notebook](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) and follow the [Kaggle setup steps](#kaggle-setup). This is an alternative to notebook 01.
+[Preview the notebook on GitHub](notebooks/02_hospital_intake_kaggle.ipynb) or [download the Kaggle notebook](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) and follow the [Kaggle setup steps](#kaggle-setup). This is an alternative to notebook 01.
 
 ## Before the workshop: run the Starter Notebook
 
@@ -99,7 +101,7 @@ Keep the folder structure intact. The notebook fetches the data automatically an
 
 ## Kaggle setup
 
-1. Import [02_hospital_intake_kaggle.ipynb](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) into a private [Kaggle notebook](https://www.kaggle.com/code). Enable Internet and choose GPU T4 ×2 if available.
+1. [Download the frozen notebook](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) and save it as `02_hospital_intake_kaggle.ipynb`. In [Kaggle](https://www.kaggle.com/code), create a private notebook and select **File → Import Notebook** to upload it. Enable Internet and choose GPU T4 ×2 if available.
 2. Attach a read token named `HF_TOKEN` in Kaggle Secrets. Accept the MedGemma terms on the same account.
 3. Run all cells for MedGemma and case 90000008, or pause at the model and case dropdowns before running the next cells. The notebook downloads the workshop data and settings.
 4. Check for language on CUDA 0 and vision on CUDA 1 in Section 1. With one GPU the notebook reduces the MedGemma image budget. Qwen uses one GPU.
