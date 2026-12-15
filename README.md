@@ -28,6 +28,15 @@ Open a fresh copy from this page. Saved copies do not update automatically.
 
 [Preview the notebook on GitHub](notebooks/02_hospital_intake_kaggle.ipynb) or [download the Kaggle notebook](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb) and follow the [Kaggle setup steps](#kaggle-setup). This is an alternative to notebook 01.
 
+### 03 — Streamlit intake chat in Google Colab
+
+[Open Streamlit in Colab](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/03_streamlit_colab.ipynb) · [View UI source](streamlit_ui/)
+
+1. Choose a fresh T4 GPU session. Enable the **HF_TOKEN** secret and accept the MedGemma terms described below.
+2. Run the setup and launch cells. Open the app link and keep Colab connected.
+3. Select **Start intake → Existing patient**, verify sample **90000008**, and choose **Follow-up visit**. Review the history answers and submit today's complaint.
+4. Click **Stop Streamlit** in the notebook when finished. Use only the workshop cases.
+
 ## Before the workshop: run the Starter Notebook
 
 1. Create a [Hugging Face account](https://huggingface.co/join) and verify your email.
