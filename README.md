@@ -4,9 +4,11 @@
 
 [**Open in Google Colab**](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/01_hospital_intake_medgemma.ipynb)　•　[**View the Kaggle notebook**](notebooks/02_hospital_intake_kaggle.ipynb)　•　[**Download for Kaggle**](https://raw.githubusercontent.com/JeetRoy97/medical-ai-agents/main/notebooks/02_hospital_intake_kaggle.ipynb)　•　[Kaggle setup](#kaggle-setup)
 
-Choose one platform. Both workshop notebooks follow the same hospital visit, from reading a prescription and confirming the patient ID to reviewing eight history questions and preparing a summary for the doctor. Appointments are simulated.
+**[Launch the Streamlit chat in Colab](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/03_streamlit_colab.ipynb)** · [Setup and walkthrough](#03--streamlit-intake-chat-in-google-colab) · [UI source](streamlit_ui/)
 
-For the follow-up demo, run the cells in order, then open **Section 6 → Try the demo**. Choose **Yes**, verify the sample prescription for **90000008** and select **Follow-up visit**. Watch the draft answers appear, wait for validation, then choose **Review / edit answers → Submit form**. Enter the chief complaint to complete the visit.
+Choose notebook **01** (Colab) or **02** (Kaggle) for the guided exercises. Choose **03** for the interactive Streamlit app in Colab. All three follow the same hospital visit, from reading a prescription and confirming the patient ID to reviewing eight history questions and preparing a summary for the doctor. Appointments are simulated.
+
+For the follow-up demo in notebooks 01 and 02, run the cells in order, then open **Section 6 → Try the demo**. Choose **Yes**, verify the sample prescription for **90000008** and select **Follow-up visit**. Watch the draft answers appear, wait for validation, then choose **Review / edit answers → Submit form**. Enter the chief complaint to complete the visit.
 
 ## Choose your notebook
 
@@ -32,10 +34,15 @@ Open a fresh copy from this page. Saved copies do not update automatically.
 
 [Open Streamlit in Colab](https://colab.research.google.com/github/JeetRoy97/medical-ai-agents/blob/main/notebooks/03_streamlit_colab.ipynb) · [View UI source](streamlit_ui/)
 
-1. Choose a fresh T4 GPU session. Enable the **HF_TOKEN** secret and accept the MedGemma terms described below.
-2. Run the setup and launch cells. Open the app link and keep Colab connected.
-3. Select **Start intake → Existing patient**, verify sample **90000008**, and choose **Follow-up visit**. Review the history answers and submit today's complaint.
-4. Click **Stop Streamlit** in the notebook when finished. Use only the workshop cases.
+Run notebook 03 on its own. It installs Streamlit and loads the workshop workflow automatically. Use only the supplied workshop cases.
+
+1. Open notebook 03 and select **Runtime → Change runtime type → T4 GPU**.
+2. Accept the [MedGemma access terms](https://huggingface.co/google/medgemma-2-E4B-it). Add a [Hugging Face read token](https://huggingface.co/settings/tokens) to Colab **Secrets** as `HF_TOKEN` and enable **Notebook access**.
+3. Run the setup and launch cells in order. Open the link below the launch cell and keep Colab connected. The first model download may take several minutes.
+4. Select **Start intake → Existing patient**, verify sample **90000008**, and choose **Follow-up visit**. Review the history answers and submit today's complaint.
+5. Run the **Finish** cell and click **Stop Streamlit** when finished.
+
+If the app link expires, rerun the launch cell to get a new link. This resets the current visit.
 
 ## Before the workshop: run the Starter Notebook
 
